@@ -7,6 +7,8 @@ tags:
 title: Peter Hintz - Microlocal analysis
 aliases:
   - Peter Hintz - Microlocal analysis
+type: commons
+image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/notes-2609_15.jpg
 ---
 
 [微局部分析 Microlocal Analysis - 2021 Fall, Peter Hintz (ETH Zürich)_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV1nW4y1h7xc/)

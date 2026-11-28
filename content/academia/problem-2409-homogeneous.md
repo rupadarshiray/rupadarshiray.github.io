@@ -1,9 +1,11 @@
 ---
 created: 2025-06-30T19:01:58
 modified: 2026-09-14T05:35:43
-tags: [problem]
+tags:
+  - problem
 aliases: []
 title: Which smooth manifolds can be made homogeneous?
+type: commons
 ---
 
 During our Riemannian geometry course, [[Manan-Jain|Manan]] asked which homogeneous smooth manifolds $$ G \underbrace{ \curvearrowright }_{ \text{transitive} } M $$ can be made Riemannian homogeneous $$ G \underbrace{ \curvearrowright }_{ \text{transitive} } (M,\g) $$

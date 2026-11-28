@@ -1,7 +1,8 @@
 ---
 created: 2026-09-21T14:46:56
 modified: 2026-09-21T14:46:56
-tags: []
+tags:
+  - group
 title: The discord of 𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩
 aliases: 𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩
 ---

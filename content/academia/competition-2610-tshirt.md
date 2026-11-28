@@ -1,8 +1,10 @@
 ---
 created: 2026-10-10T22:48:22
 modified: 2026-10-10T22:48:22
-tags: []
+tags: [competition, art]
 title: IISER Mohali T shirt competition '26
+type: campus
+image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/Tshirt-2610-01-1.jpg
 ---
 
 > [!quote]

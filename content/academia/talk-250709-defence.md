@@ -5,7 +5,8 @@ tags:
   - talk/PhD
   - talk/attended
 aliases: []
-title: PhD defence of Biswadeep Karmakar - Cohomological aspects of symmetric quandles
+title: Biswadeep Karmakar - PhD defence - Cohomological aspects of symmetric quandles
+type: campus
 ---
 
 

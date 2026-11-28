@@ -1,8 +1,10 @@
 ---
 created: 2026-09-15T01:56:33
 modified: 2026-09-15T01:56:33
-tags: [problem]
+tags:
+  - problem
 title: How much do symmetries know about geometry?
+type: commons
 ---
 
 At [[Maximal-Ideal|𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩]], [[Manan-Jain|Manan]] was wondering about the *Neukirch-Uchida-Iwasawa-Ikeda theorem*: why or how does the absolute Galois group encode information about the generators of a number field?

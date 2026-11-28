@@ -4,6 +4,7 @@ modified: 2025-03-15T18:28:19
 tags:
   - talk/attended
 title: Sarbeswar Pal - Rational curves and a conjecture of Drinfeld
+type: campus
 ---
 
 

@@ -1,9 +1,10 @@
 ---
 created: 2022-07-29T17:06:07
 modified: 2022-07-29T17:06:07
-tags: [math]
-title: 'Ted Shifrin’s Linear algebra and Multivariable calculus'
-aliases: '/Shifrin-Multivariable-Mathematics/'
+tags:
+  - course
+title: Ted Shifrin’s Linear algebra and Multivariable calculus
+aliases: /Shifrin-Multivariable-Mathematics/
 ---
 
 

@@ -5,6 +5,7 @@ tags:
   - seminar
   - coorganized
 title: Spring '26 seminars
+type: commons
 ---
 A series of talks is (ongoing and) planned for the spring semester of '26, organized at IISER Mohali.
 

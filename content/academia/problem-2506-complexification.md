@@ -1,8 +1,10 @@
 ---
 created: 2025-06-15T08:17:37
 modified: 2026-09-13T18:58:36
-tags: [problem]
+tags:
+  - problem
 title: Complexifications in the analytic and algebraic categories
+type: commons
 ---
 
 [[Sanskar]], when discussing with me about the definiton of complexification of $\R$-Lie groups, came to the following conclusion at [[Maximal-Ideal|𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩]].

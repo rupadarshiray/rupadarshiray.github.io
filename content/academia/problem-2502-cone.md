@@ -1,8 +1,10 @@
 ---
 created: 2025-02-06T16:49:57
 modified: 2026-09-13T14:25:53
-tags: [problem]
+tags:
+  - problem
 title: Homotopy extension property of cone
+type: commons
 ---
 
 

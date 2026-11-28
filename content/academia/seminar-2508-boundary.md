@@ -1,8 +1,10 @@
 ---
-created: 2026-08-14T16:55:57
+created: 2025-09-15
 modified: 2026-08-14T16:55:57
-tags: [seminar/presented]
-title: "Fall '25 seminar on the boundary of symmetric spaces"
+tags:
+  - seminar/presented
+title: Fall '25 seminar on the boundary of symmetric spaces
+type: campus
 ---
 
 A seminar on symmetric spaces with emphasis on understanding their boundaries in the higher rank case was organized by [[Arghya-Mondal|Arghya Mondal]] during Fall '25 and Spring '26.

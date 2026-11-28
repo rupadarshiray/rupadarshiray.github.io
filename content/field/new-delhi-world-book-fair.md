@@ -7,7 +7,8 @@ tags:
   - fair
   - book
   - train
-title: Visit to the World Book Fair, New Delhi, January '26
+  - fieldogue
+title: World Book Fair, New Delhi
 image: https://i.imgur.com/jK7pJa9.jpeg
 ---
 

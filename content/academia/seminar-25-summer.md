@@ -6,6 +6,7 @@ tags:
   - coorganized
 aliases:
 title: Summer 2025 seminar course on Riemann surfaces (and beyond)
+type: campus
 ---
 
 A seminar on *Riemann surfaces* by Prof Kapil Hari is organized at IISER Mohali during the summer of 2025. Details follow.

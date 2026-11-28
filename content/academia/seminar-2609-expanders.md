@@ -5,8 +5,10 @@ tags:
   - seminar
   - coorganized
   - current
+  - note/handwritten
 title: On expanding graphs
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/seminars-2609-1.jpg
+type: commons
 ---
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/seminars-2609-1.jpg)

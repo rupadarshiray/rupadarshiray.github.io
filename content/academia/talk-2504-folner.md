@@ -1,8 +1,10 @@
 ---
 created: 2025-04-04T17:27:07
 modified: 2025-04-04T17:27:07
-tags: [talk/attended]
-title: Kalyan B Sinha, ISI Bangalore - Folner sequences and Spectral Approximation  
+tags:
+  - talk/attended
+title: Kalyan B Sinha, ISI Bangalore - Folner sequences and Spectral Approximation
+type: campus
 ---
  
 > [!abstract]

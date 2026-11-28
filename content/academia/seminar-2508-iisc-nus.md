@@ -1,9 +1,16 @@
 ---
 created: 2025-08-25
 modified: 2026-11-23T14:58:19
-tags: [workshop, talk/attended, trip, photograph, videograph]
+tags:
+  - workshop
+  - talk/attended
+  - trip
+  - photograph
+  - videograph
+  - fieldogue
 title: The Singapore-Bangalore "What is ...?" Workshop on Mathematics, IISc, Bangalore, August 23-24 '25
 image: https://i.imgur.com/24WkMYe.jpeg
+type: formal
 ---
 
 I attended the [Singapore-Bangalore "What is ...?" Workshop on Mathematics at IISc, Banaglore in August '25](https://sites.google.com/view/sgblrworkshop/home).
@@ -117,6 +124,7 @@ The venue was (funnily enough) [Biological Sciences Auditorium, IISc](https://ww
 
 ## Fieldlogue
 
+### Day 1
 
 I flew in from Mohali on the morning of August 22.
 
@@ -236,6 +244,8 @@ After all the events we spent some time around again.
 Went to visit the mathematics department.
 
 ![](https://i.imgur.com/gXE6CbN.jpeg)
+
+### Day 2-3
 
 The next day was spent similarly. We had our flight at around 4 AM on August 25. We went to the airport at 12:30 AM.
 

@@ -1,9 +1,13 @@
 ---
 created: 2022-09-10
 modified: 2026-08-23T19:03:37
-tags: [course, credited]
+tags:
+  - course
+  - credited
+  - photograph
 aliases: []
 title: Field course on workshop training
+type: campus
 ---
 
 In the third semester of [[my-masters-at-iiserm|my BSMS at IISER Mohali]] I credited a mandatory one credit course titled "IDC211: Workshop Training".

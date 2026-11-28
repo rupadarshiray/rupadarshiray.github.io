@@ -1,8 +1,11 @@
 ---
 created: 2026-08-15T10:29:46
 modified: 2026-08-15T10:29:46
-tags: [watchparty, talk/watch]
-title: "On Ancient solutions to geometric flows"
+tags:
+  - watchparty
+  - talk/watch
+title: On Ancient solutions to geometric flows
+type: commons
 ---
 I wrote these #notes during the watch party.
 

@@ -2,15 +2,19 @@
 title: Welcome to ℝ²
 modified: 2021-11-24T14:54:31
 ---
+![[it-is-human-nature-to-apply-more-oil-to-an-already-oily-head#^82zt6b]]
+
 Hello! I hope this website finds you well!
 
-My name is Rupadarshi Ray. I am from [[balurghat|Balurghat]], a town in the northern part of Bengal, India 🇮🇳. I speak Bengali, English and Hindi. This website is an _academic curation_ and _journaling_ of my human adventures in mathematics and the theoretical sciences. Almost everything in this website is human created.
+My name is Rupadarshi Ray. I am from [[balurghat|Balurghat]], a town in the northern part of Bengal, India 🇮🇳. I speak Bengali, English and Hindi. This website is an _academic curation_ and _journaling_ of my human adventures in mathematics and the theoretical sciences. 
+
+Almost everything in this website is human created. Please consider any error or typo as evidence to this fact.
 
 > I am going to attend the [[seminar-2612-surfaces|NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26]].
 > ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png)
 > 
 
-> Since July '26, I am studying various open questions related to discrete subgroups of $\mor{Isom}(\R \pmb{H}^{d})$ for $d>3$, informally called, [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]].![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-02.png)
+> Between July and Noevember '26, I was studying studying various open questions related to discrete subgroups of $\mor{Isom}(\R \pmb{H}^{d})$ for $d>3$, informally called, [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]].![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-02.png)
 
 
 > [[my-masters-at-iiserm|I graduated from IISER Mohali with a Masters in Mathematics in June '26]] after completing [[my-ms-thesis|my MS thesis in April]]. The following is the poster on its background.
@@ -41,7 +45,7 @@ views:
       file.folder: 371
       file.path: 468
     image: note.image
-    cardSize: 240
+    cardSize: 560
     imageAspectRatio: 1.35
 
 ```

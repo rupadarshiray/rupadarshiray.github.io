@@ -4,6 +4,7 @@ modified: 2026-08-28T00:20:06
 tags:
   - reading
 title: Summer '25 reading transference principles and ergodic theory of locally compact Amenable groups
+type: commons
 ---
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/reading-2506-ergodic_1.jpg)

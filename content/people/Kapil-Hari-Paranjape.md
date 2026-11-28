@@ -1,7 +1,8 @@
 ---
 created: 2026-06-19T18:02:59
 modified: 2026-06-19T18:02:59
-tags: []
+tags:
+  - professor
 title: Kapil Hari Paranjape
 aliases: Kapil Hari Paranjape
 wikipedia: https://en.wikipedia.org/wiki/Kapil_Hari_Paranjape

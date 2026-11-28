@@ -5,6 +5,8 @@ tags:
   - conference
   - talk/attended
 title: Young Mathematicians' Symposium, 11-13 May, 2026, IISER Mohali
+type: formal
+image: https://www.iisermohali.ac.in/images/Events/Conference/2026/YoMathS_2026/pic01.webp
 ---
 
 The Young Mathematicians' Symposium is an annual event that celebrates the vibrant research culture within our department. It serves as a platform for our PhD scholars and postdoctoral fellows to showcase their work, engage with peers, and spark new ideas through collaboration.

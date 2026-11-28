@@ -7,7 +7,7 @@ tags:
   - watchparty
 title: Fall '26 reading seminar on global and microlocal analysis in finite and infinite dimensions
 pin: true
-type: analysis
+type: commons
 ---
 [[Naman-Narang|Naman]] and I are organizing a reading seminar following the notes on [Introduction to Global analysis](https://web.math.ucsb.edu/~moore/globalanalysisshort.pdf) by [John Douglas Moore](https://web.math.ucsb.edu/~moore/).
 

@@ -1,8 +1,10 @@
 ---
 created: 2026-02-03
 modified: 2026-09-16T15:36:06
-tags: [problem]
+tags:
+  - problem
 title: Intuitively understanding localizable measure spaces
+type: commons
 ---
 
 [[Manan-Jain|Manan]] told me about the following.

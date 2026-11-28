@@ -1,8 +1,11 @@
 ---
 created: 2026-08-25T19:13:43
 modified: 2026-08-25T19:13:43
-tags: [seminar/attended, seminar/presented]
+tags:
+  - seminar/attended
+  - seminar/presented
 title: Fall '25 seminar on abstract harmonic analysis
+type: commons
 ---
 
 In Fall '25, [[Pahul-Arora|Pahul]], [[Manan-Jain|Manan]] and Rohit (PhD student at IISER Mohali) organized a seminar on abstract harmonic analysis.

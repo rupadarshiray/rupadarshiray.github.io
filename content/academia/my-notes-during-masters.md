@@ -1,8 +1,10 @@
 ---
 created: 2023-03-28T14:14:08
 modified: 2023-03-28T14:14:08
-tags: [notes]
-title: 'My notes'
+tags:
+  - notes
+title: My notes
+type: campus
 ---
  
 ## Summer '22

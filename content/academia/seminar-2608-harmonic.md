@@ -4,8 +4,9 @@ modified: 2026-08-14T15:17:54
 tags:
   - seminar
   - coorganized
-title: "Fall '26 seminar on harmonic analysis on and geometric theory of groups"
+title: Fall '26 seminar on harmonic analysis on and geometric theory of groups
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/seminars-2609-2.jpg
+type: commons
 ---
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/seminars-2609-2.jpg)
@@ -41,7 +42,7 @@ I had already read Gelfand-Naimer theorem from Dietmar for [[seminar-2508-harmon
 
 I looked at Folland's text for the construction of Borel functional calculus, which was needed in the proof of Schur's lemma.
 
-#handnotebook
+#note/handwritten
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/Notebook-2608-Schur_1.jpg)
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/Notebook-2608-Schur_2.jpg)
@@ -66,7 +67,7 @@ Manan talked about the topics he had read in the past few months. This became a 
 
 I took the following notes.
 
-#handnotebook
+#note/handwritten
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/Notebook-2608-tempered-01.jpg)
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/Notebook-2608-tempered-02.jpg)

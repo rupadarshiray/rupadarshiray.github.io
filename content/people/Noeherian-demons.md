@@ -1,7 +1,8 @@
 ---
 created: 2026-09-14T03:00:03
 modified: 2026-09-14T03:00:03
-tags: []
+tags:
+  - group
 title: Noetherian demons
 ---
 
