@@ -31,7 +31,7 @@ views:
     image: note.image
     imageFit: contain
     imageAspectRatio: 0.75
-    cardSize: 440
+    cardSize: 400
 
 ```
 
@@ -49,19 +49,15 @@ formulas:
 views:
   - type: cards
     name: Table
-    groupBy:
-      property: formula.coorganized
-      direction: DESC
     order:
       - file.name
       - file.tags
-      - formula.coorganized
     sort:
       - property: created
         direction: DESC
     image: note.image
     imageFit: contain
-    imageAspectRatio: 0.75
+    imageAspectRatio: 1.65
     cardSize: 200
 
 ```
@@ -93,27 +89,21 @@ Some talks, books and courses.
 ```base
 filters:
   and:
-    - file.folder.contains("06/rupadarshiray.github.io/content/academia")
+    - file.folder.contains("academia")
+    - or:
+        - file.hasTag("course")
+        - file.hasTag("talk")
+        - file.hasTag("book")
+    - type != "formal"
 views:
   - type: list
     name: Table
-    filters:
-      and:
-        - type != "formal"
-        - or:
-            - file.tags.contains("course")
-            - file.tags.contains("talk")
-            - file.tags.contains("books")
     order:
       - file.name
       - file.tags
     sort:
       - property: created
         direction: DESC
-    image: note.thumbnail
-    imageFit: contain
-    imageAspectRatio: 0.75
-    cardSize: 200
 
 ```
 
@@ -129,15 +119,21 @@ views:
     name: Table
     filters:
       and:
-        - type != "formal"
+        - type != 'formal'
         - not:
-            - file.tags.contains("course")
-            - file.tags.contains("talk")
-            - file.tags.contains("seminar")
-            - file.tags.contains("reading")
-            - file.tags.contains("problem")
-            - file.tags.contains("book")
-            - this.file.links.contains(file)
+          - file.hasTag('seminar')
+        - not:
+          - file.hasTag('talk')
+        - not:
+          - file.hasTag('reading')
+        - not:
+          - file.hasTag('problem')
+        - not:
+          - file.hasTag('book')
+        - not:
+          - file.hasTag('course')
+        - not:
+          - file.backlinks.contains(this.file)
     groupBy:
       property: type
       direction: ASC

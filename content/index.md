@@ -45,7 +45,7 @@ views:
       file.folder: 371
       file.path: 468
     image: note.image
-    cardSize: 560
+    cardSize: 400
     imageAspectRatio: 1.35
 
 ```

@@ -1,50 +1,196 @@
 @use "./variables.scss" as *;
 
+
 // put your custom CSS here!
 
 
-@font-face {
-      font-family: 'Latin Modern Sans';
-      src: url('https://lalten.github.io/lmweb/font/lmsans-boldoblique-webfont.eot');
-      src: url('https://lalten.github.io/lmweb/font/lmsans-boldoblique-webfont.eot?#iefix') format('embedded-opentype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-boldoblique-webfont.woff') format('woff'),
-            url('https://lalten.github.io/lmweb/font/lmsans-boldoblique-webfont.ttf') format('truetype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-boldoblique-webfont.svg#latin_modern_sans10BdOb') format('svg');
-      font-weight: bold;
-      font-style: oblique;
+/* =========================================
+   LATIN MODERN SANS
+   ========================================= */
+
+$lm-cdn: "https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/font";
+
+$lm-fonts: (
+  ("regular",     400, normal),
+  ("oblique",     400, italic),
+  ("bold",        700, normal),
+  ("boldoblique", 700, italic)
+);
+
+@each $file, $weight, $style in $lm-fonts {
+  @font-face {
+    font-family: "Latin Modern Sans";
+    src: url("#{$lm-cdn}/lmsans-#{$file}-webfont.woff")
+         format("woff");
+    font-weight: $weight;
+    font-style: $style;
+    font-display: swap;
+  }
 }
 
-@font-face {
-      font-family: 'Latin Modern Sans';
-      src: url('https://lalten.github.io/lmweb/font/lmsans-bold-webfont.eot');
-      src: url('https://lalten.github.io/lmweb/font/lmsans-bold-webfont.eot?#iefix') format('embedded-opentype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-bold-webfont.woff') format('woff'),
-            url('https://lalten.github.io/lmweb/font/lmsans-bold-webfont.ttf') format('truetype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-bold-webfont.svg#latin_modern_sans10_bold') format('svg');
-      font-weight: bold;
-      font-style: normal;
+
+/* =========================================
+   TYPOGRAPHY SETTINGS
+   ========================================= */
+
+:root {
+  --bodyFont: "Latin Modern Sans", sans-serif;
+  --headerFont: "Latin Modern Sans", sans-serif;
+
+  --body-font-size: 20px;
+  --sidebar-font-size: 16px;
+  --callout-font-size: 18px;
+  --callout-title-size: 19px;
+  --body-line-height: 1.6;
 }
 
-@font-face {
-      font-family: 'Latin Modern Sans';
-      src: url('https://lalten.github.io/lmweb/font/lmsans-oblique-webfont.eot');
-      src: url('https://lalten.github.io/lmweb/font/lmsans-oblique-webfont.eot?#iefix') format('embedded-opentype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-oblique-webfont.woff') format('woff'),
-            url('https://lalten.github.io/lmweb/font/lmsans-oblique-webfont.ttf') format('truetype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-oblique-webfont.svg#latin_modern_sans10_oblique') format('svg');
-      font-weight: normal;
-      font-style: oblique;
+
+/* =========================================
+   BODY TEXT
+   ========================================= */
+
+body {
+  font-family: var(--bodyFont);
+  font-size: var(--body-font-size);
+  font-weight: 400;
+  line-height: var(--body-line-height);
 }
 
-@font-face {
-      font-family: 'Latin Modern Sans';
-      src: url('https://lalten.github.io/lmweb/font/lmsans-regular-webfont.eot');
-      src: url('https://lalten.github.io/lmweb/font/lmsans-regular-webfont.eot?#iefix') format('embedded-opentype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-regular-webfont.woff') format('woff'),
-            url('https://lalten.github.io/lmweb/font/lmsans-regular-webfont.ttf') format('truetype'),
-            url('https://lalten.github.io/lmweb/font/lmsans-regular-webfont.svg#latin_modern_sans10_regular') format('svg');
-      font-weight: normal;
-      font-style: normal;
+article {
+  font-family: var(--bodyFont);
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
+
+  p, li, td, th {
+    font-size: inherit;
+    line-height: var(--body-line-height);
+  }
+
+  strong, b {
+    font-weight: 700;
+  }
+
+  em, i {
+    font-style: italic;
+  }
+}
+
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--headerFont) !important;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+// article {
+//   h1 { font-size: 2.2rem; }
+//   h2 { font-size: 1.75rem; }
+//   h3 { font-size: 1.45rem; }
+//   h4 { font-size: 1.25rem; }
+//   h5 { font-size: 1.15rem; }
+//   h6 { font-size: 1.05rem; }
+// }
+
+
+/* =========================================
+   SIDEBARS AND NAVIGATION
+   ========================================= */
+
+.sidebar {
+  font-family: var(--bodyFont);
+  font-size: var(--sidebar-font-size);
+  line-height: 1.45;
+}
+
+.explorer,
+.toc,
+.backlinks,
+.breadcrumb-container,
+.search,
+footer {
+  font-family: var(--bodyFont);
+}
+
+
+/* =========================================
+   CALLOUT TYPOGRAPHY
+   ========================================= */
+
+.callout[data-callout] {
+  font-family: var(--bodyFont);
+  font-size: var(--callout-font-size);
+  line-height: 1.5;
+
+  > .callout-title {
+
+    > .callout-title-inner {
+      font-family: var(--headerFont);
+      font-size: var(--callout-title-size);
+      font-weight: 700;
+      line-height: 1.4;
+
+      > p {
+        font-size: inherit;
+        font-weight: inherit;
+        line-height: inherit;
+        margin: 0;
+      }
+    }
+  }
+
+  > .callout-content {
+    font-size: var(--callout-font-size);
+    line-height: var(--body-line-height);
+
+    p, li {
+      font-size: inherit;
+      line-height: inherit;
+    }
+  }
+}
+
+.callout[data-callout="axioms"] {
+  > .callout-title > .callout-title-inner {
+    font-size: 1.5rem;
+  }
+}
+
+
+/* =========================================
+   TABLES
+   ========================================= */
+
+table {
+  font-size: 0.95em;
+
+  th {
+    font-weight: 700;
+  }
+}
+
+
+/* =========================================
+   MOBILE TYPOGRAPHY
+   ========================================= */
+
+@media (max-width: 800px) {
+  :root {
+    --body-font-size: 17px;
+    --sidebar-font-size: 15px;
+    --callout-font-size: 17px;
+    --callout-title-size: 18px;
+    --body-line-height: 1.55;
+  }
+
+  article {
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 1.55rem; }
+    h3 { font-size: 1.3rem; }
+  }
 }
 
 /*Banners*/
@@ -70,16 +216,6 @@ span.banner-small img {
       margin-bottom: 0px;
       mix-blend-mode: multiply;
       height: 200px;
-}
-
-.markdown-preview-view blockquote {
-    /* box-shadow: var(--color-accent) 1px 0.5rem 1rem; */
-    padding: calc(1rem) calc(2rem);
-    margin: calc(2rem) 0px calc(2rem) 0px;
-    /*background: var(--background-secondary);*/
-    /* #161b22 */
-    border: 5px solid var(--background-secondary);
-    border-radius: 10px;
 }
 
 /* ─────────────────────────────
@@ -126,4 +262,430 @@ span.banner-small img {
   width: 3px;
   background-color: var(--background-secondary);
   pointer-events: none;
+}
+
+
+// Callout icons
+@function callout-svg($path) {
+  @return url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='#{$path}'/%3E%3C/svg%3E");
+}
+
+// Callout colors
+$callouts: (
+  "warning":    #e5a540,
+  "quote":      #969696,
+  "caution":    #f48a4a,
+  "bug":        #995d85,
+  "question":   #ff80b7,
+  "info":       #4ab0ff,
+  "definition": #009e84,
+  "theorem":    #e0b000,
+  "intuition":  #119ca6,
+  "axioms":     #ff3300,
+  "axiom":      #ff3300,
+  "exercise":   #ff7300,
+"abstract":   #a28ac7,
+  "example":    #c58dbb,
+);
+
+// Custom mathematical icons
+$math-icons: (
+  "definition": callout-svg("M22 2 7 22 5 12 2 9Z"),
+  "theorem":    callout-svg("M4 19V5Q4 3 6 3H20V21H6Q2 21 4 19ZM4 17H20M8 7H16M8 11H16"),
+  "intuition":  callout-svg("M9 18H15M10 22H14M8 15C1 7 8 1 12 2C20 2 23 11 16 15L15 18H9Z"),
+  "axioms":     callout-svg("M12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9Z"),
+  "axiom":      callout-svg("M3 3H21V21H3ZM12 7V17M7 12H17"),
+  "exercise":   callout-svg("M3 21 4 16 17 3 21 7 8 20ZM14 6 18 10")
+);
+
+// Generate callouts
+@each $type, $accent in $callouts {
+  .callout[data-callout="#{$type}"] {
+    --color: #{$accent};
+    --border: color-mix(in srgb, #{$accent} 90%, var(--dark));
+    --bg: var(--light);
+
+    padding: 0;
+    margin: 1rem 0;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    box-shadow: none;
+    background: var(--bg);
+
+    > .callout-title {
+      padding: 0.65rem 0.85rem;
+      background: color-mix(
+        in srgb,
+        #{$accent} 32.5%,
+        var(--light)
+      );
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--dark);
+
+      > .callout-title-inner {
+        flex: 1;
+        font-weight: 500;
+
+        > p {
+          color: var(--dark);
+          font-weight: 500;
+          margin: 0;
+        }
+      }
+
+      > .callout-icon,
+      > .fold-callout-icon {
+        background-color: var(--color);
+      }
+    }
+
+    > .callout-content {
+      padding-inline: 0.85rem;
+      background: var(--light);
+    }
+
+    &:not(.is-collapsed) > .callout-content {
+      padding-block: 0.75rem;
+
+      > :first-child {
+        margin-top: 0;
+      }
+
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    // Mathematical icons
+    @if map-has-key($math-icons, $type) {
+      --callout-icon: #{map-get($math-icons, $type)};
+    }
+
+    // Dark mode
+    :root[saved-theme="dark"] & {
+      border-width: 1px;
+
+      > .callout-title {
+        background: color-mix(
+          in srgb,
+          #{$accent} 22%,
+          var(--light)
+        );
+      }
+    }
+  }
+}
+
+// Axioms: centered heading and content
+.callout[data-callout="axioms"] {
+  text-align: center;
+
+  > .callout-title {
+    justify-content: center;
+
+    > .callout-icon {
+      display: none;
+    }
+
+    > .callout-title-inner {
+      font-size: 1.4rem;
+    }
+  }
+}
+
+/* =========================================
+   BLUE ODYSSEY — WHITE THEME
+   ========================================= */
+
+html:root,
+html:root[saved-theme] {
+
+  color-scheme: light;
+
+  /* Omarchy palette */
+
+  --om-accent: #115ba4;
+  --om-muted: #757575;
+  --om-background: #ffffff;
+  --om-surface: #f3f7fc;
+  --om-border: #c4d5e5;
+  --om-sky: #b6d7f5;
+  --om-slate: #5b6c7b;
+
+  --om-foreground: #212121;
+  --om-red: #783a3a;
+  --om-yellow: #7c6b2e;
+  --om-orange: #8c5858;
+  --om-green: #6e7419;
+  --om-cyan: #1d7f7f;
+  --om-blue: #115ba4;
+  --om-magenta: #783a78;
+  --om-brown: #543535;
+
+  --om-bright-red: #6d2c2c;
+  --om-bright-yellow: #a1903c;
+  --om-bright-green: #909a12;
+  --om-bright-cyan: #3ea5a5;
+  --om-bright-blue: #084d91;
+  --om-bright-magenta: #6d2c6d;
+
+  /* Quartz palette */
+
+  --light: #ffffff;
+  --lightgray: #c4d5e5;
+  --gray: #5b6c7b;
+  --darkgray: #424242;
+  --dark: #212121;
+
+  --secondary: #115ba4;
+  --tertiary: #1d7f7f;
+  --highlight: #115ba410;
+  --textHighlight: #b6d7f5;
+
+  --callout-tint: 15%;
+}
+
+
+/* General colors */
+
+html,
+body {
+  background-color: #ffffff;
+  color: var(--om-foreground);
+}
+
+::selection {
+  background: #212121;
+  color: #fafafa;
+}
+
+a {
+  color: var(--om-accent);
+
+  &:hover {
+    color: var(--om-bright-blue);
+  }
+}
+
+hr {
+  border-color: var(--om-border);
+}
+
+pre {
+  background-color: var(--om-surface);
+  border-color: var(--om-border);
+}
+
+blockquote:not(.callout) {
+  border-left-color: var(--om-accent);
+}
+
+table {
+  th {
+    background-color: var(--om-surface);
+  }
+
+  td, th {
+    border-color: var(--om-border);
+  }
+}
+
+
+/* Callout colors */
+
+$om-callouts: (
+  "warning":    #7c6b2e,
+  "quote":      #5b6c7b,
+  "caution":    #8c5858,
+  "bug":        #783a3a,
+  "question":   #783a78,
+  "info":       #115ba4,
+  "definition": #1d7f7f,
+  "theorem":    #a1903c,
+  "intuition":  #3ea5a5,
+  "axioms":     #6d2c2c,
+  "axiom":      #783a3a,
+  "exercise":   #6e7419,
+  "abstract":   #6d2c6d,
+  "example":    #543535
+);
+
+@each $type, $accent in $om-callouts {
+
+  .callout[data-callout="#{$type}"] {
+
+    --color: #{$accent};
+    --border: #{$accent};
+    --bg: #ffffff;
+
+    background-color: #ffffff;
+    border-color: #{$accent};
+
+    > .callout-title {
+      background-color: color-mix(
+        in srgb,
+        #{$accent} var(--callout-tint),
+        white
+      );
+
+      color: #212121;
+
+      > .callout-title-inner,
+      > .callout-title-inner > p {
+        color: #212121;
+      }
+
+      > .callout-icon,
+      > .fold-callout-icon {
+        background-color: #{$accent};
+      }
+    }
+
+    > .callout-content {
+      background-color: #ffffff;
+      color: #212121;
+    }
+  }
+}
+
+
+/* Hide dark mode switch */
+
+.darkmode {
+  display: none !important;
+}
+
+/* Bengali — Hind Siliguri */
+
+$hind-cdn: "https://cdn.jsdelivr.net/npm/@fontsource/hind-siliguri@5.2.5/files";
+
+@each $weight in (300, 400, 500, 600, 700) {
+  @font-face {
+    font-family: "Hind Siliguri";
+    src: url("#{$hind-cdn}/hind-siliguri-bengali-#{$weight}-normal.woff2")
+         format("woff2");
+
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0980-09FF, U+200C-200D, U+25CC;
+  }
+}
+
+html:root,
+html:root[saved-theme] {
+  --bodyFont: "Latin Modern Sans", "Hind Siliguri", sans-serif;
+  --headerFont: "Latin Modern Sans", "Hind Siliguri", sans-serif;
+  --titleFont: "Latin Modern Sans", "Hind Siliguri", sans-serif;
+}
+
+/* Cute little tag pills */
+
+a.tag-link,
+a.internal.tag-link {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 2px 12px;
+  margin: 2px;
+
+  background: #edf6ff;
+  color: #115ba4;
+  border: 1px solid #c4def5;
+  border-radius: 999px;
+
+  font-size: 0.82em;
+  font-weight: 500;
+  line-height: 1.7;
+  text-decoration: none;
+
+  box-shadow: 0 2px 0 #c4def5;
+
+  transition: all 180ms ease;
+
+  &:hover {
+    background: #dceeff;
+    border-color: #89b9e5;
+    color: #084d91;
+
+    transform: translateY(-2px) rotate(-2deg);
+    box-shadow: 0 4px 0 #b6d7f5;
+    text-decoration: none;
+  }
+
+  &:active {
+    transform: translateY(1px);
+    box-shadow: none;
+  }
+}
+
+article img[alt^="polaroid"] {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+
+  background: white;
+  padding: 10px 10px 35px;
+  border: 1px solid #e1e6eb;
+  border-radius: 2px;
+
+  box-shadow: 2px 4px 10px #00000015;
+  transform: rotate(-1.5deg);
+  transition: transform 250ms ease;
+
+  &:hover {
+    transform: rotate(0deg) scale(1.02);
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0 auto auto 0;
+    width: 100%;
+    height: 3px;
+    background: #115ba4;
+    transform-origin: left;
+    z-index: 9999;
+    pointer-events: none;
+
+    animation: reading-progress linear both;
+    animation-timeline: scroll(root block);
+  }
+
+  @keyframes reading-progress {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+  }
+}
+
+/* Jumbo tag page title pill */
+
+body[data-slug^="tags/"]:not([data-slug="tags/index"]) {
+  .article-title {
+    display: inline-block;
+    padding: 4px 20px;
+
+    background: linear-gradient(170deg, white, #e5f1ff);
+    color: #115ba4;
+
+    border: 1.5px dashed #a5c9ee;
+    border-radius: 999px;
+    box-shadow: 0 3px 0 #a5c9ee;
+
+    font-size: 1.8rem;
+    font-weight: 600;
+
+    transition: transform 220ms ease;
+
+    &::before {
+      content: "#";
+    }
+
+    &:hover {
+      transform: translateY(-3px) rotate(-2deg);
+    }
+  }
 }
