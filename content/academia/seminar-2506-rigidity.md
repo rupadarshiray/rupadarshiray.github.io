@@ -44,4 +44,4 @@ However, he unfortunately, he could not be present during the school. The rest o
 
 My notes taken during the workshop are attached below.
 
-<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/academicmatters/notes/2506%20IISERM%20Summer%20School%20on%20Rigidity%20of%20Discrete%20Groups.pdf" style="width:100%; border:none;height:900;"></iframe>
+<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/academicmatters/notes/2506%20IISERM%20Summer%20School%20on%20Rigidity%20of%20Discrete%20Groups.pdf" style="width:100%; border:none;height:900px;"></iframe>

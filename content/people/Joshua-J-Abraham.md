@@ -6,7 +6,7 @@ title: Joshua J Abraham
 aliases: [Joshua J Abraham]
 ---
 
-Joshua was my senior at [[my-masters-at-iiserm|IISER Mohali]].
+Joshua was my senior at [[iiserm|IISER Mohali]].
 
 He was the (co)convener of the mathematics club *Infinity* between 2022 and 2023, and he did a good job of reviving the dead club!
 

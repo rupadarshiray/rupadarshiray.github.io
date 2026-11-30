@@ -6,7 +6,8 @@ tags:
   - photograph
   - book
   - library
-title: IISER Mohali campus
+title: IISER Mohali
+aliases: [IISER Mohali]
 image: https://i.imgur.com/RIytSHQ.jpeg
 ---
 The IISER Mohali campus is a very pretty place if one goes out of their hostel rooms.
@@ -43,6 +44,7 @@ But sometimes it feels like you're in a cage.
 
 ![](https://i.imgur.com/HlvUYbQ.jpeg)
 
+For more photographs, have a look at [this post](https://deeeepsmita.notion.site/Campus-36cdeda5f80b8005b611cca4127d55ca?pvs=143).
 ## my room 523 in H8
 
 I was assigned the room 523 in Hostel 8 on April 17, '22 when I first arrived in IISER Mohali.

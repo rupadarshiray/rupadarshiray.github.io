@@ -6,7 +6,7 @@ title: Manan Jain
 aliases: [Manan Jain]
 site: https://www.mananifold.com/
 ---
-Manan Jain was my classmate during my math major from 2023 till 2025 at [[my-masters-at-iiserm|IISER Mohali]].
+Manan Jain was my classmate during my math major from 2023 till 2025 at [[iiserm|IISER Mohali]].
 
 One non-math course we took together was *Philosophy of Language*.
 

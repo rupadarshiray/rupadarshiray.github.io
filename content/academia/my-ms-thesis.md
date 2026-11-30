@@ -191,6 +191,8 @@ However, this book does not prove the rigidity theorem. For that, and the origin
 
 [The slides for my PRJ502 presentation is here.](https://dub.sh/thesismsPRJ) I styled it as a literature survey, motivating the use of Patterson-Sulivan densities in the proof of Mostow rigidity as generalization of similar result with respect to Lebesgue measure for cocompact discrete subgroups.
 
+##### poster
+
 I also had to presented a poster my thesis. I decided to make a poster on Teichmuller theory and Mostow rigidity, targetting third and fourth year math major, while making it virually appealing for non-math students.
 
 The picture of classification of orientable surfaces as covering quotients of 2-sphere, flat plane and hyperbolic space appeared to me throught the time I was reading about Fuchsian groups and hyperbolic surfaces.
@@ -205,7 +207,9 @@ A first sketch of the poster on my #blackboard was as follows.
 
 Drawing this on Adobe Illustrator finally gave me the following #poster.
 
-[![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/thesisms-poster.jpg)](https://drive.google.com/file/d/1doddG6TawmzFXSW8okNeC4BSJixTExHi/view?usp=sharing)
+[![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/thesisms-poster.jpg)](https://drive.google.com/file/d/1doddG6TawmzFXSW8okNeC4BSJixTExHi/view?usp=sharing) 
+
+^3hdqzq
 
 
 <!--

@@ -661,31 +661,3 @@ article img[alt^="polaroid"] {
   }
 }
 
-/* Jumbo tag page title pill */
-
-body[data-slug^="tags/"]:not([data-slug="tags/index"]) {
-  .article-title {
-    display: inline-block;
-    padding: 4px 20px;
-
-    background: linear-gradient(170deg, white, #e5f1ff);
-    color: #115ba4;
-
-    border: 1.5px dashed #a5c9ee;
-    border-radius: 999px;
-    box-shadow: 0 3px 0 #a5c9ee;
-
-    font-size: 1.8rem;
-    font-weight: 600;
-
-    transition: transform 220ms ease;
-
-    &::before {
-      content: "#";
-    }
-
-    &:hover {
-      transform: translateY(-3px) rotate(-2deg);
-    }
-  }
-}
