@@ -5,6 +5,7 @@ tags:
   - problem
 title: Application of Galois theory to Riemann surfaces
 type: commons
+solved: false
 ---
 
 I hope to understand the construction in https://mathoverflow.net/a/477579 someday.

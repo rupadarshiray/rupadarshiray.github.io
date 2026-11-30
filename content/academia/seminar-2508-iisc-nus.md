@@ -13,14 +13,16 @@ image: https://i.imgur.com/24WkMYe.jpeg
 type: formal
 ---
 
-I attended the [Singapore-Bangalore "What is ...?" Workshop on Mathematics at IISc, Banaglore in August '25](https://sites.google.com/view/sgblrworkshop/home).
+I attended the [Singapore-Bangalore "What is ...?" Workshop on Mathematics at IISc, Banaglore in August '25](https://sites.google.com/view/sgblrworkshop/home). ^7cf5t8
 
 The venue was (funnily enough) [Biological Sciences Auditorium, IISc](https://www.google.com/maps/place/Divison+Of+Biological+Sciences/@13.0237842,77.5638873,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae17d83f30b1ff:0x38dafe9df3b83e81!8m2!3d13.0237842!4d77.5638873!16s%2Fg%2F124sv47bn?entry=ttu&g_ep=EgoyMDI1MDgxMy4wIKXMDSoASAFQAw%3D%3D).
 
 ## Content
 
 > [!abstract] Objective
-> The Department of Mathematics at the National University of Singapore (NUS) invites students to apply for its upcoming Prospective PhD Student Workshop, to be held at the Indian Institute of Science (IISc), Bengaluru on 23rd & 24th August 2025. This workshop is part of NUS’s strategic initiative to engage with outstanding undergraduate/masters students from premier institutions across India who are considering doctoral studies in mathematics. As the name suggests, the workshop will feature leading professors from NUS giving expository talks on their broad areas of interest, at a level accessible to advanced undergraduate and masters students. The event will offer the participants the opportunity to interact with faculty members from NUS, explore ongoing research programmes, and gain insight into academic life at one of Asia’s leading universities.
+> The Department of Mathematics at the National University of Singapore (NUS) invites students to apply for its upcoming Prospective PhD Student Workshop, to be held at the Indian Institute of Science (IISc), Bengaluru on 23rd & 24th August 2025. This workshop is part of NUS’s strategic initiative to engage with outstanding undergraduate/masters students from premier institutions across India who are considering doctoral studies in mathematics. As the name suggests, the workshop will feature leading professors from NUS giving expository talks on their broad areas of interest, at a level accessible to advanced undergraduate and masters students. The event will offer the participants the opportunity to interact with faculty members from NUS, explore ongoing research programmes, and gain insight into academic life at one of Asia’s leading universities. 
+
+
 
 ### Speakers
 

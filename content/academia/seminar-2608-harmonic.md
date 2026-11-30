@@ -31,7 +31,6 @@ We revive the seminar by shaking things up!
 |         | Ergodic theorem for metric groups                                                                                                                       | Rupadarshi |
 |         |                                                                                                                                                         |            |
 
-#current 
 ## Schur's lemma for unitary representations
 
 Joshua kickstarted our harmonic analysis seminar with the proof of Schur's lemma for unitary representations, following Folland's textbook.

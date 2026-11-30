@@ -5,6 +5,7 @@ tags:
   - problem
 title: Intuitively understanding localizable measure spaces
 type: commons
+solved: true
 ---
 
 [[Manan-Jain|Manan]] told me about the following.

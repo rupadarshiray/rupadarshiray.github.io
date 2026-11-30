@@ -22,8 +22,8 @@
     "bases-page": {
       "source": "github:quartz-community/bases-page",
       "resolved": "https://github.com/quartz-community/bases-page.git",
-      "commit": "f8fc7da3515a4d4bbe0bd4be0fd9188823866a01",
-      "installedAt": "2026-06-19T01:36:35.341Z"
+      "commit": "de8dacda0ba2e59c105ebc76b9f707b4b6d6bf54",
+      "installedAt": "2026-11-30T12:36:27.031Z"
     },
     "breadcrumbs": {
       "source": "github:quartz-community/breadcrumbs",

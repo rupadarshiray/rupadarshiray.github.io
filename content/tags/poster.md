@@ -5,4 +5,6 @@ tags: []
 title: My posters
 ---
 
-![[my-ms-thesis#poster]]
+My first academic poster was the following poster for my MS thesis.
+
+![[academia/my-ms-thesis#poster]]

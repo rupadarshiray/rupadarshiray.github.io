@@ -3,7 +3,7 @@ created: 2025-09-09T18:11:55
 modified: 2025-09-09T18:12:12
 tags:
   - thesis
-  - notes
+  - note
 title: "My MS thesis at IISER Mohali: Measurable and quasiconformal rigidity of discrete groups"
 aliases:
   - My MS thesis

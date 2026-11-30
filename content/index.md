@@ -26,7 +26,7 @@ I am interested in mathematics research, specifically in the following topics.
 ![[my-math-interests]]
 
 
-The recent or current events I am a part of are as follows.
+The recent or current happenings are as follows.
 
 ```base
 views:
@@ -35,7 +35,10 @@ views:
     filters:
       and:
         - file.tags.contains("current")
+        - not:
+            - file.backlinks.contains(this.file)
     order:
+      - title
       - file.tags
     sort:
       - property: created
@@ -45,8 +48,8 @@ views:
       file.folder: 371
       file.path: 468
     image: note.image
-    cardSize: 400
-    imageAspectRatio: 1.35
+    cardSize: 350
+    imageAspectRatio: 0.45
 
 ```
 

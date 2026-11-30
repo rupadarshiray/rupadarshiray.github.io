@@ -15,12 +15,11 @@ config.plugins.transformers.push({
 
 config.plugins.transformers.unshift({
   name: "FixBlockLatex",
-
   textTransform(_ctx, src) {
     return src.toString().replace(
-      /\$\$([\s\S]*?)\$\$/g,
-      (_match, equation: string) =>
-        `\n\n$$\n${equation.trim()}\n$$\n\n`,
+      /^([ \t]*)\$\$([^\r\n]+?)\$\$[ \t]*$/gm,
+      (_match, indent: string, equation: string) =>
+        `${indent}$$\n${indent}${equation.trim()}\n${indent}$$`,
     )
   },
 })

@@ -4,6 +4,8 @@ modified: 2021-11-24T14:29:53
 title: '(My) academia'
 ---
 
+I am interested in mathematics research, specifically in the following topics.
+
 ![[my-math-interests]]
 
 - [[research|My research]]
@@ -50,14 +52,13 @@ views:
   - type: cards
     name: Table
     order:
-      - file.name
+      - title
       - file.tags
     sort:
       - property: created
         direction: DESC
     image: note.image
-    imageFit: contain
-    imageAspectRatio: 1.65
+    imageAspectRatio: 0.5
     cardSize: 200
 
 ```
@@ -68,18 +69,28 @@ Some of the problems I have disscussed/solved/etc are as follows.
 filters:
   and:
     - file.tags.contains("problem")
+properties:
+  note.title:
+    displayName: Problem title
+  note.solved:
+    displayName: Solved?
 views:
-  - type: list
+  - type: table
     name: Table
+    groupBy:
+      property: solved
+      direction: ASC
     order:
-      - file.name
+      - title
+      - solved
     sort:
       - property: created
         direction: DESC
-    image: note.thumbnail
     imageFit: contain
     imageAspectRatio: 0.75
     cardSize: 200
+    columnSize:
+      note.title: 543
 
 ```
 
@@ -96,10 +107,13 @@ filters:
         - file.hasTag("book")
     - type != "formal"
 views:
-  - type: list
+  - type: table
     name: Table
+    groupBy:
+      property: type
+      direction: ASC
     order:
-      - file.name
+      - title
       - file.tags
     sort:
       - property: created
@@ -115,30 +129,30 @@ filters:
   and:
     - file.folder.contains("academia")
 views:
-  - type: list
+  - type: table
     name: Table
     filters:
       and:
         - type != 'formal'
         - not:
-          - file.hasTag('seminar')
+            - file.hasTag('seminar')
         - not:
-          - file.hasTag('talk')
+            - file.hasTag('talk')
         - not:
-          - file.hasTag('reading')
+            - file.hasTag('reading')
         - not:
-          - file.hasTag('problem')
+            - file.hasTag('problem')
         - not:
-          - file.hasTag('book')
+            - file.hasTag('book')
         - not:
-          - file.hasTag('course')
+            - file.hasTag('course')
         - not:
-          - file.backlinks.contains(this.file)
+            - file.backlinks.contains(this.file)
     groupBy:
       property: type
       direction: ASC
     order:
-      - file.name
+      - title
       - file.tags
     sort:
       - property: created
@@ -178,7 +192,10 @@ views:
     imageFit: contain
     imageAspectRatio: 0.75
     cardSize: 200
-
+[[my-masters-at-iiserm|My Masters at IISER Mohali]]
+	- [[my-notes-during-masters|My notes duing masters]]
+	- [[my-ms-thesis|My MS thesis]]
+- [[wiki|My Wiki of notes on mathematics]]
 ```
 --->
 

@@ -18,7 +18,6 @@ And we follow [[course-Hintz-microlocal|Peter Hintz - Microlocal analysis]].
 | 20 Aug | Preface, 1.1, 1.2                                                                              |
 | 27 Aug | Watched first three lectures of [[course-Hintz-microlocal\|Peter Hintz - Microlocal analysis]] |
 
-#current
 ## more references
 
 - https://www.ma.imperial.ac.uk/~skdona/GEOMETRICANALYSIS.PDFg

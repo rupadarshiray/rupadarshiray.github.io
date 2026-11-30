@@ -7,3 +7,4 @@ title: art
 
 I am no painter or artist but I have made some designs, [[my-ms-thesis|a poster]], plots, diagrams and sketches through the years.
 
+![[tags/poster]]

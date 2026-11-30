@@ -5,6 +5,7 @@ tags:
   - problem
 title: Homotopy extension property of cone
 type: commons
+solved: false
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-created: 2026-08-25T19:13:43
+created: 2025-08-25
 modified: 2026-08-25T19:13:43
 tags:
   - seminar/attended
