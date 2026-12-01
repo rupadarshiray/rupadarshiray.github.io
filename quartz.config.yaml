@@ -5,7 +5,8 @@ configuration:
   enableSPA: true
   enablePopovers: true
   analytics:
-    provider: plausible
+    provider: google
+    tagId: G-FSVRT56TWZ
   locale: en-US
   baseUrl: rupadarshiray.github.io
   ignorePatterns:
