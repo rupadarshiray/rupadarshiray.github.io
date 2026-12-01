@@ -130,8 +130,8 @@
     "fonts": {
       "source": "github:quartz-community/fonts",
       "resolved": "https://github.com/quartz-community/fonts.git",
-      "commit": "8be5be706d19ca34fa8e342327b78e11aff3d4f0",
-      "installedAt": "2026-06-19T01:36:23.958Z"
+      "commit": "de8dacda0ba2e59c105ebc76b9f707b4b6d6bf54",
+      "installedAt": "2026-11-30T12:36:27.031Z"
     },
     "footer": {
       "source": "github:quartz-community/footer",
@@ -198,6 +198,12 @@
       "resolved": "https://github.com/quartz-community/page-title.git",
       "commit": "a1c1fe0a9c6a5ce1acf6efa01d473a7d9850e2a3",
       "installedAt": "2026-06-19T01:36:30.716Z"
+    },
+    "quartz-bases-maps": {
+      "source": "github:rupadarshiray/quartz-bases-maps",
+      "resolved": "https://github.com/rupadarshiray/quartz-bases-maps.git",
+      "commit": "91c058ec5ed83cd52a06a888f517b506977dd91e",
+      "installedAt": "2026-12-01T08:23:11.669Z"
     },
     "quartz-themes": {
       "source": {

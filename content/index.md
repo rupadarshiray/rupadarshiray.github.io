@@ -58,6 +58,10 @@ More of my [[academia|academic content are here.]] This website also includes th
 - [[inculcation|Inculcation]]
 - [[things-i-have-said-in-a-math-class|Things I have said in a math class]]
 
+Here is a map of places I have been to.
+
+![[field/field]]
+
 My socials include the following.
 
 - [GitHub](https://github.com/rupadarshiray)

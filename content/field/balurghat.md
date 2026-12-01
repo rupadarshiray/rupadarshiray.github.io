@@ -4,6 +4,7 @@ modified: 2026-06-19T17:51:50
 tags: [town, map]
 country: [India]
 title: 'Balurghat'
+location: [25.2263, 88.78181]
 ---
 
 
