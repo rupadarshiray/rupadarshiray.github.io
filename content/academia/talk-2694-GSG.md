@@ -7,6 +7,7 @@ aliases: []
 title: Arnav Sinha - How to cut a cake fairly
 ---
 
+[[Arnav-Sinha|Arnav]] gave a talk in the GSG Seminar.
 
 ## $n>2$ by Banach and Knuster
 

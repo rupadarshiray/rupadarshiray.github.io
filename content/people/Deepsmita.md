@@ -2,7 +2,7 @@
 created: 2026-11-29T23:24:34
 modified: 2026-11-29T23:24:34
 tags: []
-title: Deepsmita Padhi
+title: Deepsmita
 site: https://deeeepsmita.notion.site/
 ---
 
