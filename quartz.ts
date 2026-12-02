@@ -15,12 +15,99 @@ config.plugins.transformers.push({
 
 config.plugins.transformers.unshift({
   name: "FixBlockLatex",
-  textTransform(_ctx, src) {
-    return src.toString().replace(
-      /^([ \t]*)\$\$([^\r\n]+?)\$\$[ \t]*$/gm,
-      (_match, indent: string, equation: string) =>
-        `${indent}$$\n${indent}${equation.trim()}\n${indent}$$`,
-    )
+
+  markdownPlugins() {
+    return [
+      () => (tree: any, file: any) => {
+        const source = String(file.value)
+
+        function transform(parent: any) {
+          if (!Array.isArray(parent.children)) return
+
+          parent.children = parent.children.flatMap((node: any) => {
+            if (node.type !== "paragraph") {
+              transform(node)
+              return [node]
+            }
+
+            const result: any[] = []
+            let buffer: any[] = []
+
+            function flush() {
+              if (
+                buffer.length === 1 &&
+                buffer[0].type === "text" &&
+                !buffer[0].value.trim()
+              ) {
+                buffer = []
+                return
+              }
+
+              if (buffer.length > 0) {
+                result.push({
+                  type: "paragraph",
+                  children: buffer,
+                })
+              }
+
+              buffer = []
+            }
+
+            for (const child of node.children) {
+              const start = child.position?.start?.offset
+              const end = child.position?.end?.offset
+
+              const raw =
+                start !== undefined && end !== undefined
+                  ? source.slice(start, end)
+                  : ""
+
+              if (
+                child.type === "inlineMath" &&
+                raw.startsWith("$$") &&
+                raw.endsWith("$$")
+              ) {
+                flush()
+
+                result.push({
+                  type: "math",
+                  value: child.value.trim(),
+                  meta: null,
+                  data: {
+                    hName: "pre",
+                    hChildren: [
+                      {
+                        type: "element",
+                        tagName: "code",
+                        properties: {
+                          className: [
+                            "language-math",
+                            "math-display",
+                          ],
+                        },
+                        children: [
+                          {
+                            type: "text",
+                            value: child.value.trim(),
+                          },
+                        ],
+                      },
+                    ],
+                  },
+                })
+              } else {
+                buffer.push(child)
+              }
+            }
+
+            flush()
+            return result
+          })
+        }
+
+        transform(tree)
+      },
+    ]
   },
 })
 

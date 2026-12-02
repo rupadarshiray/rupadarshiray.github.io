@@ -3,6 +3,14 @@
 
 // put your custom CSS here!
 
+// MathJax display mathematics
+mjx-container[display="true"] {
+  display: block !important;
+  text-align: center;
+  margin: 1em 0;
+  overflow-x: auto;
+  max-width: 100%;
+}
 
 /* =========================================
    LATIN MODERN SANS
@@ -660,4 +668,3 @@ article img[alt^="polaroid"] {
     to   { transform: scaleX(1); }
   }
 }
-
