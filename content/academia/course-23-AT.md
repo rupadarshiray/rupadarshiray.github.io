@@ -33,16 +33,16 @@ I present below the notes we took by hand, as is.
 
 
 > [!theorem] Simply connected iff any two paths with same endpoints are homotpic
->  ![[Chetan Balwe-MTH410-Algebraic topology.L 2023-01-10-084147.excalidraw]]
+>  ![[Drawing-2023-01-10-084147.excalidraw]]
 
 > [!definition] Homotopic relative to
-> ![[Chetan Balwe-MTH410-Algebraic topology.L 2023-01-09-182841.excalidraw]]
+> ![[Drawing-2023-01-09-182841.excalidraw]]
 
 ### Functoriality of $\pi_{1}$
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_4.jpg)
 
-![[Chetan Balwe-MTH410-Algebraic topology.L 2023-01-10-085709.excalidraw]]
+![[Drawing-2023-01-10-085709.excalidraw]]
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_5.jpg)
 
@@ -53,7 +53,7 @@ I present below the notes we took by hand, as is.
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_7.jpg)
 
-![[Chetan Balwe-MTH410-Algebraic topology.L 2023-01-10-141814.excalidraw]]
+![[Drawing-2023-01-10-141814.excalidraw]]
 
 ## Homotopy equivalence
 
@@ -63,7 +63,7 @@ I present below the notes we took by hand, as is.
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_9.jpg)
 
 > [!theorem] Homotopy equivalence preserves first fundamental group
-> ![[Chetan Balwe-MTH410-Algebraic topology.L 2023-01-10-135542.excalidraw]]
+> ![[Drawing-2023-01-10-135542.excalidraw]]
 
 Hence in particular, **deformation retract** preserves first fundamental group.
 
@@ -135,7 +135,7 @@ Hence in particular, **deformation retract** preserves first fundamental group.
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_34.jpg)
 
 
-![[Chetan Balwe-MTH410-Algebraic topology.L 2023-02-07-224752.excalidraw]]
+![[Drawing-2023-02-07-224752.excalidraw]]
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_35.jpg)
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/CB-MTH410-Spring23_36.jpg)

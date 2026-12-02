@@ -95,7 +95,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 // article {
-//   h1 { font-size: 2.2rem; }
+//   h1 { font-size: 2.2rem;     }
 //   h2 { font-size: 1.75rem; }
 //   h3 { font-size: 1.45rem; }
 //   h4 { font-size: 1.25rem; }
@@ -402,6 +402,14 @@ $math-icons: (
   }
 }
 
+.callout[data-callout="definition"] > .callout-title > .callout-icon::after {
+    content: "Definition." !important;
+    /* grid-area: after;
+      white-space: pre-wrap;
+      padding-left: 5px;
+      font-weight: 500; */
+}
+
 /* =========================================
    BLUE ODYSSEY — WHITE THEME
    ========================================= */
@@ -451,7 +459,7 @@ html:root[saved-theme] {
   --highlight: #115ba410;
   --textHighlight: #b6d7f5;
 
-  --callout-tint: 15%;
+  --callout-tint: 45%;
 }
 
 
@@ -502,22 +510,9 @@ table {
 
 /* Callout colors */
 
-$om-callouts: (
-  "warning":    #7c6b2e,
-  "quote":      #5b6c7b,
-  "caution":    #8c5858,
-  "bug":        #783a3a,
-  "question":   #783a78,
-  "info":       #115ba4,
-  "definition": #1d7f7f,
-  "theorem":    #a1903c,
-  "intuition":  #3ea5a5,
-  "axioms":     #6d2c2c,
-  "axiom":      #783a3a,
-  "exercise":   #6e7419,
-  "abstract":   #6d2c6d,
-  "example":    #543535
-);
+/* Callout colors — Obsidian palette */
+
+$om-callouts: $callouts;
 
 @each $type, $accent in $om-callouts {
 
@@ -666,5 +661,29 @@ article img[alt^="polaroid"] {
   @keyframes reading-progress {
     from { transform: scaleX(0); }
     to   { transform: scaleX(1); }
+  }
+}
+
+/* Clean Excalidraw embeds */
+.transclude:has(.excalidraw-controls) {
+  border: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 1rem 0;
+
+  > h1,
+  > h2,
+  > .embed-title,
+  > .markdown-embed-title,
+  > .transclude-src {
+    display: none !important;
+  }
+}
+
+/* Hide Excalidraw files from the Explorer */
+.explorer {
+  li:has(> a[href$=".excalidraw"]),
+  li:has(> a[href$=".excalidraw.md"]) {
+    display: none !important;
   }
 }

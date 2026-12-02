@@ -85,7 +85,7 @@ where the last symbol is called the *Kronecker delta*, which is precisely define
 >  > [!exercise]
 >  > Check if $$\ip{v, v} \geq 0$$ under the above defined "dot product".
 
-Anyway, we come back to finding $a_{m}$: ![[talk-2502-Fourier#^mrln5h]]
+Anyway, we come back to finding $a_{m}$.
 
 $$ \begin{align} \int_{[0,1]}  f(x) \overline{e_{m}(x)} \dd{x} &= \sum_{n\in \Z} a_{n} \delta_{n,m}  \\ &= \dots+0 \ a_{m-1}  + a_{m} + 0 \ a_{m+1}+\dots \\&= a_{m}  \end{align}$$
 
@@ -97,7 +97,7 @@ Huh! Somehow integrating $f$ times the *complex conjugate* of $e_{m}$ gave us th
 > If we have a basis $e_{n}$ that is *orthonormal*, meaning, $$ \ip{e_{n}, e_{m}}= \delta_{n,m}  $$ Then if we can express a vector $$ v = \sum_{n} a_{n}e_{n}  $$ we can compute the coefficients $a_{m}$ by taking the dot product on both sides $$ \ip{v, e_{m}} = \sum_{n} a_{n} \ip{e_{n}, e_{m}} = a_{m}   $$
 > The *linear algebra* intuition is running strong here! Let's make the analogy strong by defining the "inner product" of two functions $f,g$ as $$ \ip{f, g} := \int_{[0,1]} f(x) \ \bar{g}(x) \dd{x} $$ We shall not explore this any longer.
 
-We fill the table with more computations:
+We fill the table with more computations.
 
 |                                                                                                                       | for 1-periodic functions on $\R$                                                                                                  |
 | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
