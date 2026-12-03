@@ -7,4 +7,4 @@ title: Shantiniketan
 I have been to Shantiniketan since my childhood.
 
 
-![[shantiniketan-2607-stay]]
+![[log-12026-11]]
