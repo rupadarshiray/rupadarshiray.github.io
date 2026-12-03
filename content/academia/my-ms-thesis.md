@@ -169,11 +169,19 @@ I started my path towards the rigidity of discrete groups after I attended [[sem
 
 I started by looking at globally symmetric spaces and the necessary properties of CAT(0) spaces, specially *smooth* ones which are simply connected Riemannian manifolds of non-positive sectional curvature. These spaces have a well-defined *boundary*.
 
-[The slides for my PRJ501 presentation (after *half* of my MS thesis) is here.](https://rupadarshiray.github.io/slides/PRJ501.pdf) I recorded the following trial run ( #yt ).
+##### PRJ501
+
+The slides for my PRJ501 presentation is below.
+
+<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/slides/PRJ501.pdf" style="width:700px; height:900px;" frameborder="0"></iframe>
+
+I recorded the following trial run ( #yt ).
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/aU4_JNv8p04?si=jRSo3dwc9qRNk_3Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Afterwards, I started specializing towards topics related to Patterson-Sullivan conformal densities on the limit sets of discrete groups.
+
+##### thesis draft
 
 Eventually, I narrowed down my thesis to a narrative that is as follows.
 
@@ -189,7 +197,13 @@ However, this book does not prove the rigidity theorem. For that, and the origin
 
 ![](https://i.imgur.com/1j2pyaP.jpeg)
 
-[The slides for my PRJ502 presentation is here.](https://dub.sh/thesismsPRJ) I styled it as a literature survey, motivating the use of Patterson-Sulivan densities in the proof of Mostow rigidity as generalization of similar result with respect to Lebesgue measure for cocompact discrete subgroups.
+##### PRJ502
+
+The slides for my PRJ501 presentation is below.
+
+<iframe src="https://drive.google.com/file/d/1NEI1WXv1m30zS1FQimbWWxW0i7mtDnxH/preview" style="width:100%; border:none;height:900px;"></iframe>
+
+I styled it as a literature survey, motivating the use of Patterson-Sulivan densities in the proof of Mostow rigidity as generalization of similar result with respect to Lebesgue measure for cocompact discrete subgroups.
 
 ##### poster
 
