@@ -19,7 +19,9 @@ A seminar on *Riemann surfaces* by Prof Kapil Hari is organized at IISER Mohali 
 
 ## notes
 
-The notes for the topics discussed will be kept here: https://dub.sh/riemann 
+The notes for the topics discussed are attached below.
+
+<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/academicmatters/notes/2502%20geometry%20and%20analysis.CG1.pdf" style="width:100%; border:none;height:900px;"></iframe>
 
 ## plan
 
