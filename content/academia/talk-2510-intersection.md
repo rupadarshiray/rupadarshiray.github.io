@@ -1,9 +1,12 @@
 ---
 created: 2025-10-09T14:45:31
 modified: 2025-10-09T14:45:31
-tags: [talk/series, talk/attended]
+tags:
+  - talk/series
+  - talk/attended
 aliases: []
 title: Chetan Balwe - Intersection multiplicities
+type: campus
 ---
 
 Two curves given by $V(f), V(g)$ in $\pmb{P}^{2}$ such that $f,g$ are coprime.

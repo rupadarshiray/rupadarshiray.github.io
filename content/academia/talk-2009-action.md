@@ -1,8 +1,10 @@
 ---
 created: 2020-07-01
 modified: 2026-12-03T12:40:21
-tags: [talk/online]
+tags:
+  - talk/online
 title: The action principle in physics
+type: campus
 ---
 
 ![image](<https://i.imgur.com/Tv9FaSe.jpg>)

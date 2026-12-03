@@ -4,7 +4,7 @@ modified: 2022-07-29T17:06:07
 tags:
   - course
 title: Ted Shifrin’s Linear algebra and Multivariable calculus
-aliases: /Shifrin-Multivariable-Mathematics/
+aliases:
 ---
 
 

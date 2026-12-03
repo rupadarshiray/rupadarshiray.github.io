@@ -6,6 +6,7 @@ tags:
   - reading
 title: My notes during spring and summer '25
 aliases:
+type: commons
 ---
 
 ## notebooks

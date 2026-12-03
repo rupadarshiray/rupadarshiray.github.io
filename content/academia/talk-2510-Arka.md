@@ -6,6 +6,7 @@ tags:
   - talk/attended
 aliases: []
 title: Arka Banerjee - On a generalization of the Cannon conjecture
+type: campus
 ---
 
 > [!abstract]

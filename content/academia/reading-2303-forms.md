@@ -5,6 +5,7 @@ tags:
   - reading/self
   - yt
 title: Derivatives, differential forms and beyond - YouTube
+type: commons
 ---
 
 This is me explaining tensors, derivatives and differential forms, focusing mostly on motivation of the philosophy and also looking for no-brain symbolic calculation as a summary.

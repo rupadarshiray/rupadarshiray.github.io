@@ -6,7 +6,6 @@ tags:
   - watchparty
 title: Peter Hintz - Microlocal analysis
 aliases:
-  - Peter Hintz - Microlocal analysis
 type: commons
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/notes-2609_15.jpg
 ---

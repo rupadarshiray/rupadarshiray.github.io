@@ -1,8 +1,10 @@
 ---
 created: 2026-11-30T20:45:23
 modified: 2026-11-30T20:45:23
-tags: [reading]
+tags:
+  - reading
 title: Integrating over moduli
+type: commons
 ---
 
 ## Chronology

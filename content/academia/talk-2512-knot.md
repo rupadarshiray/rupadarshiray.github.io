@@ -6,6 +6,7 @@ tags:
   - talk/attended
 aliases: []
 title: Rama Mishra - Polynomial knot theory
+type: campus
 ---
 
 > [!abstract]

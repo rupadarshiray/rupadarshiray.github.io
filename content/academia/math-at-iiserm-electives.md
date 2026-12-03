@@ -4,7 +4,6 @@ modified: 2025-01-09T22:03:44
 tags:
 title: "Mathematics at IISER Mohali: Electives"
 aliases:
-  - "Mathematics at IISER Mohali: Electives"
 type: campus
 ---
 

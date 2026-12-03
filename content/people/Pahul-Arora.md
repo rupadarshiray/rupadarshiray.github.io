@@ -3,7 +3,7 @@ created: 2026-08-26T00:40:50
 modified: 2026-08-26T00:40:50
 tags: []
 title: Pahul Arora
-aliases: [Pahul, Pahul Arora]
+aliases:
 ---
 Pahul was my batchmate during [[my-masters-at-iiserm|my BSMS at IISER Mohali]].
 

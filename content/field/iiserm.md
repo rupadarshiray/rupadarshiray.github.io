@@ -7,7 +7,7 @@ tags:
   - book
   - library
 title: IISER Mohali
-aliases: [IISER Mohali]
+aliases:
 image: https://i.imgur.com/RIytSHQ.jpeg
 ---
 The IISER Mohali campus is a very pretty place if one goes out of their hostel rooms.

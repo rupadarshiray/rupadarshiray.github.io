@@ -5,7 +5,7 @@ tags:
   - school
   - talk/attended
 title: Summer School on Rigidity of Discrete Groups, June 30 – July 4, 2025 at IISER Mohali
-aliases: Summer School on Rigidity of Discrete Groups, June 30 – July 4, 2025 at IISER Mohali
+aliases:
 image: https://i.imgur.com/mMRbAyO.jpeg
 type: formal
 ---

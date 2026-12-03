@@ -4,8 +4,6 @@ modified: 2026-09-23T11:40:47
 tags: []
 title: Orange
 aliases:
-  - Orange (Jechyll)
-  - Jechyll
 ---
 Orange (Jechyll) is a BSMS graduate from IISER Tirupati. Among other things, they are interested in mathematical logic.
 

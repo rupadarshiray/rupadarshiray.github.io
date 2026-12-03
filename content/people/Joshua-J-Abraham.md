@@ -3,7 +3,7 @@ created: 2026-08-14T15:31:56
 modified: 2026-08-14T15:31:56
 tags: []
 title: Joshua J Abraham
-aliases: [Joshua J Abraham]
+aliases:
 ---
 Joshua was my senior at [[iiserm|IISER Mohali]].
 

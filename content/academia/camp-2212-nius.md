@@ -1,8 +1,13 @@
 ---
 created: 2022-12-31
 modified: 2026-12-03T11:09:25
-tags: [camp, fieldogue, photograph, lab]
+tags:
+  - camp
+  - fieldogue
+  - photograph
+  - lab
 title: NIUS 19.1 Physics camp at HBCSE (TIFR) Mumbai
+type: formal
 ---
 
 ![image](<https://i.imgur.com/pIHUfPr.jpg>)

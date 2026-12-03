@@ -4,7 +4,6 @@ modified: 2026-06-19T00:20:15
 tags: []
 title: My Masters at IISER Mohali
 aliases:
-  - My Masters at IISER Mohali
 type: campus
 ---
 

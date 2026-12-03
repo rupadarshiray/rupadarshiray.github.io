@@ -4,7 +4,7 @@ modified: 2026-09-21T14:46:56
 tags:
   - group
 title: The discord of 𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩
-aliases: 𝔐𝔞𝔵𝔦𝔪𝔞𝔩 ℑ𝔡𝔢𝔞𝔩
+aliases:
 ---
 
 [[Orange|Orange (Jechyll)]] started the Discord server, then called "IISER Math Forum", in August '24 after a similar sever died off. I joined it soon after.

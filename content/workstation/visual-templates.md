@@ -4,8 +4,6 @@ modified: 2026-04-02T21:27:06
 tags: []
 title: Visualization tools
 aliases:
-  - Desmos template
-  - vector field flow visual
 ---
 
 - Vector fields

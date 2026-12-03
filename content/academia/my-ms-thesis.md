@@ -6,7 +6,6 @@ tags:
   - note
 title: "My MS thesis at IISER Mohali: Measurable and quasiconformal rigidity of discrete groups"
 aliases:
-  - My MS thesis
 type: campus
 ---
 

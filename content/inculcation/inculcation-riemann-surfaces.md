@@ -4,7 +4,7 @@ modified: 2025-08-04T19:40:16
 tags:
   - Inculcation
 title: "Inculcation: complex analysis and Riemann surfaces, that is, complex 1-manifolds, complex algebraic curves, round/flat/hyperbolic surfaces and so on"
-aliases: Riemann surfaces, that is, complex 1-manifolds, complex algebraic curves, round/flat/hyperbolic surfaces and so on
+aliases:
 ---
 ###### 1
 

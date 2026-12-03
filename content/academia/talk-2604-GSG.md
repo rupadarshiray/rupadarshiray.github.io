@@ -5,6 +5,7 @@ tags:
   - talk/attended
 aliases: []
 title: Arnav Sinha - How to cut a cake fairly
+type: campus
 ---
 
 [[Arnav-Sinha|Arnav]] gave a talk in the GSG Seminar.

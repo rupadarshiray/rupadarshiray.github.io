@@ -2,7 +2,7 @@
 created: 2026-06-04T18:48:47
 modified: 2025-09-25T15:25:27
 tags: []
-aliases: [Image hosting sites]
+aliases:
 title: Image hosting sites
 ---
 
