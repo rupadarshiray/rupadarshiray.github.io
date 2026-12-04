@@ -4,7 +4,7 @@ modified: 2023-03-28T15:53:04
 tags:
   - reading/self
   - yt
-title: Derivatives, differential forms and beyond - YouTube
+title: Derivatives, differential forms and beyond
 type: commons
 ---
 

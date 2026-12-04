@@ -51,6 +51,9 @@ formulas:
 views:
   - type: cards
     name: Table
+    groupBy:
+      property: type
+      direction: ASC
     order:
       - title
       - file.tags
@@ -133,21 +136,23 @@ views:
     name: Table
     filters:
       and:
-        - type != 'formal'
+        - type != "formal"
         - not:
-            - file.hasTag('seminar')
+            - file.hasTag("seminar")
         - not:
-            - file.hasTag('talk')
+            - file.hasTag("talk")
         - not:
-            - file.hasTag('reading')
+            - file.hasTag("reading")
         - not:
-            - file.hasTag('problem')
+            - file.hasTag("problem")
         - not:
-            - file.hasTag('book')
+            - file.hasTag("book")
         - not:
-            - file.hasTag('course')
+            - file.hasTag("course")
         - not:
             - file.backlinks.contains(this.file)
+        - not:
+            - file.name.contains("excalidraw")
     groupBy:
       property: type
       direction: ASC
@@ -166,13 +171,6 @@ views:
 
 <!---
 
-- Introduction to differential forms
-- Symplectic manifolds and Hamiltonian flows
-- [[2512 Talk - Rigidity and deformations]]
-
-
-
-## 
 
 ```base
 views:
