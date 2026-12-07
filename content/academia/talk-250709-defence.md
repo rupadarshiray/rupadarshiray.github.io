@@ -13,7 +13,7 @@ type: campus
 > [!abstract]
 > On behalf of the Department of Mathematical Sciences, you are cordially invited to attend the open PhD thesis defence, the details of which are as follows:  
 >   
-> Student Name: Mr. Biswadeep Karmakar (PH20022) 
+> Student Name: Mr. [[Biswadeep-Karmakar|Biswadeep Karmakar]] (PH20022) 
 > 
 > Date: 09 July 2025 (Wednesday)  
 > Time : 05:00 PM  

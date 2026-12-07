@@ -10,7 +10,7 @@ My name is Rupadarshi Ray. I am from [[balurghat|Balurghat]], a town in the nort
 
 Almost everything in this website is human created. Please consider any error or typo as evidence to this fact.
 
-> I am going to attend the [[seminar-2612-surfaces|NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26]].
+> I am attending the [[seminar-2612-surfaces|NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26]].
 > ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png)
 > 
 

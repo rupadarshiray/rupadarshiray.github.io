@@ -11,7 +11,7 @@ title: NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dy
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png
 type: formal
 ---
-I am going to attend the [NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26](https://www.atmschools.org/school/2026/NCMW/gssmsd).
+I am attending the [NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26](https://www.atmschools.org/school/2026/NCMW/gssmsd).
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png)
 
@@ -27,14 +27,217 @@ I am going to attend the [NCMW ATM School on Geometric Structures on Surfaces, M
 
 ### Training sessions
 
-
-Each teacher for each course has agreed to give one training session, consisting of exercises for the students. Thus, 8 training sessions, of duration 1 and half hour each, will be distributed along the period of the school. Thus the training teachers will be the lecturers of the school. 
-
-The coordinator of the training sessions, who will help also the students in solving the exercises, will be Dr. Soumya Dey, Assistant Professor, Krea University.
+Each teacher for each course has agreed to give one training session, consisting of exercises for the students. Thus, 8 training sessions, of duration 1 and half hour each, will be distributed along the period of the school. Thus the training teachers will be the lecturers of the school.
 
 ### Interactive session
 
-
-Duration: 3 hours
-
 The last session of last two days of the workshop will consist of interactive sessions with the participants. Those who will have most actively participated to the program will be asked to give short talks on topics with their choice, the professors and the other students will comment.
+
+
+## Timetable
+
+- [x] 17:00 - 11:15 ⏳ 2026-12-05 From Balurghat STN to Varanasi JN
+
+
+- [x] 09:30 - 10:30 ⏳ 2026-12-07 Inauguration
+- [x] 11:00 - 12:00 ⏳ 2026-12-07 Prof Athanase Papadopoulos Lecture 1
+- [x] 12:00 - 13:00 ⏳ 2026-12-07 Prof Sumio Yamada Lecture 1
+- [x] 13:00 - 14:00 ⏳ 2026-12-07 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-07 Prof S. G. Dani Lecture 1
+- [x] 15:30 - 17:00 ⏳ 2026-12-07 Dr Shubhabrata Das Lecture 1
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-08 Prof Athanase Papadopoulos Lecture 2
+- [ ] 11:00 - 12:00 ⏳ 2026-12-08 Prof Hideki Miyachi Lecture 1
+- [ ] 12:00 - 13:00 ⏳ 2026-12-08 Prof Sumio Yamada Lecture 2
+- [ ] 13:00 - 14:00 ⏳ 2026-12-08 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-08 Dr Shubhabrata Das Lecture 2
+- [ ] 15:30 - 17:00 ⏳ 2026-12-08 Training Session 1
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-09 Prof Georgios Daskalopoulos Lecture 1
+- [ ] 11:00 - 12:00 ⏳ 2026-12-09 Prof Hideki Miyachi Lecture 2
+- [ ] 12:00 - 13:00 ⏳ 2026-12-09 Prof Sumio Yamada Lecture 3
+- [ ] 13:00 - 14:00 ⏳ 2026-12-09 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-09 Dr Shubhabrata Das Lecture 3
+- [ ] 15:30 - 17:00 ⏳ 2026-12-09 Training Session 2
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-10 Prof Georgios Daskalopoulos Lecture 2
+- [ ] 11:00 - 12:00 ⏳ 2026-12-10 Prof Hideki Miyachi Lecture 3
+- [ ] 12:00 - 13:00 ⏳ 2026-12-10 Prof Sumio Yamada Lecture 4
+- [ ] 13:00 - 14:00 ⏳ 2026-12-10 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-10 Dr Shubhabrata Das Lecture 4
+- [ ] 15:30 - 17:00 ⏳ 2026-12-10 Training Session 3
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-11 Prof Georgios Daskalopoulos Lecture 3
+- [ ] 11:00 - 12:00 ⏳ 2026-12-11 Prof Bankteshwar Tiwari Lecture 1
+- [ ] 12:00 - 13:00 ⏳ 2026-12-11 Prof Sumio Yamada Lecture 5
+- [ ] 13:00 - 14:00 ⏳ 2026-12-11 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-11 Dr Shubhabrata Das Lecture 5
+- [ ] 15:30 - 17:00 ⏳ 2026-12-11 Training Session 4
+
+- [ ] 09:00 - 21:00 ⏳ 2026-12-12 Free day
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 4
+- [ ] 11:00 - 12:00 ⏳ 2026-12-13 Prof Ingrid Irmer Lecture 1
+- [ ] 12:00 - 13:00 ⏳ 2026-12-13 Prof S. G. Dani Lecture 2
+- [ ] 13:00 - 14:00 ⏳ 2026-12-13 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 5
+- [ ] 15:30 - 17:00 ⏳ 2026-12-13 Training Session 5
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-14 Prof Athanase Papadopoulos Lecture 3
+- [ ] 11:00 - 12:00 ⏳ 2026-12-14 Prof Ingrid Irmer Lecture 2
+- [ ] 12:00 - 13:00 ⏳ 2026-12-14 Prof Kenichi Ohshika Lecture 1
+- [ ] 13:00 - 14:00 ⏳ 2026-12-14 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-14 Prof Hideki Miyachi Lecture 4
+- [ ] 15:30 - 17:00 ⏳ 2026-12-14 Training Session 6
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-15 Prof Athanase Papadopoulos Lecture 4
+- [ ] 11:00 - 12:00 ⏳ 2026-12-15 Prof Ingrid Irmer Lecture 3
+- [ ] 12:00 - 13:00 ⏳ 2026-12-15 Prof Kenichi Ohshika Lecture 2
+- [ ] 13:00 - 14:00 ⏳ 2026-12-15 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-15 Prof Hideki Miyachi Lecture 5
+- [ ] 15:30 - 17:00 ⏳ 2026-12-15 Training Session 7
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-16 Prof Athanase Papadopoulos Lecture 5
+- [ ] 11:00 - 12:00 ⏳ 2026-12-16 Prof Ingrid Irmer Lecture 4
+- [ ] 12:00 - 13:00 ⏳ 2026-12-16 Prof Kenichi Ohshika Lecture 3
+- [ ] 13:00 - 14:00 ⏳ 2026-12-16 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-16 Prof Bankteshwar Tiwari Lecture 2
+- [ ] 15:30 - 17:00 ⏳ 2026-12-16 IS1
+
+- [ ] 09:30 - 10:30 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 4
+- [ ] 11:00 - 12:00 ⏳ 2026-12-17 Prof Ingrid Irmer Lecture 5
+- [ ] 12:00 - 13:00 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 5
+- [ ] 13:00 - 14:00 ⏳ 2026-12-17 Lunch Break
+- [ ] 14:00 - 15:00 ⏳ 2026-12-17 IS2
+- [ ] 15:30 - 17:00 ⏳ 2026-12-17 Valedictory
+
+- [ ] 17:00 - 12:55⏳ 2026-12-18 From Varanasi JN to Balurghat STN
+
+## Notes
+
+### Professor Athanase Papadopoulos, CNRS and University of Strasbourg, France - The metric theory of Teichmuller spaces of surfaces
+
+[\[math/9801039\] Minimal stretch maps between hyperbolic surfaces](https://arxiv.org/abs/math/9801039)
+
+![image](<https://i.imgur.com/SVEihZo.jpg>)
+![image](<https://i.imgur.com/9n76jYY.jpg>)
+![image](<https://i.imgur.com/dMAGY9T.jpg>)
+![image](<https://i.imgur.com/JbEPpYc.jpg>)
+
+> [!question]
+> Study best Lipschitz maps between
+> - $n$-gons
+> - surfaces with general singular flat metrics
+> - hyperbolic triangles
+> - spherical triangles
+> - translation surfaces
+> - between more general surfaces
+
+## Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
+
+> [!summary] Course outline
+> 1. Introduction to convex geometry in $\R^{n}$
+> 2. Funk/Hilbert geometry for convex sets in $\R^{n}$
+> 3. Funk/Hilbert geometry for convex sets in $S^{n},\R\pmb{H}^{n}$
+> 4. Timelike Funk/Hilbert geometry
+> 5. Finsler structures and Busemann's theorem
+
+[Busemann's theorem - Wikipedia](https://en.wikipedia.org/wiki/Busemann%27s_theorem)
+
+#### 1. Introduction to convex geometry in $\R^{n}$
+
+> **Proposition:** $K_{1}\cap K_{2}$ is convex if $K_{1},K_{2}$ is convex
+
+> **Proposition:** $K_{1} \subseteq K_{2}\dots \subseteq K_{n}$ convex then $\bigcup_{i} K_{i}$ convex
+
+> **Proposition:** $K$ convex $\implies$ $\mathrm{int}(K), \overline{K}$ convex
+
+> **Proposition:** $A \subseteq \R^{n}$ be affine hyperplane, then $K\cap A$ is convex
+
+> **Proposition:** $K$ convex in $\R^{n}$ then $\exists!$ $A^{m}$ affine subspace such that $K \subseteq A^{m}$ and $m$ is smallest possible integer
+
+^s0zqsb
+
+> **Proposition:** Let $f:\R^{n}\to \R^{m}$ be affine, then $K \subseteq \R^{n}$ convex $\implies$ $f(K)\subseteq \R^{n}$ convex.
+
+> [!definition] Convex polyhedra
+> Let $P \subset \R^{n}$ is a **convex polyhedra** if $$ P = \bigcap_{1\leq i\leq n} \overline{H_{\pi_{i}}} $$ where $H_{\pi_{i}}$ is one of the open half-spaces by an affine hyperplane $\pi_{i}$.
+
+> [!definition] Convex hull
+> Let $X \subseteq \R^{n}$ then $$ \mathrm{convex}(X) := \bigcap_{\text{convex }K \supseteq X} K$$ is the **convex hull** of $X$.
+
+> [!definition] Supporting hyperplane
+> Let $K \subseteq \R^{n}$ be convex. Then $\pi$ is a **supporting hyperplane** of $K$ if $K \subseteq  \overline{H_{\pi}}$ and $\overline{K} \cap \pi \neq \emptyset$.
+
+**Remark:** Let $\pi_{x}$ for $x\in \partial K$ supporting hyperplane of $K$ $\iff$ $x\in K \cap  \overline{H_{\pi_{x}}}$.
+
+> [!definition] Strictly convex sets
+> $K$ if **strictly convex** if 
+> - for each $x,y\in K$ the open interval $(x,y)\subseteq \mathrm{int}(K)$
+> - $\iff$ $\partial K$ does not contain any open interval
+> - $\iff$ $\pi\cap \partial K = \left\{ x \right\}$ for supporting hyperplane $\pi$
+> - $\iff$ $x_{1}\neq x_{2}\in \partial K$ $\implies$ $\pi_{x_{1}}\neq \pi_{x_{2}}$
+> - $\iff$ for each linear functional $f\in (\R^{n})^{*}$, $f \vert_{K}$ has a max for $x\in \partial K$
+> - $\iff$ $\begin{aligned} \partial K &\to \mathrm{supphyp}(K)\\ b &\mapsto \pi_{b} \end{aligned}$ is a bijection
+
+> [!theorem]- $K \subseteq \R^{n}$ bounded convex closed $\implies$ $K= \mathrm{convex}(\mathrm{extreme}(K))$
+
+> [!theorem]- $K \subseteq \R^{n}$ closed, $\mathrm{int}(K)\neq \emptyset$ $\implies$ $K= \bigcap_{\pi\in \mathrm{supphyp}(K)} \overline{H_{\pi}}$
+
+> [!definition] 
+> Let $K$ convex closed. Then $P_{K}:\R^{n}\to K$ is the **nearest point projection** if for each $x\in \R^{n}$ $$ \norm{x-P_{K}(x)} = \min_{p\in K} \norm{x-p}  $$
+
+
+![image](<https://i.imgur.com/OTwk0lV.jpg>)
+
+
+The point $P_{K}(x)$ exists and is unique because of the following.
+
+- **(Existence)** $$x \mapsto \norm{x-p}^{2}  $$ is continuous, convex and proper $\implies$ a minimum is attained.
+- **(Uniqueness)** ![image](<https://i.imgur.com/i8Trnjz.jpg>)
+
+#### 2. Funk/Hilbert geometry for convex sets in $\R^{n}$
+
+> [!definition] 
+> A function $\delta:X\times X\to \R \cup \left\{ \infty \right\}$ is a **weak metric** if $\delta(x,x)=0$ and $$ \delta(x,y)+ \delta(y,z) \leq \delta(x,z) $$
+
+Let $K$ be convex, open.
+
+$$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$ 
+
+![image](<https://i.imgur.com/TUxgqnL.jpg>)
+
+
+> [!definition] Funk metric
+> Let $K \subseteq \R^{n}$ be a convex, open set. $$ F(x,y) := \log\frac{ \norm{x-b(x,y)} }{\norm{y-b(x,y)} } 1_{\left\{ x\neq y \right\}}$$
+
+> **Proposition:** $$ F(x,y) = \sup_{\pi\in \mathrm{supphyp}(K)} \log \frac{d(x,\pi)}{d(y,\pi)} $$
+
+![image](<https://i.imgur.com/dOaZoqs.jpg>)
+
+**Remark:** We have seen this already!
+
+> **Proposition:** Triangle inequality for $F$.
+
+- [I] $$ F(x,y)+ F(y,z) = \sup  > \sup_{\pi} \left( \log \frac{d(x,\pi)}{d(y,\pi)} + \log \frac{d(y,\pi)}{d(z,\pi)} \right)  = F(x,z)$$
+> [!definition] Geodesics in a weak metric space
+> Let $(X,\delta)$ be a weak metric. Then $\sigma:I\to X$ is a geodesic if $\forall a\leq b\leq c$ we have $$ \delta(\sigma(a),\sigma(c))= \delta(\sigma(a),\sigma(c)) + \delta(\sigma(b),\sigma(c))$$
+
+
+> **Proposition:** Equality in triangle-inequality $\iff$ the two pairs have a common supporting hyperplane
+
+![image](<https://i.imgur.com/cUWzNuI.jpg>)
+
+
+> **Proposition:** $K$ open, strictly convex $\implies$ "$F$-geodesics are unique"
+
+
+
+## Professor S.G. Dani, UM-DAE Centre for Excellence in Basic Sciences (CBS) Vidyanagari Campus of the University of Mumbai, Kalina, Mumbai - Automorphism groups of Lie groups
+
+ $$ \mor{Aut}(\R^{n})\isom \nit{GL}(n,\R) $$ $$ \mor{Aut}(T^{n})\isom \nit{GL}(n,\Z) $$
+
+## Dr. Shubhabrata Das, Presidency University, Kolkata - A crash course on the geometric group theory: through surface groups and the mapping class groups of surfaces
+
+
+![image](<https://i.imgur.com/9NzMDS4.jpg>)
