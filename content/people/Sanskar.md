@@ -5,7 +5,7 @@ tags: []
 title: Sanskar
 ---
 
-Sanskar is a BSMS graduate from IISER Tirupati, currently doing his PhD in Leiden, Netherlands, in some intersection of algebraic/complex geometry and number theory.
+Sanskar is a BSMS graduate from IISER Tirupati, turned ALGANT masters student and now currently doing their PhD in Leiden, Netherlands, in some intersection of algebraic/complex geometry and number theory.
 
 ## talking about o-minimality
 

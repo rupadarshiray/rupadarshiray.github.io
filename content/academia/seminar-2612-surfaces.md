@@ -143,6 +143,13 @@ The last session of last two days of the workshop will consist of interactive se
 
 
 
+![image](<https://i.imgur.com/kfW3YgQ.jpg>)
+
+![image](<https://i.imgur.com/vIewHr0.jpg>)
+
+![image](<https://i.imgur.com/qStCIT7.jpg>)
+
+
 ## Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
 
 > [!summary] Course outline
@@ -236,7 +243,7 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 
 > **Proposition:** Equality in triangle-inequality $\iff$ the two pairs have a common supporting hyperplane
 
-![image](<https://i.imgur.com/cUWzNuI.jpg>)
+![image](<https://i.imgur.com/75dWVWu.jpg>)
 
 
 > **Proposition:** $K$ open, strictly convex $\implies$ "$F$-geodesics are unique"
@@ -252,14 +259,14 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 
 ---
 
-
+![image](<https://i.imgur.com/Izchwzv.jpg>)
 
 ---
 
 
 > [!theorem]- **(Papadopoulos-Toryanov, Finsler structure of Funk metrics)** $$ F(x,y) = \inf \left\{  \int_{[a,b]} P_{K, \sigma} (\dot{\sigma}) \middle\vert  \sigma \text{ piecewise }\mathcal{C}^{1}  \right\} $$ where $$ P_{K,x}(v) = \frac{1}{\sup\left\{ t>0 \middle\vert x+tv \in K \right\}} $$
 
-
+![image](<https://i.imgur.com/ogv0v8o.jpg>)
 
 
 
@@ -305,7 +312,11 @@ $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 
 $$ \mathrm{MCG}(S):= \frac{\mor{Homeo}^{+}(S)}{\mathrm{isotopy}} $$
 
+![image](<https://i.imgur.com/WLLh5AI.jpg>)
+
 $$ \mathcal{S}(S) := \frac{\left\{ \text{non-trivial simple closed curves on }S \right\}}{\mathrm{isotopy}} $$
+
+![image](<https://i.imgur.com/wLDrn63.jpg>)
 
 > [!question]
 > How do complicated is the action $$ \mathrm{MCG}(S) \curvearrowright \mathcal{S}(S) $$ (dynamics of it)?
@@ -348,6 +359,8 @@ The action $I_{g} \curvearrowright \mathcal{PMF}$ is minimal, that is, $\mathcal
 
 Consider the Teichmuller space $\mathcal{T}_{g}$.
 
+![image](<https://i.imgur.com/VThxnft.jpg>)
+
 > [!definition] Teichmuller distance 
 > $$ d_{\mathcal{T}}(\chi_{1},\chi_{2}) := \frac{1}{2}  \inf \left\{ \log K(h) \middle\vert h:M_{1} \isom_{\mor{Diff}}M_{2}, h\circ f_{1} \sim f_{2} \right\}  $$
 
@@ -355,12 +368,16 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 
 > [!theorem]- **(Teichmuller)** $$\mathcal{T}_{g}\isom_{\cat{Top}} \begin{cases} \R^{2} & g-1\\ \R^{6g-6} & g\geq 2\end{cases}$$
 
-[[stem.R2.C.classif]]
+![image](<https://i.imgur.com/MTOtZgN.jpg>)
 
+![image](<https://i.imgur.com/u854VE1.jpg>)
+![image](<https://i.imgur.com/262jEfY.jpg>)
+![image](<https://i.imgur.com/M2bIh9Q.jpg>)
+
+![image](<https://i.imgur.com/Uw4hs8t.jpg>)
 #### 3. Thurston theory
 
 ##### 3.1 Measured folitations
-
 
 > [!definition] Measured foliation
 > A **measured foliation** $F$ on $\Sigma_{g}$ (smooth 2-manifold) with singularities $x_{1},\dots x_{n}$ of order $k_{1},\dots,k_{n}\geq 0$ consists of 
@@ -370,3 +387,12 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 > 	- for all $x_{i}$, there exists local chat $$ \begin{aligned} z=u+iv: V&\to \C \\ x_{i} &\mapsto 0 \end{aligned} $$ such that $\varphi_{\alpha}=\Im (z^{k_{i} /2}\dd{z})$ on $U_{\alpha}\cap V$ for some branch of $z^{k_{i} / 2}$ 
 
 
+
+
+![image](<https://i.imgur.com/kQEEwnI.jpg>)
+
+![image](<https://i.imgur.com/MPYK3xW.jpg>)
+
+![image](<https://i.imgur.com/RsJHATR.jpg>)
+
+![image](<https://i.imgur.com/kQEEwnI.jpg>)
