@@ -34,3 +34,7 @@ Between July and Noevember '26, I was studying various open questions related to
 
 ## Searching for purely hyperbolic free groups without Cannon-Thurston extensions
 
+
+I tried to construct a discrete, finitely generated, purely hyperbolic-type, free subgroup of $\mor{Isom}(\R \pmb{H}^4)$ whose orbit map does not admit a Cannon-Thurston map, using combination theorems etc. This did not work out. Maybe one can construct the space of all such discrete free subgroups of $\mor{Isom}(\R \pmb{H}^4)$ and find some way to prove/disprove the existence of ones without CT maps. Every "limits of limit sets" theorem I saw is either for $d=3$ or assumes a CT map of the limiting group.
+
+Then I finally found a way to do it in high dimensions $d$ and wrote it up in [[print-2612-free|A real hyperbolic convex cocompact group with a free subgroup without Cannon-Thurston map and another free subgroup with proper conjugation]].

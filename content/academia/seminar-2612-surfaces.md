@@ -46,12 +46,12 @@ The last session of last two days of the workshop will consist of interactive se
 - [x] 14:00 - 15:00 ⏳ 2026-12-07 Prof S. G. Dani Lecture 1
 - [x] 15:30 - 17:00 ⏳ 2026-12-07 Dr Shubhabrata Das Lecture 1
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-08 Prof Athanase Papadopoulos Lecture 2
-- [ ] 11:00 - 12:00 ⏳ 2026-12-08 Prof Hideki Miyachi Lecture 1
-- [ ] 12:00 - 13:00 ⏳ 2026-12-08 Prof Sumio Yamada Lecture 2
-- [ ] 13:00 - 14:00 ⏳ 2026-12-08 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-08 Dr Shubhabrata Das Lecture 2
-- [ ] 15:30 - 17:00 ⏳ 2026-12-08 Training Session 1
+- [x] 09:30 - 10:30 ⏳ 2026-12-08 Prof Athanase Papadopoulos Lecture 2 ✅ 2026-12-08
+- [x] 11:00 - 12:00 ⏳ 2026-12-08 Prof Hideki Miyachi Lecture 1 ✅ 2026-12-08
+- [x] 12:00 - 13:00 ⏳ 2026-12-08 Prof Sumio Yamada Lecture 2 ✅ 2026-12-08
+- [x] 13:00 - 14:00 ⏳ 2026-12-08 Lunch Break ✅ 2026-12-08
+- [x] 14:00 - 15:00 ⏳ 2026-12-08 Dr Shubhabrata Das Lecture 2 ✅ 2026-12-08
+- [x] 15:30 - 17:00 ⏳ 2026-12-08 Training Session 1 ✅ 2026-12-08
 
 - [ ] 09:30 - 10:30 ⏳ 2026-12-09 Prof Georgios Daskalopoulos Lecture 1
 - [ ] 11:00 - 12:00 ⏳ 2026-12-09 Prof Hideki Miyachi Lecture 2
@@ -117,10 +117,16 @@ The last session of last two days of the workshop will consist of interactive se
 
 ### Professor Athanase Papadopoulos, CNRS and University of Strasbourg, France - The metric theory of Teichmuller spaces of surfaces
 
+
+#### Minimal Lipschitz maps between hyperbolic surfaces
+
 [\[math/9801039\] Minimal stretch maps between hyperbolic surfaces](https://arxiv.org/abs/math/9801039)
 
 ![image](<https://i.imgur.com/SVEihZo.jpg>)
 ![image](<https://i.imgur.com/9n76jYY.jpg>)
+
+#### Analogous theory with hyperbolic surfaces
+
 ![image](<https://i.imgur.com/dMAGY9T.jpg>)
 ![image](<https://i.imgur.com/JbEPpYc.jpg>)
 
@@ -132,6 +138,10 @@ The last session of last two days of the workshop will consist of interactive se
 > - spherical triangles
 > - translation surfaces
 > - between more general surfaces
+
+#### Back to hyperbolic surfaces
+
+
 
 ## Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
 
@@ -167,7 +177,7 @@ The last session of last two days of the workshop will consist of interactive se
 > Let $X \subseteq \R^{n}$ then $$ \mathrm{convex}(X) := \bigcap_{\text{convex }K \supseteq X} K$$ is the **convex hull** of $X$.
 
 > [!definition] Supporting hyperplane
-> Let $K \subseteq \R^{n}$ be convex. Then $\pi$ is a **supporting hyperplane** of $K$ if $K \subseteq  \overline{H_{\pi}}$ and $\overline{K} \cap \pi \neq \emptyset$.
+> Let $K \subseteq \R^{n}$ be convex. Then $\pi$ is a **supporting hyperplane** of $K$ if $K \subseteq  \overline{H_{\pi}}$ and $\overline{K} \cap \pi \neq \emptyset$. ^gzp8yr
 
 **Remark:** Let $\pi_{x}$ for $x\in \partial K$ supporting hyperplane of $K$ $\iff$ $x\in K \cap  \overline{H_{\pi_{x}}}$.
 
@@ -184,7 +194,7 @@ The last session of last two days of the workshop will consist of interactive se
 
 > [!theorem]- $K \subseteq \R^{n}$ closed, $\mathrm{int}(K)\neq \emptyset$ $\implies$ $K= \bigcap_{\pi\in \mathrm{supphyp}(K)} \overline{H_{\pi}}$
 
-> [!definition] 
+> [!definition] Nearest point projection
 > Let $K$ convex closed. Then $P_{K}:\R^{n}\to K$ is the **nearest point projection** if for each $x\in \R^{n}$ $$ \norm{x-P_{K}(x)} = \min_{p\in K} \norm{x-p}  $$
 
 
@@ -211,7 +221,7 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 > [!definition] Funk metric
 > Let $K \subseteq \R^{n}$ be a convex, open set. $$ F(x,y) := \log\frac{ \norm{x-b(x,y)} }{\norm{y-b(x,y)} } 1_{\left\{ x\neq y \right\}}$$
 
-> **Proposition:** $$ F(x,y) = \sup_{\pi\in \mathrm{supphyp}(K)} \log \frac{d(x,\pi)}{d(y,\pi)} $$
+> [!theorem]- **(Variational formulation)** $$ F(x,y) = \sup_{\pi\in \mathrm{supphyp}(K)} \log \frac{d(x,\pi)}{d(y,\pi)} $$
 
 ![image](<https://i.imgur.com/dOaZoqs.jpg>)
 
@@ -219,7 +229,7 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 
 > **Proposition:** Triangle inequality for $F$.
 
-- [I] $$ F(x,y)+ F(y,z) = \sup  > \sup_{\pi} \left( \log \frac{d(x,\pi)}{d(y,\pi)} + \log \frac{d(y,\pi)}{d(z,\pi)} \right)  = F(x,z)$$
+- [I] $$ F(x,y)+ F(y,z) \geq \sup_{\pi} \left( \log \frac{d(x,\pi)}{d(y,\pi)} + \log \frac{d(y,\pi)}{d(z,\pi)} \right)  = F(x,z)$$
 > [!definition] Geodesics in a weak metric space
 > Let $(X,\delta)$ be a weak metric. Then $\sigma:I\to X$ is a geodesic if $\forall a\leq b\leq c$ we have $$ \delta(\sigma(a),\sigma(c))= \delta(\sigma(a),\sigma(c)) + \delta(\sigma(b),\sigma(c))$$
 
@@ -232,6 +242,38 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 > **Proposition:** $K$ open, strictly convex $\implies$ "$F$-geodesics are unique"
 
 
+----
+
+> **Proposition:** $K$ convex $\implies$ $F$ is convex in the second slot, that is $$ \dvf{^{2}}{t^{2}} \bigg\vert_{t=0} F(x,s(t))\geq 0 $$
+
+
+- [I] $$  \dvf{^{2}}{t^{2}} \bigg\vert_{t=0} \log \frac{d(x,\pi)}{d(s(t),\pi)} =  \frac{\ip{-\nu, \dot{s}(t)}^{2}}{d(s(t), \pi)^{2}} \geq 0 $$
+	- As supremum of convex functions is convex, we coclude $F$ is convex in the second slot.
+
+---
+
+
+
+---
+
+
+> [!theorem]- **(Papadopoulos-Toryanov, Finsler structure of Funk metrics)** $$ F(x,y) = \inf \left\{  \int_{[a,b]} P_{K, \sigma} (\dot{\sigma}) \middle\vert  \sigma \text{ piecewise }\mathcal{C}^{1}  \right\} $$ where $$ P_{K,x}(v) = \frac{1}{\sup\left\{ t>0 \middle\vert x+tv \in K \right\}} $$
+
+
+
+
+
+$$\begin{aligned}  \frac{1}{P_{K,x}(v)} &= \inf_{\pi} d(x,T(x,v,\pi)) \\ & = \inf_{\pi} \frac{d(x,\pi)}{\ip{\hat{\nu}_{\pi},v } } \\&= \sup_{\pi} \frac{\ip{\hat{\nu}_{\pi} ,v  }}{d(x,\pi)}  \end{aligned}$$
+which is convex in $v$, as it is supremum of linear ($\implies$convex) functionals!
+
+Therefore, we have three representations of the Funk metric.
+
+### 3. Funk/Hilbert geometry for convex sets in $S^{n},\R\pmb{H}^{n}$
+
+In definition
+![[seminar-2612-surfaces#^gzp8yr]]
+$\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
+
 
 ## Professor S.G. Dani, UM-DAE Centre for Excellence in Basic Sciences (CBS) Vidyanagari Campus of the University of Mumbai, Kalina, Mumbai - Automorphism groups of Lie groups
 
@@ -241,3 +283,90 @@ $$ \mathrm{supphyp}(K) = \bigcup_{b\in \partial K} \mathrm{supphyp}(K)_{b} $$
 
 
 ![image](<https://i.imgur.com/9NzMDS4.jpg>)
+
+### Professor Hideki Miyachi, Kanazawa University, Kanazawa, Japan - Dynamics of subgroups of the mapping class group
+
+
+> [!abstract]
+> The mapping class group of a closed orientable surface of genus at least two acts naturally on the space of projective measured laminations (PML). In these 4 lectures, I will discuss the dynamics of this action when restricted to subgroups. I will begin with some background in Teichmuller theory and low-dimensional topology. I will also discuss the limit sets of subgroups of the mapping class group. One subgroup of particular interest is the Torelli group, which consists of the mapping classes that act trivially on the first homology of the surface. One of the goals of the course is to show that its action on PML is not ergodic with respect to the Thurston measure class.
+
+
+> [!summary] Course outline
+> 
+> 1. Introduction
+> 2. Teichmuller theory
+> 3. Thurston theory
+> 4. The limit sets of subgroups of MCGs
+> 5. Geometric and function theory on Teichmuller space
+> 6. Dynamics of the Torelli group
+
+
+#### 1. Introduction
+
+$$ \mathrm{MCG}(S):= \frac{\mor{Homeo}^{+}(S)}{\mathrm{isotopy}} $$
+
+$$ \mathcal{S}(S) := \frac{\left\{ \text{non-trivial simple closed curves on }S \right\}}{\mathrm{isotopy}} $$
+
+> [!question]
+> How do complicated is the action $$ \mathrm{MCG}(S) \curvearrowright \mathcal{S}(S) $$ (dynamics of it)?
+
+
+We look at the Torelli group.
+
+Consider $$ H_{1}(S,\Z) $$ 
+
+It's the count of "holes" in $S$.
+
+
+
+
+
+> [!question]
+> How complicated is the action $I_{g} \curvearrowright \mathcal{S}$?
+
+
+
+> [!tldr]
+> We will define space $\mathcal{PMF}$ of projective measured foliations and topologically $$ \mathcal{PMF} \isom \begin{cases} S^{1} & g=1\\ S^{6g-7} & g\geq 2 \end{cases} $$
+> and it *contains* $\mathcal{S}$ as a dense subset.
+> And the space also admits a "natural" (in terms of the action) Borel probability measure.
+> 
+> 
+> 
+
+> [!tldr] Goal
+> The action $I_{g} \curvearrowright \mathcal{PMF}$ is **not** ergodic, that is, there exist a Borel subset $A \subseteq \mathcal{PMF}$ such that $A$ is $I_{g}$-invariant and $A$ is neither null or full.
+
+The action $I_{g} \curvearrowright \mathcal{PMF}$ is minimal, that is, $\mathcal{PMF}$ is the minimal $I_{g}$-invariant closed subset. (However, note $\mor{MCG} \curvearrowright \mathcal{S}$ is not transitive!)
+
+> [!theorem]- **(Masur)** $\mor{MCG}\curvearrowright \mathcal{PMF}$ is ergodic.
+
+
+
+#### 2. Teichmuller theory
+
+
+Consider the Teichmuller space $\mathcal{T}_{g}$.
+
+> [!definition] Teichmuller distance 
+> $$ d_{\mathcal{T}}(\chi_{1},\chi_{2}) := \frac{1}{2}  \inf \left\{ \log K(h) \middle\vert h:M_{1} \isom_{\mor{Diff}}M_{2}, h\circ f_{1} \sim f_{2} \right\}  $$
+
+> [!theorem]- $(\mathcal{T_{g}}, d_{\mathcal{T}})$ is a complete metric space.
+
+> [!theorem]- **(Teichmuller)** $$\mathcal{T}_{g}\isom_{\cat{Top}} \begin{cases} \R^{2} & g-1\\ \R^{6g-6} & g\geq 2\end{cases}$$
+
+[[stem.R2.C.classif]]
+
+#### 3. Thurston theory
+
+##### 3.1 Measured folitations
+
+
+> [!definition] Measured foliation
+> A **measured foliation** $F$ on $\Sigma_{g}$ (smooth 2-manifold) with singularities $x_{1},\dots x_{n}$ of order $k_{1},\dots,k_{n}\geq 0$ consists of 
+> - a cover $\left\{ U_{\alpha} \right\}_{\alpha\in A}$ of $\Sigma_{g} \setminus \left\{ x_{1},\dots,x_{g} \right\}$
+> - a non-vanishing, closed $\varphi_{\alpha}\in \Omega^{1}(U_{\alpha})$ for each $\alpha\in A$
+> 	- $\varphi_{\alpha}= \pm \varphi_{\beta}$ on $U_{\alpha}\cap U_{\beta}$
+> 	- for all $x_{i}$, there exists local chat $$ \begin{aligned} z=u+iv: V&\to \C \\ x_{i} &\mapsto 0 \end{aligned} $$ such that $\varphi_{\alpha}=\Im (z^{k_{i} /2}\dd{z})$ on $U_{\alpha}\cap V$ for some branch of $z^{k_{i} / 2}$ 
+
+

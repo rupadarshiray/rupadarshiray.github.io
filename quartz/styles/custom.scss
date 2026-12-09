@@ -3,15 +3,6 @@
 
 // put your custom CSS here!
 
-// MathJax display mathematics
-mjx-container[display="true"] {
-  display: block !important;
-  text-align: center;
-  margin: 1em 0;
-  overflow-x: auto;
-  max-width: 100%;
-}
-
 /* =========================================
    LATIN MODERN SANS
    ========================================= */
@@ -298,7 +289,7 @@ $callouts: (
 
 // Custom mathematical icons
 $math-icons: (
-  "definition": callout-svg("M22 2 7 22 5 12 2 9Z"),
+  "definition": url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath fill='black' d='M477.9 75.5c4.5-11.8 1.7-25.2-7.2-34.1s-22.3-11.8-34.1-7.2l-416 160C7.9 199-.3 211.2 0 224.7s9.1 25.4 21.9 29.6l176.8 58.9 58.9 176.8c4.3 12.8 16.1 21.6 29.6 21.9s25.7-7.9 30.6-20.5l160-416z'/%3E%3C/svg%3E"),
   "theorem":    callout-svg("M4 19V5Q4 3 6 3H20V21H6Q2 21 4 19ZM4 17H20M8 7H16M8 11H16"),
   "intuition":  callout-svg("M9 18H15M10 22H14M8 15C1 7 8 1 12 2C20 2 23 11 16 15L15 18H9Z"),
   "axioms":     callout-svg("M12 2 15 9 22 9 17 14 19 22 12 18 5 22 7 14 2 9 9 9Z"),
@@ -402,12 +393,25 @@ $math-icons: (
   }
 }
 
-.callout[data-callout="definition"] > .callout-title > .callout-icon::after {
-    content: "Definition." !important;
-    /* grid-area: after;
-      white-space: pre-wrap;
-      padding-left: 5px;
-      font-weight: 500; */
+.callout[data-callout="definition"] {
+  > .callout-title > .callout-title-inner {
+    display: flex !important;
+    align-items: baseline;
+    flex-wrap: wrap;
+    column-gap: 0.3em;
+
+    &::before {
+      content: "Definition.";
+      font-weight: 700;
+      white-space: nowrap;
+      display: inline;
+    }
+
+    > p {
+      display: inline;
+      margin: 0 !important;
+    }
+  }
 }
 
 /* =========================================
@@ -686,4 +690,123 @@ article img[alt^="polaroid"] {
   li:has(> a[href$=".excalidraw.md"]) {
     display: none !important;
   }
+}
+
+/* =========================================
+   COMPACT CALLOUT SPACING
+   ========================================= */
+
+.callout > .callout-content {
+
+  // Normal paragraph spacing
+  p {
+    margin-block: 0.4em;
+  }
+
+  // Display mathematics
+  mjx-container[display="true"] {
+    display: block !important;
+    text-align: center !important;
+
+    margin-block: 0.4em !important;
+    padding-block: 0 !important;
+
+    overflow-x: auto;
+    max-width: 100%;
+  }
+
+  // Remove extra spacing from math-only paragraphs
+  p:has(> mjx-container[display="true"]:only-child) {
+    margin-block: 0em !important;
+    padding-block: 0;
+
+    > mjx-container[display="true"] {
+      margin-block: 0 !important;
+    }
+  }
+
+article blockquote > div > mjx-container.MathJax > svg {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+  // Display math wrappers, if present
+  .math-display {
+    margin-block: 0.4em;
+    padding-block: 0;
+  }
+
+  // Compact lists
+  ul,
+  ol {
+    margin-block: 0.35em;
+  }
+
+  // Reduce the gap between a paragraph and a list
+  p:has(+ ul),
+  p:has(+ ol) {
+    margin-bottom: 0.15em;
+  }
+
+  p + ul,
+  p + ol {
+    margin-top: 0.15em;
+  }
+
+  // Paragraphs within list items
+  li > p {
+    margin-block: 0.2em;
+  }
+
+  // Nested lists
+  li > ul,
+  li > ol {
+    margin-block: 0.15em;
+  }
+
+  // Preserve the existing callout edge spacing
+  > :first-child {
+    margin-top: 0 !important;
+  }
+
+  > :last-child {
+    margin-bottom: 0 !important;
+  }
+}
+
+/* Primary-style idea checkbox: - [I] */
+
+input[type="checkbox"][data-task="I"],
+li[data-task="I"] > input[type="checkbox"],
+li[data-task="I"] > p > input[type="checkbox"] {
+  appearance: none !important;
+  background: #e4a058 !important;
+  border: none !important;
+  width: 1em;
+  height: 1em;
+  position: relative;
+  vertical-align: middle;
+
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.922,7.113A5,5,0,0,1,14,16.578V20a2,2,0,0,1-4,0V16.578A5,5,0,0,1,10.922,7.113ZM13,4V3a1,1,0,0,0-2,0V4a1,1,0,0,0,2,0Zm5.707,1.293a1,1,0,0,0-1.414,0L16.586,6A1,1,0,1,0,18,7.414l.707-.707A1,1,0,0,0,18.707,5.293ZM5.293,18.707a1,1,0,0,0,1.414,0L7.414,18A1,1,0,0,0,6,16.586l-.707.707A1,1,0,0,0,5.293,18.707ZM21,11H20a1,1,0,0,0,0,2h1a1,1,0,0,0,0-2ZM4,11H3a1,1,0,0,0,0,2H4a1,1,0,0,0,0-2Zm14,5.586A1,1,0,0,0,16.586,18l.707.707a1,1,0,0,0,1.414-1.414ZM6.707,5.293A1,1,0,0,0,5.293,6.707L6,7.414A1,1,0,0,0,7.414,6Z'/%3E%3C/svg%3E") center / contain no-repeat;
+
+  &::before,
+  &::after {
+    content: none !important;
+  }
+}
+
+/* Keep idea tasks at normal text colour */
+li[data-task="I"],
+li[data-task="I"] > p,
+li[data-task="I"] > span {
+  color: var(--darkgray) !important;
+  text-decoration: none !important;
+  opacity: 1 !important;
+}
+
+/* Prevent the lightbulb itself from being muted */
+li[data-task="I"] input[type="checkbox"],
+input[type="checkbox"][data-task="I"] {
+  opacity: 1 !important;
+  filter: none !important;
 }
