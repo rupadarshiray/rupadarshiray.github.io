@@ -3,6 +3,8 @@ created: 2026-12-09T10:53:12
 modified: 2026-12-09T10:53:12
 tags: [preprint]
 title: A real hyperbolic convex cocompact group with a free subgroup without Cannon-Thurston map and another free subgroup with proper conjugation
+url: https://arxiv.org/abs/2612.12693
+project: [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]]
 ---
 
 <div style="background:#ffffff;color:#1c1a17;border:1px solid #dad8d6;border-radius:3px;overflow:hidden;margin:1.5rem 0;font-family:'IBM Plex Sans',Arial,sans-serif;font-size:14px;line-height:1.6;">
@@ -19,9 +21,6 @@ title: A real hyperbolic convex cocompact group with a free subgroup without Can
   <div style="padding:20px;">
     <div style="font-size:12px;color:#666666;margin-bottom:12px;">
       [Submitted on 25 Nov 2026]
-    </div>
-    <div style="font-size:24px;font-weight:600;line-height:1.35;color:#1c1a17;margin-bottom:14px;">
-      A real hyperbolic convex cocompact group with a free subgroup without Cannon-Thurston map and another free subgroup with proper conjugation
     </div>
     <div style="font-size:15px;margin-bottom:18px;">
       Authors: <a href="https://arxiv.org/search/math?query=Ray%2C+Rupadarshi&searchtype=author&abstracts=show&order=-announced_date_first&size=200" style="color:#1565c0;text-decoration:underline;">Rupadarshi Ray</a>

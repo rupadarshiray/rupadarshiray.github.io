@@ -27,7 +27,7 @@ I am attending the [NCMW ATM School on Geometric Structures on Surfaces, Moduli 
 
 ### Training sessions
 
-Each teacher for each course has agreed to give one training session, consisting of exercises for the students. Thus, 8 training sessions, of duration 1 and half hour each, will be distributed along the period of the school. Thus the training teachers will be the lecturers of the school.
+Each teacher for each course has agreed to give one training session, consisting of exercises for the students. Thus, 8 training sessions, of duration 1 and half hour each, will be distributed along the period of the school. Thus, the training teachers will be the lecturers of the school.
 
 ### Interactive session
 
@@ -53,21 +53,21 @@ The last session of last two days of the workshop will consist of interactive se
 - [x] 14:00 - 15:00 ⏳ 2026-12-08 Dr Shubhabrata Das Lecture 2 ✅ 2026-12-08
 - [x] 15:30 - 17:00 ⏳ 2026-12-08 Training Session 1 ✅ 2026-12-08
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-09 Prof Georgios Daskalopoulos Lecture 1
-- [ ] 11:00 - 12:00 ⏳ 2026-12-09 Prof Hideki Miyachi Lecture 2
-- [ ] 12:00 - 13:00 ⏳ 2026-12-09 Prof Sumio Yamada Lecture 3
-- [ ] 13:00 - 14:00 ⏳ 2026-12-09 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-09 Dr Shubhabrata Das Lecture 3
-- [ ] 15:30 - 17:00 ⏳ 2026-12-09 Training Session 2
+- [x] 09:30 - 10:30 ⏳ 2026-12-09 
+- [x] 11:00 - 12:00 ⏳ 2026-12-09 Prof Hideki Miyachi Lecture 2
+- [x] 12:00 - 13:00 ⏳ 2026-12-09 Prof Sumio Yamada Lecture 3
+- [x] 13:00 - 14:00 ⏳ 2026-12-09 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-09 Dr Shubhabrata Das Lecture 3
+- [x] 15:30 - 17:00 ⏳ 2026-12-09 Training Session 2
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-10 Prof Georgios Daskalopoulos Lecture 2
-- [ ] 11:00 - 12:00 ⏳ 2026-12-10 Prof Hideki Miyachi Lecture 3
-- [ ] 12:00 - 13:00 ⏳ 2026-12-10 Prof Sumio Yamada Lecture 4
-- [ ] 13:00 - 14:00 ⏳ 2026-12-10 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-10 Dr Shubhabrata Das Lecture 4
-- [ ] 15:30 - 17:00 ⏳ 2026-12-10 Training Session 3
+- [x] 09:30 - 10:30 ⏳ 2026-12-10 Prof Georgios Daskalopoulos Lecture 1
+- [x] 11:00 - 12:00 ⏳ 2026-12-10 Prof Hideki Miyachi Lecture 3
+- [x] 12:00 - 13:00 ⏳ 2026-12-10 Prof Sumio Yamada Lecture 4
+- [x] 13:00 - 14:00 ⏳ 2026-12-10 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-10 Dr Shubhabrata Das Lecture 4
+- [x] 15:30 - 17:00 ⏳ 2026-12-10 Training Session 3
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-11 Prof Georgios Daskalopoulos Lecture 3
+- [ ] 09:30 - 10:30 ⏳ 2026-12-11 Prof Georgios Daskalopoulos Lecture 2
 - [ ] 11:00 - 12:00 ⏳ 2026-12-11 Prof Bankteshwar Tiwari Lecture 1
 - [ ] 12:00 - 13:00 ⏳ 2026-12-11 Prof Sumio Yamada Lecture 5
 - [ ] 13:00 - 14:00 ⏳ 2026-12-11 Lunch Break
@@ -76,7 +76,7 @@ The last session of last two days of the workshop will consist of interactive se
 
 - [ ] 09:00 - 21:00 ⏳ 2026-12-12 Free day
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 4
+- [ ] 09:30 - 10:30 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 3
 - [ ] 11:00 - 12:00 ⏳ 2026-12-13 Prof Ingrid Irmer Lecture 1
 - [ ] 12:00 - 13:00 ⏳ 2026-12-13 Prof S. G. Dani Lecture 2
 - [ ] 13:00 - 14:00 ⏳ 2026-12-13 Lunch Break
@@ -291,7 +291,7 @@ $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 
 ![image](<https://i.imgur.com/9NzMDS4.jpg>)
 
-### Professor Hideki Miyachi, Kanazawa University, Kanazawa, Japan - Dynamics of subgroups of the mapping class group
+## Professor Hideki Miyachi, Kanazawa University, Kanazawa, Japan - Dynamics of subgroups of the mapping class group
 
 
 > [!abstract]
@@ -308,7 +308,7 @@ $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 > 6. Dynamics of the Torelli group
 
 
-#### 1. Introduction
+### 1. Introduction
 
 $$ \mathrm{MCG}(S):= \frac{\mor{Homeo}^{+}(S)}{\mathrm{isotopy}} $$
 
@@ -316,7 +316,7 @@ $$ \mathrm{MCG}(S):= \frac{\mor{Homeo}^{+}(S)}{\mathrm{isotopy}} $$
 
 $$ \mathcal{S}(S) := \frac{\left\{ \text{non-trivial simple closed curves on }S \right\}}{\mathrm{isotopy}} $$
 
-![image](<https://i.imgur.com/wLDrn63.jpg>)
+
 
 > [!question]
 > How do complicated is the action $$ \mathrm{MCG}(S) \curvearrowright \mathcal{S}(S) $$ (dynamics of it)?
@@ -330,7 +330,7 @@ It's the count of "holes" in $S$.
 
 
 
-
+![image](<https://i.imgur.com/wLDrn63.jpg>)
 
 > [!question]
 > How complicated is the action $I_{g} \curvearrowright \mathcal{S}$?
@@ -354,7 +354,7 @@ The action $I_{g} \curvearrowright \mathcal{PMF}$ is minimal, that is, $\mathcal
 
 
 
-#### 2. Teichmuller theory
+### 2. Teichmuller theory
 
 
 Consider the Teichmuller space $\mathcal{T}_{g}$.
@@ -375,9 +375,9 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 ![image](<https://i.imgur.com/M2bIh9Q.jpg>)
 
 ![image](<https://i.imgur.com/Uw4hs8t.jpg>)
-#### 3. Thurston theory
+### 3. Thurston theory
 
-##### 3.1 Measured folitations
+#### 3.1 Measured foliations
 
 > [!definition] Measured foliation
 > A **measured foliation** $F$ on $\Sigma_{g}$ (smooth 2-manifold) with singularities $x_{1},\dots x_{n}$ of order $k_{1},\dots,k_{n}\geq 0$ consists of 
@@ -395,4 +395,145 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 
 ![image](<https://i.imgur.com/RsJHATR.jpg>)
 
-![image](<https://i.imgur.com/kQEEwnI.jpg>)
+
+
+
+## Professor Georgios Daskalopoulos, Brown University, USA - Harmonic Maps, laminations and foliations
+
+> [!summary] Course outline
+> 
+> 1. Basics on harmonic maps to non-positively curved manifold, uniqueness
+> 2. Existence of the homotopy problem, equivariant problem (Donaldson-Corlette theorem)
+> 3. $p$-harmonic, best Lipschitz and $\infty$-harmonic
+> 4. Conservation laws, Holomorphic quadratic differentials
+> 5. Holomorphic quadratic differentials and earthquakes
+
+
+### Harmonic maps
+
+Let $M, N$ be Riemannian manifolds where $M$ is (usually) closed and $N$ is $\mathrm{CAT}(0)$, that is, it is complete and sectional curvature $\kappa_{N}\leq 0$. Fix a homotopy class $\mathscr{C}$ of a map $$ f_{0}:M \to N $$
+
+Then choose $f\in \mathscr{C}$ such that $f\in W^{1,2}_{\mathrm{loc}}(M,N), f\in L^{2}_{\mathrm{loc}}, \dd{f}\in L^{2}_{\mathrm{loc}}$. For coordinates $\left\{ x^{\alpha} \right\}$ on $M$ and $\left\{ y^{i} \right\}$ on $N$ we have $$ \dd{f} = \pdvf{f^{i}}{x^{\alpha}}  \dd{x^{\alpha}} \pdvf{}{y^{i}} \circ f$$ and $$ \left\vert \dd{f} \right\vert ^{2} = \pdvf{f^{i}}{x^{\alpha}} \pdvf{f^{j}}{x^{\beta}} \g_{M}^{\alpha\beta}  h_{ij} \circ f$$
+Then consider
+
+> [!definition] $$ \begin{aligned} E: W^{1,2} (M,N) &\to [0, \infty) \\ E(f) &:= \frac{1}{2} \int_{M} \left\vert \dd{f} \right\vert^{2 } \lambda_{M}  \end{aligned}   $$ 
+
+
+and 
+
+> [!definition] $f$ is harmonic if $f$ is a critical point of $E$. 
+
+This means for charts $x^{\alpha},y^{i}$ on $M,N$, and every family $f_{t}$ with $f_{0}=f$, $\dvf{}{t}\vert_{t=0} f_{t} = \psi\in \mathcal{C}^{\infty}(f^{*}\T N)$ we have $$\begin{aligned} 0= \dvf{}{t} \vert_{t=0} E(f_{t}) &= \int_{M} \ip{\nabla_{t} \dd{f}_{t}, \dd{f_{t}}}_{M} \lambda_{M}     \\ &= \underbrace{ \int_{M}  \ip{\nabla \pdvf{f}{t} , \dd{f_{t}} } \vert_{t=0} \lambda_{M} }_{ \text{First variation formula} } \\ &= \int_{M} \ip{\nabla \psi, \dd{f} }  \lambda_{M}   \end{aligned}$$
+which is equivalent to $$ \nabla ^{*} \dd{f} = 0 $$ where $$ \nabla ^{*} = (\nabla: \mathrm{Vec}(f ^{*}\T N) \to \mathrm{Vec}(\T ^{*} M \otimes  f^{*} \T M)) ^{\dagger}_{L^{2}} $$
+In local coordinates, $$ - (\nabla ^{*}\dd{f})^{k} = \Delta_{M} f^{k} + \g_{M}^{\alpha\beta} \pdvf{f^{i}}{x^{\alpha}} \pdvf{f^{j}}{x^{\beta}} \Gamma^{k}_{ij} \circ f   $$
+which is the Euler-Lagrange operator for $E$.
+
+- If $N=\R$, then harmonic maps simply satisfy $\Delta_{M}f\equiv0$, that is, they are harmonic functions.
+- If $M=\R$, then $$ (f^{k}) ^{\prime\prime} + \Gamma^{k}_{ij} \pdvf{f^{i}}{t} \pdvf{f^{j}}{t} = 0  $$that is the geodesic equation!
+- If $M,N$ are Kahler, holomorphic maps are harmonic.
+
+### Second variation formula
+
+> [!theorem]- **(Second variation formula)** $$\begin{aligned}  \dvf{^{2}}{t^{2}}E(f_{t}) &= \norm{\nabla \pdvf{f}{t} }_{L^{2}}^{2}  - \int_{M} \ip{R^{N}\left( \dd{f}, \pdvf{f}{t}  \right) \pdvf{f}{t} ,\dd{f} }\lambda_{M}    \\ & \ \ \ + \int_{M} \ip{\nabla_{t} \pdvf{f}{t} , \nabla ^{*}\dd{f}} \lambda_{M}   \end{aligned}$$ where $R^{N}$ is the curvature of $f^{*}\T N$ ^ta0wbx
+
+If we assume $\kappa^{N}\leq 0$, then
+
+> **Corollary:** Critical points of $E$ are local minima if $\kappa^{N}\leq 0$.
+
+> **Corollary:** If $f_{t}$ is a geodesic homotopy between $f_{0}$ and $f$ then $$ t \mapsto E(f_{t}) $$ is convex and $t \mapsto f_{t}(x)$ is a geodesic.
+
+- [I] *(proof of [[seminar-2612-surfaces#^ta0wbx|second variational formula]])* Differentiate under the integral sign
+
+> **Corollary:** If $\kappa^{N} < 0$ (or $\kappa^{N}\leq 0$ and negative at one point) and $f_{0}, f_{1}$ are smooth harmonic maps then either $f_{0}=f_{1}$ or $f_{0},f_{1}$ map onto a geodesic or constant.
+
+- [I] Take $f_{t}$ geodesic homotopy between $f_{0},f_{1}$ and $E(f_{1})=c$
+	- Then $$\begin{aligned}  \nabla \pdvf{f}{t} =0  \\ \nabla \left( \dd{f}(e_{\alpha} ) \pdvf{f}{t}, \dd{f}(e_{\alpha})  \right) = 0 \end{aligned}$$
+	- Thus, $\pdvf{f}{t}$ is colinear to $\dd{f}(e_{\alpha})$ for each $\alpha$
+	- $\im(\dd{f})$ is colinear to $\pdvf{f}{t}$
+	- $\mathrm{rank}(\dd{f})=1$
+
+> [!theorem]- If $f\in W^{1,2}(M,N)$ is a minimizer of $E$ then $f$ is smooth.
+
+### Existence
+
+Let $M$ is closed?
+
+> [!theorem]- If $\Omega \subseteq M$ is a domain with smooth boundary and $\varphi\in W^{1,2}(M,N)$. Then there exists $u\in W^{1,2}(M,N)$ that minimizes $E$ and $u \equiv \varphi$ on $\partial\Omega$.
+
+- [I] $$ E_{0}:= \inf\left\{ E(f) \middle\vert f\in W^{1,2}(M), f \equiv \varphi \text{ on } \partial M \right\} $$
+	- Let $f_{j}$ be a minimizing sequence, that is, $$ E(f_{j}) \to E_{0}$$ such that $$ E(f_{j})\leq E_{0} + \epsilon =: c$$
+	- $$ \norm{\dd{f_{j}}}_{L^{2}} ^{2}\leq c  $$ and *Poincare inequality* gives $$ \norm{f_{j}-\varphi}_{L^{2}(\Omega)}^{2} \leq \frac{1}{\lambda_{1}^{\text{Dirichlet}}(\Omega)} \underbrace{ \int_{\Omega} }_{ M\text{ as well} } \left\vert \dd{f_{j}}-\dd{\varphi} \right\vert^{2}\lambda_{M}  $$ which bounds $f_{j}$ $$ \norm{f_{j}}_{W^{1,2}} \leq c $$
+	- This means there is a subsequence (call it $\left\{ f_{j} \right\}$ again) $$ f_{j} \to u \text{ weakly} $$ however $$ E(u) \leq \liminf E(f_{j}) = E_{0} $$
+	- So $u$ is a minimizer and $u\equiv\varphi$ on $\partial M$.
+
+> [!theorem]- Let $M,N$ be closed Riemannian manifolds and $\kappa_{N}\leq 0$. Fix $\varphi\in \mathcal{C}^{\infty}(M,N)$. Then there exists a harmonic map $u\in W^{1,2}(M,N)$ that minimizes $E$ in the same homotopy class of $\varphi$.
+
+> [!bug]
+> 
+> - [I] $$ E_{0}:= \inf \left\{ E(f) \middle\vert f \text{ same homotopy class of }\varphi \right\} $$
+> 	- Then take $f_{i}$ such that $E(f_{i})\to E_{0}$
+> 	- And find a subsequence converging weakly in $W^{1,2}$ to some $f$.
+> 
+> But, we donno if $f$ is continuous!
+
+> [!tldr] Idea: Harmonic replacement
+> 
+> 
+> - [I] $$ E_{0}:= \inf \left\{ E(f) \middle\vert f \text{ Lipschitz, same homotopy class of }\varphi \right\} $$
+> 	- Fix $$ B \subseteq M $$ a ball and define $$ \hat{u}_{i} = \begin{cases} u_{i} & \text{on } M\setminus B\\ h & \text{on }B  \end{cases} $$ when $h$ is the minimizer we constructed.
+> 	- By regularity $h$ is smooth.
+> 	- $$ E(\hat{u}_{i})\leq E(u_{i})\leq E_{0}+\epsilon_{i} $$ where $\epsilon_{i}\to {0}$
+> 
+> 
+> ![image](<https://i.imgur.com/Tj3HRCi.jpg>)
+> ![image](<https://i.imgur.com/J9bQUWO.jpg>)
+
+
+
+> [!theorem]- **(Weitzenbok-Bochner formula)** Let $f:M\to N$ harmonic map and $\left\{ e^{\alpha} \right\}$ orthonormal frame on $M$. Then $$ \frac{1}{2} \Delta(\left\vert \dd{f} \right\vert^{2} ) = \left\vert \nabla \dd{f} \right\vert ^{2}  + \ip{\dd{f}(\mathrm{Ric}^{M}(e_{\alpha})),\dd{f}(e_{\alpha}) } - \ip{R^{N}(\dd{f}(e_{\alpha}),\dd{f}(e_{\beta}))\dd{f}(e_{\beta}), \dd{f}(e_{\alpha})}  $$
+
+- [I] *(hint: use normal coordinates at a point)*
+
+> **Corollary:** If $\kappa^{N}\leq 0$, then $$ \Delta \left\vert \dd{f} \right\vert^{2} \geq -C \left\vert \dd{f} \right\vert ^{2}  $$
+
+Another corollary is the following.
+
+> [!theorem]- **(Eells-Sampson rigidity)** If $\mathrm{Ricc}(M)\geq 0, \kappa^{N}\leq 0$, then a harmonic map is constant.
+
+We won't need this.
+
+> [!theorem]- **(Moser)** $$ \sup_{B_{r}} \left\vert \dd{f} \right\vert ^{2} \leq C r^{-n}  \int_{B_{2r}} \left\vert \dd{f} \right\vert ^{2} \lambda_{M} $$
+
+Now we prove the existence theorem.
+
+![image](<https://i.imgur.com/33V1ckc.jpg>)
+
+#### Equivariant problem
+
+Fix $N$ Hadamard, $M$ closed and $$ \rho: \pi_{1}(M, \bullet) \to \mor{Isom}(N) $$ a homomorphism.
+
+(Usually, $N$ is any globally symmetric space of non-compact type.)
+
+> [!definition]  $\rho$-equivariant maps
+> A map $u: \tilde{M}\to N$ is **$\rho$-equivariant** if $$ u(\gamma(x)) = \rho(\gamma) u(x) $$ for all $\gamma\in \pi_{1}(M), x\in \tilde{M}$.
+
+> [!example]
+> For a map $v:M\to N$, $\tilde{v}$ is $\rho$-equivariant for $v_{*}$.
+
+> [!theorem]- **(Existence equivariant harmonic maps)** Let $N$ be Hadamard, $M$ closed, $\rho: \pi_{1}M \to \mor{Isom}(N)$ does not fix a point at $\partial N$. Then there exists a $\rho$-equivariant harmonic map $u: \tilde{M}\to N$.
+
+(Can use this to prove Marghulis superrigidity!)
+
+> [!definition] Energy of a $\rho$-equivariant map
+> 
+> Let $u:\tilde{M}\to N$ be $\rho$-equivariant. Then $$ \left\vert \dd{u} \right\vert ^{2} $$ is invariant under the action of $\pi_{1}(M)$.
+> 
+> Therefore, $$ \left\vert \dd{u} \right\vert ^{2} : \T M\to \R $$
+> And we define $$ E(u):= \int_{M} \left\vert \dd{u} \right\vert^{2} \lambda_{M}  = \int_{F} \left\vert \dd{u} \right\vert ^{2} \lambda_{\tilde{M}}  $$ where $F$ is a fundamental domain of $\rho:\pi(M) \curvearrowright N$.
+
+
+
+- [I] $$ E_{0}:= \inf \left\{ E(u) \middle\vert u : \tilde{M} \to N \ \rho\text{-equivariant} \right\} $$
+	- Let $u_{i}$ be the minimizing sequence again such that $E(u_{i})\to E_{0}$
+	- Pick $B$ ball and let $\hat{u}_{i}$ is the harmonic replacement.
+	- Take a fundamental domain, 

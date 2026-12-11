@@ -1,9 +1,7 @@
 ---
 title: Adrián Andrada (Universidad Nacional de Córdoba) - From integer polynomials to complex and hypercomplex manifolds
 source: https://researchseminars.org/talk/VSGS/138/
-author:
-published:
-created: 2026-09-09T19:31:26+05:30
+created: 2026-09-09T19:31:26
 tags:
   - talk/attended
   - talk/online

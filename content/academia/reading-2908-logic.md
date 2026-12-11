@@ -8,8 +8,6 @@ title: On logic
 type: commons
 ---
 
-#current 
-
 I am trying to relearn logic.
 
 | Date    | Topic                                                          | Sources                                                                                                                                                                             |
