@@ -10,6 +10,7 @@ import {
 import { FullSlug, RelativeURL, joinSegments, normalizeHastElement } from "../util/path"
 import { clone } from "../util/clone"
 import { Root, Element, ElementContent } from "hast"
+import { visit } from "unist-util-visit"
 import { GlobalConfiguration } from "../cfg"
 import { i18n } from "../i18n"
 import { styleText } from "util"
@@ -117,6 +118,71 @@ export function renderTranscludes(
   componentData: QuartzComponentProps,
   visited: Set<string>,
 ) {
+  const usedIds = new Set<string>()
+  visit(root, "element", ({ properties }) => {
+    if (typeof properties.id === "string") usedIds.add(properties.id)
+  })
+  let nextId = 0
+
+  function renameCopiedIds(children: ElementContent[]) {
+    const copy: Root = { type: "root", children }
+    const renamed = new Map<string, string>()
+    visit(copy, "element", ({ properties }) => {
+      const id = properties.id
+      if (typeof id !== "string") return
+
+      let newId: string
+      do {
+        newId = `transclude-${++nextId}-${id}`
+      } while (usedIds.has(newId))
+      usedIds.add(newId)
+      properties.id = newId
+      if (!renamed.has(id)) renamed.set(id, newId)
+    })
+
+    if (renamed.size === 0) return
+    visit(copy, "element", ({ properties }) => {
+      for (const key of ["href", "xLinkHref"]) {
+        const value = properties[key]
+        if (typeof value !== "string" || !value.startsWith("#")) continue
+        const id = renamed.get(value.slice(1))
+        if (id !== undefined) properties[key] = `#${id}`
+      }
+
+      for (const key of [
+        "ariaLabelledBy",
+        "ariaDescribedBy",
+        "ariaControls",
+        "htmlFor",
+        "headers",
+      ]) {
+        const value = properties[key]
+        const rename = (id: string | number) => renamed.get(String(id)) ?? id
+        if (typeof value === "string") properties[key] = value.split(/\s+/).map(rename).join(" ")
+        else if (Array.isArray(value)) properties[key] = value.map(rename)
+      }
+
+      for (const key of [
+        "clipPath",
+        "fill",
+        "filter",
+        "markerEnd",
+        "markerMid",
+        "markerStart",
+        "mask",
+        "stroke",
+        "style",
+      ]) {
+        const value = properties[key]
+        if (typeof value !== "string") continue
+        properties[key] = value.replace(/url\((["']?)#([^)"']+)\1\)/g, (match, quote, id) => {
+          const newId = renamed.get(id)
+          return newId === undefined ? match : `url(${quote}#${newId}${quote})`
+        })
+      }
+    })
+  }
+
   // Walk the tree manually so cycle detection tracks the current ancestor
   // chain. Include the fragment in the key: a page may quote one of its own
   // blocks, while a block that includes itself is still a cycle.
@@ -139,6 +205,7 @@ export function renderTranscludes(
       }
 
       const inner = el.children[0] as Element
+      const placeholder = el.children
       const transcludeTarget = (inner.properties["data-slug"] ?? slug) as FullSlug
       let blockRef = el.properties.dataBlock as string | undefined
       const visitKey = `${transcludeTarget}${blockRef ?? ""}`
@@ -282,6 +349,11 @@ export function renderTranscludes(
             ],
           },
         ]
+      }
+
+      if (el.children !== placeholder) {
+        // The final link points to the source, so only rename IDs in the copy.
+        renameCopiedIds(el.children.slice(0, -1))
       }
 
       // Recurse into the replaced children to resolve nested transclusions,

@@ -319,6 +319,61 @@ describe("renderTranscludes", () => {
       "recursive same-block embed should be blocked",
     )
   })
+
+  test("gives each copy its own IDs and keeps source links pointing to the original", () => {
+    const glyph: Element = {
+      type: "element",
+      tagName: "path",
+      properties: { id: "glyph" },
+      children: [],
+    }
+    const use: Element = {
+      type: "element",
+      tagName: "use",
+      properties: { xLinkHref: "#glyph" },
+      children: [],
+    }
+    const definition: Element = {
+      type: "element",
+      tagName: "svg",
+      properties: { id: "definition" },
+      children: [glyph, use],
+    }
+    const embeds = Array.from({ length: 2 }, () => {
+      const embed = makeTranscludeBlockquote("self", "#^definition")
+      const link = embed.children[0] as Element
+      link.properties.href = "#definition"
+      return embed
+    })
+    const root: Root = { type: "root", children: [definition, ...embeds] }
+    const allFiles = [
+      makePageData("self", { type: "root", children: [definition] }, { blocks: { definition } }),
+    ]
+
+    renderTranscludes(
+      root,
+      cfg,
+      "self" as FullSlug,
+      makeComponentData(allFiles) as QuartzComponentProps,
+      new Set<string>(["self"]),
+    )
+
+    const ids = new Set(["definition", "glyph"])
+    for (const embed of embeds) {
+      const [copy, source] = embed.children as Element[]
+      const [copiedGlyph, copiedUse] = copy.children as Element[]
+      for (const id of [copy.properties.id, copiedGlyph.properties.id]) {
+        assert.equal(typeof id, "string")
+        assert.ok(!ids.has(String(id)))
+        ids.add(String(id))
+      }
+      assert.equal(copiedUse.properties.xLinkHref, `#${copiedGlyph.properties.id}`)
+      assert.equal(source.properties.href, "#definition")
+    }
+    assert.equal(definition.properties.id, "definition")
+    assert.equal(glyph.properties.id, "glyph")
+    assert.equal(use.properties.xLinkHref, "#glyph")
+  })
 })
 
 describe("pageResources", () => {
