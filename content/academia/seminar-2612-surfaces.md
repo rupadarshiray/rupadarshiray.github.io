@@ -784,7 +784,7 @@ Bers constant says there exists an upper bound on $l(\mathrm{sys})$.
 
 ## Problems discussed
 
-There are finitely generated subgroups of finitely generated groups. We can show this using infinite type covers of compact surfaces.
+There are infinitely generated subgroups of finitely generated groups. We can show this using infinite type covers of compact surfaces.
 
 ![](https://i.imgur.com/UkZNLyC.jpeg)
 
