@@ -115,12 +115,11 @@ export function renderTranscludes(
   cfg: GlobalConfiguration,
   slug: FullSlug,
   componentData: QuartzComponentProps,
-  visited: Set<FullSlug>,
+  visited: Set<string>,
 ) {
-  // Walk the tree manually instead of using visit() so we can track the
-  // ancestor chain for cycle detection. visit() runs the callback before
-  // descending into replaced children, so a Set-based guard there falsely
-  // rejects sibling transclusions of the same target.
+  // Walk the tree manually so cycle detection tracks the current ancestor
+  // chain. Include the fragment in the key: a page may quote one of its own
+  // blocks, while a block that includes itself is still a cycle.
   function walk(node: Element | Root) {
     const children = (node as Root).children ?? []
     for (let i = 0; i < children.length; i++) {
@@ -141,12 +140,11 @@ export function renderTranscludes(
 
       const inner = el.children[0] as Element
       const transcludeTarget = (inner.properties["data-slug"] ?? slug) as FullSlug
-      if (visited.has(transcludeTarget)) {
+      let blockRef = el.properties.dataBlock as string | undefined
+      const visitKey = `${transcludeTarget}${blockRef ?? ""}`
+      if (visited.has(visitKey)) {
         console.warn(
-          styleText(
-            "yellow",
-            `Warning: Skipping circular transclusion: ${slug} -> ${transcludeTarget}`,
-          ),
+          styleText("yellow", `Warning: Skipping circular transclusion: ${slug} -> ${visitKey}`),
         )
         el.children = [
           {
@@ -156,7 +154,7 @@ export function renderTranscludes(
             children: [
               {
                 type: "text",
-                value: `Circular transclusion detected: ${transcludeTarget}`,
+                value: `Circular transclusion detected: ${visitKey}`,
               },
             ],
           },
@@ -164,7 +162,7 @@ export function renderTranscludes(
         continue
       }
 
-      visited.add(transcludeTarget)
+      visited.add(visitKey)
 
       let page = componentData.allFiles.find((f) => f.slug === transcludeTarget)
       if (!page) {
@@ -176,11 +174,10 @@ export function renderTranscludes(
         }
       }
       if (!page) {
-        visited.delete(transcludeTarget)
+        visited.delete(visitKey)
         continue
       }
 
-      let blockRef = el.properties.dataBlock as string | undefined
       if (blockRef?.startsWith("#^")) {
         // block transclude
         blockRef = blockRef.slice("#^".length)
@@ -232,7 +229,7 @@ export function renderTranscludes(
         }
 
         if (startIdx === undefined) {
-          visited.delete(transcludeTarget)
+          visited.delete(visitKey)
           continue
         }
 
@@ -290,7 +287,7 @@ export function renderTranscludes(
       // Recurse into the replaced children to resolve nested transclusions,
       // then remove from visited so sibling embeds of the same target work.
       walk(el)
-      visited.delete(transcludeTarget)
+      visited.delete(visitKey)
     }
   }
 
@@ -308,7 +305,7 @@ export function renderPage(
   // make a deep copy of the tree so we don't remove the transclusion references
   // for the file cached in contentMap in build.ts
   const root = clone(componentData.tree) as Root
-  const visited = new Set<FullSlug>([slug])
+  const visited = new Set<string>([slug])
   renderTranscludes(root, cfg, slug, componentData, visited)
 
   // Run plugin-provided tree transforms (e.g. resolving inline bases codeblocks)

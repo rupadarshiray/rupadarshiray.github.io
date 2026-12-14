@@ -266,6 +266,59 @@ describe("renderTranscludes", () => {
     const text = JSON.stringify(bq.children)
     assert.ok(text.includes("Circular transclusion"), "self-reference should be blocked")
   })
+
+  test("allows a block transclusion from the current page", () => {
+    const root: Root = {
+      type: "root",
+      children: [makeTranscludeBlockquote("self", "#^definition")],
+    }
+    const definition: Element = {
+      type: "element",
+      tagName: "p",
+      properties: {},
+      children: [{ type: "text", value: "Definition content" }],
+    }
+    const allFiles = [
+      makePageData("self", { type: "root", children: [] }, { blocks: { definition } }),
+    ]
+
+    renderTranscludes(
+      root,
+      cfg,
+      "self" as FullSlug,
+      makeComponentData(allFiles) as QuartzComponentProps,
+      new Set<string>(["self"]),
+    )
+
+    const text = JSON.stringify(root.children[0])
+    assert.ok(text.includes("Definition content"), "same-page block should be inlined")
+    assert.ok(!text.includes("Circular transclusion"), "same-page block should not be rejected")
+  })
+
+  test("blocks a block that transcludes itself", () => {
+    const root: Root = {
+      type: "root",
+      children: [makeTranscludeBlockquote("self", "#^definition")],
+    }
+    const definition = makeTranscludeBlockquote("self", "#^definition")
+    const allFiles = [
+      makePageData("self", { type: "root", children: [] }, { blocks: { definition } }),
+    ]
+
+    renderTranscludes(
+      root,
+      cfg,
+      "self" as FullSlug,
+      makeComponentData(allFiles) as QuartzComponentProps,
+      new Set<string>(["self"]),
+    )
+
+    const text = JSON.stringify(root.children[0])
+    assert.ok(
+      text.includes("Circular transclusion"),
+      "recursive same-block embed should be blocked",
+    )
+  })
 })
 
 describe("pageResources", () => {

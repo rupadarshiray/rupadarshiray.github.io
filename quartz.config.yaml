@@ -191,11 +191,12 @@ plugins:
         ras:
           - \kern-1.5ex\xrightarrow{\ \ \smash{#1}\ \ }\phantom{}\kern-1.5ex
           - 1
+        # Keep the overlapping labels in math mode for MathJax.
         da:
-          - "\\bigg\\downarrow\\raise.5ex\\hbox{\\rlap{\\scriptstyle #1}}"
+          - '\bigg\downarrow\raise.5ex{\rlap{\scriptstyle #1}}'
           - 1
         ua:
-          - "\\bigg\\uparrow\\raise.5ex\\hbox{\\rlap{\\scriptstyle #1}}"
+          - '\bigg\uparrow\raise.5ex{\rlap{\scriptstyle #1}}'
           - 1
         mapsfrom: \leftarrow\!\shortmid
         longmapsfrom: \longleftarrow\!\shortmid

@@ -696,6 +696,16 @@ article img[alt^="polaroid"] {
    COMPACT CALLOUT SPACING
    ========================================= */
 
+.callout > .callout-title > .callout-title-inner {
+  min-width: 0;
+
+  mjx-container[display="true"] {
+    max-width: 100%;
+    margin-block: 0.4em;
+    overflow-x: auto;
+  }
+}
+
 .callout > .callout-content {
 
   // Normal paragraph spacing

@@ -24,7 +24,7 @@ config.plugins.transformers.unshift({
         function transform(parent: any) {
           if (!Array.isArray(parent.children)) return
 
-          parent.children = parent.children.flatMap((node: any) => {
+          parent.children = parent.children.flatMap((node: any, index: number) => {
             if (node.type !== "paragraph") {
               transform(node)
               return [node]
@@ -32,6 +32,14 @@ config.plugins.transformers.unshift({
 
             const result: any[] = []
             let buffer: any[] = []
+            const firstChild = node.children[0]
+            const calloutTitleLine =
+              parent.type === "blockquote" &&
+              index === 0 &&
+              firstChild?.type === "text" &&
+              /^\[![\w-]+\|?(?:.+?)?\][+-]?/.test(firstChild.value.split("\n", 1)[0])
+                ? firstChild.position?.start.line
+                : undefined
 
             function flush() {
               if (
@@ -67,6 +75,24 @@ config.plugins.transformers.unshift({
                 raw.startsWith("$$") &&
                 raw.endsWith("$$")
               ) {
+                if (
+                  calloutTitleLine !== undefined &&
+                  child.position.start.line === calloutTitleLine &&
+                  child.position.end.line === calloutTitleLine
+                ) {
+                  // The callout transformer serializes its title as a paragraph.
+                  // A code node can remain inside it and still request display math.
+                  child.data = {
+                    ...child.data,
+                    hProperties: {
+                      ...child.data?.hProperties,
+                      className: ["language-math", "math-display"],
+                    },
+                  }
+                  buffer.push(child)
+                  continue
+                }
+
                 flush()
 
                 result.push({

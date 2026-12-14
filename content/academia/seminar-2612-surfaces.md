@@ -69,28 +69,28 @@ The last session of last two days of the workshop will consist of interactive se
 - [x] 14:00 - 15:00 ⏳ 2026-12-10 Dr Shubhabrata Das Lecture 4
 - [x] 15:30 - 17:00 ⏳ 2026-12-10 Training Session 3
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-11 Prof Georgios Daskalopoulos Lecture 2
-- [ ] 11:00 - 12:00 ⏳ 2026-12-11 Prof Bankteshwar Tiwari Lecture 1
-- [ ] 12:00 - 13:00 ⏳ 2026-12-11 Prof Sumio Yamada Lecture 5
-- [ ] 13:00 - 14:00 ⏳ 2026-12-11 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-11 Dr Shubhabrata Das Lecture 5
-- [ ] 15:30 - 17:00 ⏳ 2026-12-11 Training Session 4
+- [x] 09:30 - 10:30 ⏳ 2026-12-11 Prof Georgios Daskalopoulos Lecture 2
+- [x] 11:00 - 12:00 ⏳ 2026-12-11 Prof Bankteshwar Tiwari Lecture 1
+- [x] 12:00 - 13:00 ⏳ 2026-12-11 Prof Sumio Yamada Lecture 5
+- [x] 13:00 - 14:00 ⏳ 2026-12-11 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-11 Dr Shubhabrata Das Lecture 5
+- [x] 15:30 - 17:00 ⏳ 2026-12-11 Training Session 4
 
-- [ ] 09:00 - 21:00 ⏳ 2026-12-12 Free day
+- [x] 09:00 - 21:00 ⏳ 2026-12-12 Free day
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 3
-- [ ] 11:00 - 12:00 ⏳ 2026-12-13 Prof Ingrid Irmer Lecture 1
-- [ ] 12:00 - 13:00 ⏳ 2026-12-13 Prof S. G. Dani Lecture 2
-- [ ] 13:00 - 14:00 ⏳ 2026-12-13 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 5
-- [ ] 15:30 - 17:00 ⏳ 2026-12-13 Training Session 5
+- [x] 09:30 - 10:30 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 3
+- [x] 11:00 - 12:00 ⏳ 2026-12-13 Prof Ingrid Irmer Lecture 1
+- [x] 12:00 - 13:00 ⏳ 2026-12-13 Prof S. G. Dani Lecture 2
+- [x] 13:00 - 14:00 ⏳ 2026-12-13 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-13 Prof Georgios Daskalopoulos Lecture 5
+- [x] 15:30 - 17:00 ⏳ 2026-12-13 Training Session 5
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-14 Prof Athanase Papadopoulos Lecture 3
-- [ ] 11:00 - 12:00 ⏳ 2026-12-14 Prof Ingrid Irmer Lecture 2
-- [ ] 12:00 - 13:00 ⏳ 2026-12-14 Prof Kenichi Ohshika Lecture 1
-- [ ] 13:00 - 14:00 ⏳ 2026-12-14 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-14 Prof Hideki Miyachi Lecture 4
-- [ ] 15:30 - 17:00 ⏳ 2026-12-14 Training Session 6
+- [x] 09:30 - 10:30 ⏳ 2026-12-14 Prof Athanase Papadopoulos Lecture 3
+- [x] 11:00 - 12:00 ⏳ 2026-12-14 Prof Ingrid Irmer Lecture 2
+- [x] 12:00 - 13:00 ⏳ 2026-12-14 Prof Kenichi Ohshika Lecture 1
+- [x] 13:00 - 14:00 ⏳ 2026-12-14 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-14 Prof Hideki Miyachi Lecture 4
+- [x] 15:30 - 17:00 ⏳ 2026-12-14 Training Session 6
 
 - [ ] 09:30 - 10:30 ⏳ 2026-12-15 Prof Athanase Papadopoulos Lecture 4
 - [ ] 11:00 - 12:00 ⏳ 2026-12-15 Prof Ingrid Irmer Lecture 3
@@ -125,7 +125,7 @@ The last session of last two days of the workshop will consist of interactive se
 [\[math/9801039\] Minimal stretch maps between hyperbolic surfaces](https://arxiv.org/abs/math/9801039)
 
 ![image](<https://i.imgur.com/SVEihZo.jpg>)
-![image](<https://i.imgur.com/9n76jYY.jpg>)
+![image](<https://i.imgur.com/9n76jYY.jpg>) ^1a0ffq
 
 #### Analogous theory with hyperbolic surfaces
 
@@ -154,11 +154,21 @@ The last session of last two days of the workshop will consist of interactive se
 
 ---
 
+![](https://i.imgur.com/ibYC8MN.jpeg)
+
+![](https://i.imgur.com/9MMOoRI.jpeg)
+
 
 ![image](<https://i.imgur.com/tXkRIRw.jpg>)
+
+Gluing two ideal triangles on the sides produces the 3 cusped pair of pants.
+Gluing them by shifting 1, 2, 3 sides produces pair of pants with 1, 2, 3 boundary components.
+
 ![image](<https://i.imgur.com/bGB80QA.jpg>)
 
-## Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
+![](https://i.imgur.com/CoNzpYm.jpeg)
+![](https://i.imgur.com/1DtLAOR.jpeg)
+### Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
 
 > [!summary] Course outline
 > 1. Introduction to convex geometry in $\R^{n}$
@@ -192,7 +202,9 @@ The last session of last two days of the workshop will consist of interactive se
 > Let $X \subseteq \R^{n}$ then $$ \mathrm{convex}(X) := \bigcap_{\text{convex }K \supseteq X} K$$ is the **convex hull** of $X$.
 
 > [!definition] Supporting hyperplane
-> Let $K \subseteq \R^{n}$ be convex. Then $\pi$ is a **supporting hyperplane** of $K$ if $K \subseteq  \overline{H_{\pi}}$ and $\overline{K} \cap \pi \neq \emptyset$. ^gzp8yr
+> Let $K \subseteq \R^{n}$ be convex. Then $\pi$ is a **supporting hyperplane** of $K$ if $K \subseteq  \overline{H_{\pi}}$ and $\overline{K} \cap \pi \neq \emptyset$.
+
+^gzp8yr
 
 **Remark:** Let $\pi_{x}$ for $x\in \partial K$ supporting hyperplane of $K$ $\iff$ $x\in K \cap  \overline{H_{\pi_{x}}}$.
 
@@ -283,26 +295,31 @@ which is convex in $v$, as it is supremum of linear ($\implies$convex) functiona
 
 Therefore, we have three representations of the Funk metric.
 
-### 3. Funk/Hilbert geometry for convex sets in $S^{n},\R\pmb{H}^{n}$
+#### 3. Funk/Hilbert geometry for convex sets in $S^{n},\R\pmb{H}^{n}$
 
 In definition
 ![[seminar-2612-surfaces#^gzp8yr]]
 $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 
 
-## Professor S.G. Dani, UM-DAE Centre for Excellence in Basic Sciences (CBS) Vidyanagari Campus of the University of Mumbai, Kalina, Mumbai - Automorphism groups of Lie groups
+---
+
+
+![](https://i.imgur.com/pYxTSsm.jpeg)
+
+### Professor S.G. Dani, UM-DAE Centre for Excellence in Basic Sciences (CBS) Vidyanagari Campus of the University of Mumbai, Kalina, Mumbai - Automorphism groups of Lie groups
 
  $$ \mor{Aut}(\R^{n})\isom \nit{GL}(n,\R) $$ $$ \mor{Aut}(T^{n})\isom \nit{GL}(n,\Z) $$
 
 ![image](<https://i.imgur.com/IgKYIvt.jpg>)
 ![image](<https://i.imgur.com/ZPYGOld.jpg>)
 ![image](<https://i.imgur.com/o6x5x2B.jpg>)
-## Dr. Shubhabrata Das, Presidency University, Kolkata - A crash course on the geometric group theory: through surface groups and the mapping class groups of surfaces
+### Dr. Shubhabrata Das, Presidency University, Kolkata - A crash course on the geometric group theory: through surface groups and the mapping class groups of surfaces
 
 
 ![image](<https://i.imgur.com/9NzMDS4.jpg>)
 
-## Professor Hideki Miyachi, Kanazawa University, Kanazawa, Japan - Dynamics of subgroups of the mapping class group
+### Professor Hideki Miyachi, Kanazawa University, Kanazawa, Japan - Dynamics of subgroups of the mapping class group
 
 
 > [!abstract]
@@ -319,7 +336,7 @@ $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 > 6. Dynamics of the Torelli group
 
 
-### 1. Introduction
+#### 1. Introduction
 
 $$ \mathrm{MCG}(S):= \frac{\mor{Homeo}^{+}(S)}{\mathrm{isotopy}} $$
 
@@ -343,6 +360,10 @@ It's the count of "holes" in $S$.
 
 ![image](<https://i.imgur.com/wLDrn63.jpg>)
 
+
+> [!intuition] #meme
+> ![](https://i.imgur.com/NbLqoLS.png)
+
 > [!question]
 > How complicated is the action $I_{g} \curvearrowright \mathcal{S}$?
 
@@ -365,7 +386,7 @@ The action $I_{g} \curvearrowright \mathcal{PMF}$ is minimal, that is, $\mathcal
 
 
 
-### 2. Teichmuller theory
+#### 2. Teichmuller theory
 
 
 Consider the Teichmuller space $\mathcal{T}_{g}$.
@@ -373,7 +394,9 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 ![image](<https://i.imgur.com/VThxnft.jpg>)
 
 > [!definition] Teichmuller distance 
-> $$ d_{\mathcal{T}}(\chi_{1},\chi_{2}) := \frac{1}{2}  \inf \left\{ \log K(h) \middle\vert h:M_{1} \isom_{\mor{Diff}}M_{2}, h\circ f_{1} \sim f_{2} \right\}  $$
+> $$ d_{\mathcal{T}}(\chi_{1},\chi_{2}) := \frac{1}{2}  \inf \left\{ \log K(h) \middle\vert h:M_{1} \isom_{\mor{Diff}}M_{2}, h\circ f_{1} \sim f_{2} \right\}  $$ 
+
+^gsunn8
 
 > [!theorem]- $(\mathcal{T_{g}}, d_{\mathcal{T}})$ is a complete metric space.
 
@@ -386,9 +409,7 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 ![image](<https://i.imgur.com/M2bIh9Q.jpg>)
 
 ![image](<https://i.imgur.com/Uw4hs8t.jpg>)
-### 3. Thurston theory
-
-#### 3.1 Measured foliations
+#### 3. Thurston theory: Measured foliations
 
 > [!definition] Measured foliation
 > A **measured foliation** $F$ on $\Sigma_{g}$ (smooth 2-manifold) with singularities $x_{1},\dots x_{n}$ of order $k_{1},\dots,k_{n}\geq 0$ consists of 
@@ -406,10 +427,33 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 
 ![image](<https://i.imgur.com/RsJHATR.jpg>)
 
+---
+
+![](https://i.imgur.com/fxWIGBA.jpeg)
+![](https://i.imgur.com/pGFMGWi.jpeg)
+![](https://i.imgur.com/ADNbG8D.jpeg)
+![](https://i.imgur.com/sQvmMZi.jpeg)
+![](https://i.imgur.com/HkZ8iLm.jpeg)
+![](https://i.imgur.com/r6rSEZT.jpeg)
+![](https://i.imgur.com/J2J3THL.jpeg)
+
+![](https://i.imgur.com/BFsK06U.jpeg)
+![](https://i.imgur.com/ccO4wCl.jpeg)
+
+---
+
+![](https://i.imgur.com/DC0BlzF.jpeg)
+![](https://i.imgur.com/ZWe1vph.jpeg)
+![](https://i.imgur.com/EsEUOjo.jpeg)
+![](https://i.imgur.com/gZ8JiXF.jpeg)
+
+![](https://i.imgur.com/ciABsGx.jpeg)
+![](https://i.imgur.com/8yBMWqy.jpeg)
+
+![](https://i.imgur.com/UkZNLyC.jpeg)
+### Professor Georgios Daskalopoulos, Brown University, USA - Harmonic Maps, laminations and foliations
 
 
-
-## Professor Georgios Daskalopoulos, Brown University, USA - Harmonic Maps, laminations and foliations
 
 > [!summary] Course outline
 > 
@@ -419,8 +463,9 @@ Consider the Teichmuller space $\mathcal{T}_{g}$.
 > 4. Conservation laws, Holomorphic quadratic differentials
 > 5. Holomorphic quadratic differentials and earthquakes
 
+[\[2301.04190\] Notes on Harmonic Maps](https://arxiv.org/abs/2301.04190)
 
-### Harmonic maps
+#### Harmonic maps
 
 Let $M, N$ be Riemannian manifolds where $M$ is (usually) closed and $N$ is $\mathrm{CAT}(0)$, that is, it is complete and sectional curvature $\kappa_{N}\leq 0$. Fix a homotopy class $\mathscr{C}$ of a map $$ f_{0}:M \to N $$
 
@@ -443,7 +488,7 @@ which is the Euler-Lagrange operator for $E$.
 - If $M=\R$, then $$ (f^{k}) ^{\prime\prime} + \Gamma^{k}_{ij} \pdvf{f^{i}}{t} \pdvf{f^{j}}{t} = 0  $$that is the geodesic equation!
 - If $M,N$ are Kahler, holomorphic maps are harmonic.
 
-### Second variation formula
+#### Second variation formula
 
 > [!theorem]- **(Second variation formula)** $$\begin{aligned}  \dvf{^{2}}{t^{2}}E(f_{t}) &= \norm{\nabla \pdvf{f}{t} }_{L^{2}}^{2}  - \int_{M} \ip{R^{N}\left( \dd{f}, \pdvf{f}{t}  \right) \pdvf{f}{t} ,\dd{f} }\lambda_{M}    \\ & \ \ \ + \int_{M} \ip{\nabla_{t} \pdvf{f}{t} , \nabla ^{*}\dd{f}} \lambda_{M}   \end{aligned}$$ where $R^{N}$ is the curvature of $f^{*}\T N$ ^ta0wbx
 
@@ -465,7 +510,7 @@ If we assume $\kappa^{N}\leq 0$, then
 
 > [!theorem]- If $f\in W^{1,2}(M,N)$ is a minimizer of $E$ then $f$ is smooth.
 
-### Existence
+#### Existence
 
 Let $M$ is closed?
 
@@ -513,13 +558,15 @@ Another corollary is the following.
 
 We won't need this rigidity theorem. However, we shall need the following.
 
-> [!theorem]- **(Moser)** $$ \sup_{B_{r}} \left\vert \dd{f} \right\vert ^{2} \leq C r^{-n}  \int_{B_{2r}} \left\vert \dd{f} \right\vert ^{2} \lambda_{M} $$ ^e0k1bi
+> [!theorem]- **(Moser)** $$ \sup_{B_{r}} \left\vert \dd{f} \right\vert ^{2} \leq C r^{-n}  \int_{B_{2r}} \left\vert \dd{f} \right\vert ^{2} \lambda_{M} $$ 
+
+^e0k1bi
 
 Now we prove the existence theorem.
 
 ![image](<https://i.imgur.com/33V1ckc.jpg>)
 
-### Equivariant problem
+#### Equivariant problem
 
 Fix $N$ Hadamard, $M$ closed and $$ \rho: \pi_{1}(M, \bullet) \to \mor{Isom}(N) $$ a homomorphism.
 
@@ -571,7 +618,7 @@ then $$ \int_{B} \left\vert \dd u_{i} \right\vert^{2} \lambda_{M} \leq \dots   $
 
 The same proof also works when $N$ is replaced by a $p$-adaic building, where the theorem is called Gromov-Schoen.
 
-### Donaldson-Covelette theorem
+#### Donaldson-Covelette theorem
 
 Consider the maximal compact subgroup $$ \nit{SU}(n,\C) \subseteq \nit{SL}(n,\C) $$ and $$N:= \lq{\nit{SL}(n,\C)}{\nit{SU}(n,\C)} $$ is a symmetric space of non-compact type, in particular, Hadamard.
 
@@ -582,7 +629,7 @@ Let $M$ be compact and $$ \rho: \pi_{1}(M) \to \nit{SL}(n,\C)= \mor{Isom}(N) $$ 
 
 > [!theorem]- **(Donaldson-Corvette theorem)** Any flat bundle admits a *harmonic* metric.
 
-### Relation to Hitchin's equations
+#### Relation to Hitchin's equations
 
 Let $E_{\rho}$ be a flat bundle and $D$ be a flat connection on $E_{\rho}$ defined by $\rho$. Then $$ \underbrace{ D }_{ \text{flat} }= D_{A} + \phi $$ where $D_{A}$ is a $\nit{U}(n,\C)$-connection and $\phi$ a self-adjoint $\mor{End}(E_{\rho})$ As $$ 0=F_{D} = \underbrace{ F_{A} + \frac{1}{2} [\phi,\phi] }_{ \text{self-adjoint} } + \underbrace{ D_{A}\phi  }_{ \text{self-adjoint} }$$ Then $$\text{Hitchin's equations} \begin{cases} F_{A}+ \frac{1}{2}[\phi,\phi] = 0 \\ D_{A}\phi = 0\\ D^{\dagger}_{A} \phi = 0 \iff u \text{ is harmonic} \end{cases}$$
 where $\phi$ is called the Higgs field. For Hitchin's case, $M$ is a compact Riemann surface and $$ \phi = \phi^{1,0}+\phi^{0,1} $$
@@ -592,7 +639,7 @@ Moduli space of flat bundles $\leftrightarrow$ Hitchin moduli space of $(A,\phi^
 
 ... non-Abelian Hodge theory (C Sampson,...)
 
-### $L^{p}$ norms
+#### $L^{p}$ norms
 
 Consider map between inner product spaces $$A: V_{1}\to V_{2} $$
 and $$ Q(A)^{2}:= A A^{\mathsf{T}} $$
@@ -618,9 +665,9 @@ We observe, $J_{2}(u)=E(u)$.
 
 
 
-## Professor Ingrid Irmer, Southern University of Science and Technology, Guangdong, China - Differential geometry and combinatorics of curves on surfaces
+### Professor Ingrid Irmer, Southern University of Science and Technology, Guangdong, China - Differential geometry and combinatorics of curves on surfaces
 
-### Historical background: Decomposition of the space of positive definite quadratic forms
+#### Historical background: Decomposition of the space of positive definite quadratic forms
 
 > [!definition] Positive definite quadratic form
 > A positive definite quadratic form is a polynomial of the form
@@ -630,6 +677,8 @@ We observe, $J_{2}(u)=E(u)$.
 The elements of $\mathsf{P}(n,\R)$ correspond to *marked* Euclidean metrics on $\R^{n}$.
 
 A lattice is a discrete Abelian subgroup of $\R^{n}$ of rank $n$.
+
+![](https://i.imgur.com/YwIrQcE.jpeg)
 
 A $A\in \mathsf{P}(n,\R)$ determines a **lattice** $\left\{ v_{1},\dots,v_{n} \right\}$ in $\R^{n}$ with $A_{ij}=v_{i}v_{j}$. We think of the lattice as giving the center points and tangencies of a sphere packing of $\R^{n}$.
 
@@ -660,7 +709,9 @@ It is invariant under $\nit{GL}(n,\Z)$?
 The well-rounded retract is a complex contained in $\mathsf{P}(n,\R)$, every point has the property that the systoles span $\R^{n}$.
 
 The spine is its image. (Ash)
-### Teichmuller space
+
+![](https://i.imgur.com/LbxqPSu.jpeg)
+#### Teichmuller space
 
 For $g\geq 2$ we have $$ \mor{MCG}_{g} \curvearrowright \mathcal{T}_{g} $$
 and we have the moduli space $$ \lq{\mathcal{T}_{g}}{\mor{MCG}_{g}} $$
@@ -684,8 +735,61 @@ Bers constant says there exists an upper bound on $l(\mathrm{sys})$.
 > [!definition] Spine of Teichmuller space
 > $$ \mathcal{P}_{g} := \left\{ x\in \mathcal{T}_{g} \middle\vert \text{systols on }x \text{ fill} \right\}$$
 
-### Topological Morse theory
+![](https://i.imgur.com/wnQo1GG.jpeg)
+![](https://i.imgur.com/z0lCax3.jpeg)
+
+#### Topological Morse theory
 
 > [!definition] Topological Morse function 
 > A **topological Morse function** is a continuous map $f:M\to\R$ on a topological manifold $M$ such that the points of $M$ are either regular or critical.
+
+![](https://i.imgur.com/vjK5FhW.jpeg)
+![](https://i.imgur.com/vZuQIEc.jpeg)
+![](https://i.imgur.com/mLEbArt.jpeg)
+
+![](https://i.imgur.com/wDZWyXa.jpeg)
+
+#### Thurston's expanding subsets
+
+![](https://i.imgur.com/hDroXuu.jpeg)
+
+![](https://i.imgur.com/MPh4Ekz.jpeg)
+
+![](https://i.imgur.com/0bDQPb2.jpeg)
+
+![](https://i.imgur.com/3mTgx2m.jpeg)
+![](https://i.imgur.com/wrU1fHB.jpeg)
+
+
+
+> [!intuition] Joke
+> A thin guy wears his belt ...
+> But when he gets fatter, as the belly starts to bulge, the position of the belt needs to be adjusted.
+
+![](https://i.imgur.com/3eZS2Ri.jpeg)
+### Professor Ken’ichi Ohshika, Gakushuin University, Tokyo, Japan - Thurston's metric on the Teichmuller space
+
+![[academia/seminar-2612-surfaces#^gsunn8]]
+
+![](https://i.imgur.com/MVxViOV.jpeg)
+
+![](https://i.imgur.com/Ixu4mj1.jpeg)
+![](https://i.imgur.com/A5BWSPV.jpeg)
+![](https://i.imgur.com/cV0P5Im.jpeg)
+
+
+![](https://i.imgur.com/ktiWeR7.jpeg)
+![](https://i.imgur.com/cq844m7.jpeg)
+
+
+## Problems discussed
+
+There are finitely generated subgroups of finitely generated groups. We can show this using infinite type covers of compact surfaces.
+
+![](https://i.imgur.com/UkZNLyC.jpeg)
+
+
+There are finitely generated normal subgroups of Gromov hyperbolic groups which are not Gromov hyperbolic. The construction is nontrivial.
+
+
 
