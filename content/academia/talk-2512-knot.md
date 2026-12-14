@@ -63,8 +63,8 @@ type: campus
 > - superbridge number
 > - Fourier knots
 
-- Based knots are **embeddings** that oreserve a base point $$\phi: (\R \sqcup \left\{ \infty \right\}, \infty) \hookrightarrow (\R^{3} \sqcup\left\{ \infty \right\}, \infty) $$ such that a velocity $\phi ^{*}v = v^{\prime}$
-- This boils down to a proper embedding $$\tilde{\phi}: \R \hookrightarrow \R^{3} $$ with some *asymptotic behavior* outside some compact $[a,b] \subset\R$. This gives us a **non-compact knot**:
+- Based knots are **embeddings** that preserve a base point $$\phi: (\R \sqcup \left\{ \infty \right\}, \infty) \hookrightarrow (\R^{3} \sqcup\left\{ \infty \right\}, \infty) $$ such that a velocity $\phi ^{*}v = v^{\prime}$
+- This boils down to a proper embedding $$\tilde{\phi}: \R \hookrightarrow \R^{3} $$ with some *asymptotic behaviour* outside some compact $[a,b] \subset\R$. This gives us a **non-compact knot**:
 
 > [!definition] Non-compact knots
 > A proper smooth embedding $$\psi: \R \hookrightarrow \R^{3} $$ which is *asymptotic outside a compact set*: $$ \norm{\psi(t)} \xrightarrow{t\to \infty} \infty  $$ is called a **non-compact knot**.
@@ -108,8 +108,7 @@ So a notion of "unknot".
 
 For $n=3$, it is still open!
 
-> [!bug] Conjecture
-> **(Abhayankar, 1977)** 
+> [!bug] **(Conjecture by Abhayankar, 1977)** 
 > 1. There exists $$ \C \hookrightarrow \C^{2} $$ non-rectifiable polynomial embeddings
 > 2. for $n\geq 3$ $$ t \mapsto (t^{n}, t^{n+1}, t+t^{n+2}) $$ are non-rectifiable!
 

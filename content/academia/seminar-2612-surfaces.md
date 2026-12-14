@@ -10,6 +10,8 @@ tags:
 title: NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png
 type: formal
+start: 2026-11-05
+end: 2026-11-19
 ---
 I am attending the [NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26](https://www.atmschools.org/school/2026/NCMW/gssmsd).
 
@@ -150,6 +152,12 @@ The last session of last two days of the workshop will consist of interactive se
 ![image](<https://i.imgur.com/qStCIT7.jpg>)
 
 
+---
+
+
+![image](<https://i.imgur.com/tXkRIRw.jpg>)
+![image](<https://i.imgur.com/bGB80QA.jpg>)
+
 ## Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
 
 > [!summary] Course outline
@@ -286,6 +294,9 @@ $\R^{n}$ is replaced with $X$ and $\pi$ is a totally geodesic hypersurface.
 
  $$ \mor{Aut}(\R^{n})\isom \nit{GL}(n,\R) $$ $$ \mor{Aut}(T^{n})\isom \nit{GL}(n,\Z) $$
 
+![image](<https://i.imgur.com/IgKYIvt.jpg>)
+![image](<https://i.imgur.com/ZPYGOld.jpg>)
+![image](<https://i.imgur.com/o6x5x2B.jpg>)
 ## Dr. Shubhabrata Das, Presidency University, Kolkata - A crash course on the geometric group theory: through surface groups and the mapping class groups of surfaces
 
 
@@ -500,15 +511,15 @@ Another corollary is the following.
 
 > [!theorem]- **(Eells-Sampson rigidity)** If $\mathrm{Ricc}(M)\geq 0, \kappa^{N}\leq 0$, then a harmonic map is constant.
 
-We won't need this.
+We won't need this rigidity theorem. However, we shall need the following.
 
-> [!theorem]- **(Moser)** $$ \sup_{B_{r}} \left\vert \dd{f} \right\vert ^{2} \leq C r^{-n}  \int_{B_{2r}} \left\vert \dd{f} \right\vert ^{2} \lambda_{M} $$
+> [!theorem]- **(Moser)** $$ \sup_{B_{r}} \left\vert \dd{f} \right\vert ^{2} \leq C r^{-n}  \int_{B_{2r}} \left\vert \dd{f} \right\vert ^{2} \lambda_{M} $$ ^e0k1bi
 
 Now we prove the existence theorem.
 
 ![image](<https://i.imgur.com/33V1ckc.jpg>)
 
-#### Equivariant problem
+### Equivariant problem
 
 Fix $N$ Hadamard, $M$ closed and $$ \rho: \pi_{1}(M, \bullet) \to \mor{Isom}(N) $$ a homomorphism.
 
@@ -520,7 +531,7 @@ Fix $N$ Hadamard, $M$ closed and $$ \rho: \pi_{1}(M, \bullet) \to \mor{Isom}(N) 
 > [!example]
 > For a map $v:M\to N$, $\tilde{v}$ is $\rho$-equivariant for $v_{*}$.
 
-> [!theorem]- **(Existence equivariant harmonic maps)** Let $N$ be Hadamard, $M$ closed, $\rho: \pi_{1}M \to \mor{Isom}(N)$ does not fix a point at $\partial N$. Then there exists a $\rho$-equivariant harmonic map $u: \tilde{M}\to N$.
+> [!theorem]- **(Existence equivariant harmonic maps)** Let $N$ be Hadamard, $M$ closed, $\rho: \pi_{1}M \to \mor{Isom}(N)$ does not fix a point at $\partial N$. Then there exists a $\rho$-equivariant harmonic map $u: \tilde{M}\to N$. ^7zjwau
 
 (Can use this to prove Marghulis superrigidity!)
 
@@ -532,8 +543,149 @@ Fix $N$ Hadamard, $M$ closed and $$ \rho: \pi_{1}(M, \bullet) \to \mor{Isom}(N) 
 > And we define $$ E(u):= \int_{M} \left\vert \dd{u} \right\vert^{2} \lambda_{M}  = \int_{F} \left\vert \dd{u} \right\vert ^{2} \lambda_{\tilde{M}}  $$ where $F$ is a fundamental domain of $\rho:\pi(M) \curvearrowright N$.
 
 
-
-- [I] $$ E_{0}:= \inf \left\{ E(u) \middle\vert u : \tilde{M} \to N \ \rho\text{-equivariant} \right\} $$
+- [I] *(proof of [[seminar-2612-surfaces#^7zjwau|Existence equivariant harmonic maps]])* $$ E_{0}:= \inf \left\{ E(u) \middle\vert u : \tilde{M} \to N \text{ Lipschitz} \ \rho\text{-equivariant} \right\} $$
 	- Let $u_{i}$ be the minimizing sequence again such that $E(u_{i})\to E_{0}$
-	- Pick $B$ ball and let $\hat{u}_{i}$ is the harmonic replacement.
-	- Take a fundamental domain, 
+	- Pick $B$ ball and let $\hat{u}_{i}$ be the harmonic replacement $$ \hat{u}_{i} = \begin{cases} u_{i} & \text{on } \tilde{M} \setminus \bigcup_{\gamma }\gamma B \\ \rho(\gamma)h_{i} \gamma^{-1} & \text{on } \gamma B \end{cases} $$ where $B \subseteq  \tilde{M}$ a ball such that $\forall\gamma\in \pi_{1}(M)$, $\gamma B\cap B=\emptyset$.
+	- For $r=\frac{1}{2}$ ![[seminar-2612-surfaces#^e0k1bi]]
+		- $$ \leq C (E_{0}+1) $$
+	- Therefore, by Arzela-Ascoli, we have a subsequence, call it $\left\{ \hat{u}_{i} \right\}$ again, $$ \hat{u}_{i} \to v : B_{\frac{1}{2}} \to  \overline{N}^{\infty} $$ where $v$ is ~~Lipschitz again~~ continuous.
+
+
+> **Proposition:** Either $v$ maps entirely into $N$ or entirely into a point in $\partial N$.
+
+- [I] If $v(x_{0})\in \partial N$ we have $$ u_{i}(x_{0})\to p_{*} \in \partial N $$
+	- $$ d(u_{i}(x_{0}), u_{i}(x)) \leq c d(x_{0},x)\leq K$$
+	- Then $$ u_{i}(x) \to v(x) \in \partial N $$ for all $x\in B_{\frac{1}{2}}$
+
+> **Proposition:** Because $\rho(\pi_{1}(N))$ does not fix a point at $\partial N$ we have $v$ not mapping onto a point in $\partial N$.
+
+- [I] 
+	- $$ \int_{M} \left\vert \dd{\hat{u}_{i}}  \right\vert ^{2} \lambda_{M} \leq E_{0}+1  $$
+	- Thus, Fubini $\implies$ $\exists$ curve $\sigma$ $$ c^{\prime} \left( \int_{\sigma} \left\vert \dd{u}_{i} \right\vert \right)^{2}   \leq\int_{\sigma} \left\vert \dd{\hat{u}_{i}} \right\vert ^{2} \leq C  $$ which means the length of $u_{i} \circ\sigma$ is uniformly bounded.
+	- So $$ d(\hat{u}_{i}(x_{0}), \underbrace{ \hat{u}_{i}(\gamma x_{0}) }_{ \rho(\gamma) \hat{u}(x_{0}) }) \leq c $$
+	- Then $$ \rho(\gamma)u_{i}(x)\to p_{*} $$ which means $\rho(\gamma)$ fixes $p_{*}$, which is a contradiction.
+
+
+Since, $$ E_{0}\leq \int_{M} \left\vert \dd\hat{u_{i}} \right\vert ^{2} \lambda_{M}   \leq \int_{M} \left\vert \dd{u_{i}} \right\vert^{2} \lambda_{M}  \leq E_{0}+\underbrace{ \epsilon_{i} }_{ \to 0 }$$
+then $$ \int_{B} \left\vert \dd u_{i} \right\vert^{2} \lambda_{M} \leq \dots   $$
+
+The same proof also works when $N$ is replaced by a $p$-adaic building, where the theorem is called Gromov-Schoen.
+
+### Donaldson-Covelette theorem
+
+Consider the maximal compact subgroup $$ \nit{SU}(n,\C) \subseteq \nit{SL}(n,\C) $$ and $$N:= \lq{\nit{SL}(n,\C)}{\nit{SU}(n,\C)} $$ is a symmetric space of non-compact type, in particular, Hadamard.
+
+> **Proposition:** $$\begin{aligned}  N:= \lq{\nit{SL}(n,\C)}{\nit{SU}(n,\C)} &\to \left\{ \text{Hermitian metrics on }\C^{n} \text{ of volume }1 \right\}  \\ g &\mapsto g g^{\dagger}  \end{aligned}$$
+
+$$ \mor{Isom} \left( \lq{\nit{SL}(n,\C)}{\nit{SU}(n,\C)}  \right) = \nit{SL}(n,\C)  $$
+Let $M$ be compact and $$ \rho: \pi_{1}(M) \to \nit{SL}(n,\C)= \mor{Isom}(N) $$ be an irreducible representation does not fix a point in $\partial N$. Let $$\begin{array}{c}  E_{\rho}:= \tilde{M}\times_{\rho}\C^{n}  \\ \da{} \\M \end{array}$$ be the induced vector bundle. Then $E_{\rho}$ is a flat vector bundle with monodromy $\rho$. We proved there exists a map $$ u: \tilde{M}\to N$$ Then $u$ defines a Hermitian metric on $E_{\rho}$.
+
+> [!theorem]- **(Donaldson-Corvette theorem)** Any flat bundle admits a *harmonic* metric.
+
+### Relation to Hitchin's equations
+
+Let $E_{\rho}$ be a flat bundle and $D$ be a flat connection on $E_{\rho}$ defined by $\rho$. Then $$ \underbrace{ D }_{ \text{flat} }= D_{A} + \phi $$ where $D_{A}$ is a $\nit{U}(n,\C)$-connection and $\phi$ a self-adjoint $\mor{End}(E_{\rho})$ As $$ 0=F_{D} = \underbrace{ F_{A} + \frac{1}{2} [\phi,\phi] }_{ \text{self-adjoint} } + \underbrace{ D_{A}\phi  }_{ \text{self-adjoint} }$$ Then $$\text{Hitchin's equations} \begin{cases} F_{A}+ \frac{1}{2}[\phi,\phi] = 0 \\ D_{A}\phi = 0\\ D^{\dagger}_{A} \phi = 0 \iff u \text{ is harmonic} \end{cases}$$
+where $\phi$ is called the Higgs field. For Hitchin's case, $M$ is a compact Riemann surface and $$ \phi = \phi^{1,0}+\phi^{0,1} $$
+$$ D^{\dagger}\phi = 0 \iff D ^{\prime\prime} \phi = 0 $$
+
+Moduli space of flat bundles $\leftrightarrow$ Hitchin moduli space of $(A,\phi^{1,0})$, that is, a unitary connection and a holomorphic Higgs field.
+
+... non-Abelian Hodge theory (C Sampson,...)
+
+### $L^{p}$ norms
+
+Consider map between inner product spaces $$A: V_{1}\to V_{2} $$
+and $$ Q(A)^{2}:= A A^{\mathsf{T}} $$
+where $Q(A)^{2}$ has eigenvalues $$ \sigma_{1}^{2} \geq \dots \geq \sigma_{r}^{2}>0 $$
+Then $$ \mathrm{tr}(Q(A)^{p})= \sum_{j} \sigma_{j}^{p} =: \left\vert A \right\vert _{S^{p}}$$
+Now consider a map $f:M\to N$, then $$ J_{p}(u) := \frac{1}{p} \int_{M} \mathrm{tr}(Q(\dd{u}))  \lambda_{M} $$
+We observe, $J_{2}(u)=E(u)$.
+ $$ \delta_{B} (\mathrm{tr}(Q(A)^{p}))= p \ip{Q(A)^{p-2}A,B }  $$
+ $$ (\delta J_{p})_{u} (\varphi) = \int_{M} \ip{Q^{p-2}(\dd{u}) \dd{u}, \underbrace{ D }_{ \text{pullback of } \nabla^{N} }\underbrace{ \varphi }_{ ? }}   $$
+
+ The critical points satisfy $$ D^{*} Q^{p-2}(\dd{u}) \dd{u } = 0 $$
+ > [!theorem]- If $p>\dim M$ then there exists a minimizer of $J_{p}$ in $\mathcal{C}$ a given homotopy class of maps $M\to N$. If $\kappa^{N}<0$ then $u$ is unique unless has rank $\leq 1$.
+
+
+![image](<https://i.imgur.com/qEwmHV5.jpg>)
+
+![image](<https://i.imgur.com/MyQ8mWv.jpg>)
+![image](<https://i.imgur.com/cCmIbel.jpg>)
+ 
+
+![image](<https://i.imgur.com/sRFrFbg.jpg>)
+
+
+
+
+## Professor Ingrid Irmer, Southern University of Science and Technology, Guangdong, China - Differential geometry and combinatorics of curves on surfaces
+
+### Historical background: Decomposition of the space of positive definite quadratic forms
+
+> [!definition] Positive definite quadratic form
+> A positive definite quadratic form is a polynomial of the form
+> $$ x^{\mathsf{T}}Ax $$ where $A$ is symmetric and positive definite with entries in $\R$.
+> Let $\mathsf{P}(n,\R) \subseteq \R[x_{1},\dots,x_{n}]$ be the space of positive definite quadratic forms.
+
+The elements of $\mathsf{P}(n,\R)$ correspond to *marked* Euclidean metrics on $\R^{n}$.
+
+A lattice is a discrete Abelian subgroup of $\R^{n}$ of rank $n$.
+
+A $A\in \mathsf{P}(n,\R)$ determines a **lattice** $\left\{ v_{1},\dots,v_{n} \right\}$ in $\R^{n}$ with $A_{ij}=v_{i}v_{j}$. We think of the lattice as giving the center points and tangencies of a sphere packing of $\R^{n}$.
+
+Now $$ \nit{GL}(n,\R) \curvearrowright \mathsf{P}(n,\R) $$ by changing the marking $$A \xmapsto{g} g^{\mathsf{T}}Ag $$
+> [!definition]  Systoles
+> A **minimal vector/systole** for $A\in \mathsf{P}(n,\R)$ is a minimizer of $x^{\mathsf{T}}Ax$ where $x$ is a non-zero vector with integer entries.
+
+> [!definition] Perfect
+> A point $A\in \mathsf{P}(n,\R)$ is **perfect** if it is determined upto scalar multiple by its systoles, that is, $\left\{ x x^{\mathsf{T}} \middle\vert x \in \mathrm{systole}(A) \right\}$ span the $\frac{n(n+1)}{2}$ dimensional space $\mathsf{P}(n,\R)$.
+
+> [!theorem]- **(Voronoi)** For any $n$, there are only finitely many $\nit{GL}(n,\Z)$-orbits of perfect forms. Moreover, any lattice achieving the absolute maximal packing density is a perfect form.
+
+To obtain a cell decomposition of $\mathsf{P}(n,\R)$ for each perfect $Q_{i}\in \mathsf{P}(n,\R)$, define a closed, convex polyhedral cone $$ \sigma(Q_{i}):= \mathrm{cone}\left\{ x x^{\mathsf{T}}\middle\vert x \text{ a systole of }Q_{i} \right\} $$ Then $$ \bigcup_{\text{perfect forms}} \sigma(Q_{i})$$ is a polyhedral cell decomposition of $\overline{\mathsf{P}(n,\R)}$, the space of positive semi-definite forms.
+
+This cell decomposition is $\nit{GL}(n,\Z)$-equivariant
+.
+
+> [!definition] Hermite invariant
+>  $$ H(Q):= \frac{\lambda(Q)}{\det (Q)^{\frac{1}{n}}} $$ where $\lambda(Q)$ is the squared length of the systole
+
+It is invariant under $\nit{GL}(n,\Z)$?
+
+> [!theorem]- **(Korkin, Voronoi, Zolotarev)** Perfect quadratic forms $\iff$ local maxima of the Hermite invariant
+
+> [!intuition]
+> The Hermine invariant is a Morse function, whose cell decomposition Voronoi found.
+
+The well-rounded retract is a complex contained in $\mathsf{P}(n,\R)$, every point has the property that the systoles span $\R^{n}$.
+
+The spine is its image. (Ash)
+### Teichmuller space
+
+For $g\geq 2$ we have $$ \mor{MCG}_{g} \curvearrowright \mathcal{T}_{g} $$
+and we have the moduli space $$ \lq{\mathcal{T}_{g}}{\mor{MCG}_{g}} $$
+
+> [!definition] Systole on hyperbolic surface
+> A **systole** on a closed hyperbolic surface $S_{g}$ is a shortest closed geodesic.
+> We have the length of the systole $$ l(\mathrm{sys}): \goth{T}_{g} \to \R_{>0} $$
+
+ 
+Schmutz Schaller and Barnard noticed an analogue between the Hermite invariant and the systole function.
+
+Schmutz Schaller defined sets of minima, analogous to Voronoi's cells.
+
+> [!definition] Systoles **fill** if the completement is a union of polygons.
+> 
+
+Systoles can intersect!
+
+Bers constant says there exists an upper bound on $l(\mathrm{sys})$.
+
+> [!definition] Spine of Teichmuller space
+> $$ \mathcal{P}_{g} := \left\{ x\in \mathcal{T}_{g} \middle\vert \text{systols on }x \text{ fill} \right\}$$
+
+### Topological Morse theory
+
+> [!definition] Topological Morse function 
+> A **topological Morse function** is a continuous map $f:M\to\R$ on a topological manifold $M$ such that the points of $M$ are either regular or critical.
+
