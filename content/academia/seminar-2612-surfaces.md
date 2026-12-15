@@ -315,6 +315,9 @@ Gluing them by shifting 1, 2, 3 sides produces pair of pants with 1, 2, 3 bounda
 
 ![](https://i.imgur.com/CoNzpYm.jpeg)
 ![](https://i.imgur.com/1DtLAOR.jpeg)
+
+
+
 ### Professor Sumio Yamada, Gakushuin University, Tokyo, Japan - Funk and Hilbert geometry in Euclidean and non-Euclidean geometry
 
 > [!summary] Course outline
@@ -914,6 +917,11 @@ Bers constant says there exists an upper bound on $l(\mathrm{sys})$.
 > But when he gets fatter, as the belly starts to bulge, the position of the belt needs to be adjusted.
 
 ![](https://i.imgur.com/3eZS2Ri.jpeg)
+
+#### Thurston's deformation retraction
+
+
+
 ### Professor Ken’ichi Ohshika, Gakushuin University, Tokyo, Japan - Thurston's metric on the Teichmuller space
 
 ![[academia/seminar-2612-surfaces#^gsunn8]]
