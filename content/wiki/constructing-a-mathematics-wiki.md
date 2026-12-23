@@ -7,7 +7,7 @@ title: 'Constructing a Mathematics Wiki'
 
 # Iteration I
 
-To [[constructing-hierarchical-wiki|construct a wiki]] for for Mathematics initially I had chosen this structure:
+To [[constructing-hierarchical-wiki|construct a wiki]] for Mathematics initially I had chosen this structure:
 
 > [!bug] First iteration of wiki structure
 > 

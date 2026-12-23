@@ -8,7 +8,7 @@ type: campus
 
 In summer of '23, I attended a group reading guided by Prof Shane D'Mello on a sheaf theoretic proof of de Rham isomorphism following the textbooks by *Griffiths and Harris* and *Bott and Tu*.
 
-> [!abstract]
+> [!abstract] Summary
 > Motivated from the Poincaré lemma, we deduce that the question if a closed differential $k$-form $\omega$ on a smooth manifold $M$ (sections of $k$-exterior of the cotangent bundle $T^*M$) is exact lies in asking if we can glue together the local forms
 > 
 > $$

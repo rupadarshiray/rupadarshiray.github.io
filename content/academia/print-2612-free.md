@@ -60,8 +60,16 @@ project: [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]]
   </div>
 </div>
 
-## Background
-
 I was working on problems related to [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]], searching for finitely generated discrete subgroups which are *not* convex cocompact, with (un)desirable properties.
 
-Eventually, I found the paper Desgroseilliers and Haglund (2013) which (theorem 1.7) embeds the fundamental group of a compact "polygon complex" inside $\mor{Isom}(\R \pmb{H}^d)$ as a convex cocompact subgroup (for large enough $d$). I have not looked at the proof.
+I looked at a lot of techniques like combination theorems, ones used for constructing high dimensional counterexamples, searching in boundaries of deformations spaces and mixing pairs of these. Finally, a (unrelated?) paper by Kapovich led me to the paper by Desgroseilliers and Haglund (2013) which (theorem 1.7) embeds the fundamental group of a compact "polygon complex" inside $\mor{Isom}(\R \pmb{H}^d)$ as a convex cocompact subgroup (for large enough $d$). I have not yet looked at the proof.
+
+After looking at the embedding theorem, I hoped that I could embed the Baker and Riley group in this way. But I wasn't sure if that would work out, so I simplified its presentation a bit. This modified group is (I think) not isomorphic to the one constructed by Baker and Riley. I had to juggle the three properties I wanted from the discrete subgroup: it should be an octagonal complex group, it should have a free subgroup and the free subgroup should not admit a Cannon-Thurston map. I was able to get the first property, and then I had to fine tune for the other two properties. Both the properties needed a bit of playing around with the relations in the group. The no Cannon-Thurston condition turned out to be much easier to show than what Baker and Riley had to do: I know about the boundary dynamics of the real hyperbolic space much better.
+
+ I think this very embedding theorem solves Kapovich's desire to find a "purely high dimensional" way to construct discrete groups as mentioned in his 2007 survey.
+
+The first draft manuscript, completed on October 19, '26, was originally intended to be just a writing sample for my PhD applications. However, on November 2, I saw the preprint [\[2611.03855\] A surface-group action on real-hyperbolic space with no Cannon--Thurston map](https://arxiv.org/abs/2611.03855) which had the exact same construction just intended to construct a surface group, inside a convex cocompact group, without Cannon-Thurston map. This was a fun surprise and this also meant my manuscript was correct (at least in concept)!
+
+I started polishing the proofs again, and found a lot of mistakes/gaps etc. I used generative tools to write some of the proofs out in more detail. Then I used it to search for errors/typos. The agents actually pointed out one of the free subgroups solves another open problem of proper self-conjugation of finitely generated nonelementary discrete subgroups posed by Ohshika and Potyagailo, also mentioned in Kapovich's survey. I wrote all of these in, and checked for more errors. 
+
+I submitted the newer draft to arXiv on November 25. I was in [[seminar-2612-surfaces|Varanasi]] went public. I met Ohshika there and told him about my article!

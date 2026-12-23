@@ -10,4 +10,4 @@ Manan Jain was my classmate during my math major from 2023 till 2025 at [[iiserm
 
 One non-math course we took together was *Philosophy of Language*.
 
-He is currently doing his PhD advised by [[Arghya-Mondal|Prof Arghya Mondal]], working on unitary representations of locally compact groups.
+He is currently doing his PhD advised by [[Arghya-Mondal|Prof Arghya Mondal]], working on unitary representations of locally compact groups. We coorganize seminars on geometry and analysis on groups from time to time. [He does not use any generative tools in a research capacity.](https://www.mananifold.com/p/views-on-ai.html)

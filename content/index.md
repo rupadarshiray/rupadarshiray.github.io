@@ -10,12 +10,6 @@ My name is Rupadarshi Ray. I am from [[balurghat|Balurghat]], a town in the nort
 
 Almost everything in this website is human created. Please consider any error or typo as evidence to this fact.
 
-> I am attending the [[seminar-2612-surfaces|NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26]].
-> ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png)
-> 
-
-> Between July and Noevember '26, I was studying studying various open questions related to discrete subgroups of $\mor{Isom}(\R \pmb{H}^{d})$ for $d>3$, informally called, [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]].![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-02.png)
-
 
 > [[my-masters-at-iiserm|I graduated from IISER Mohali with a Masters in Mathematics in June '26]] after completing [[my-ms-thesis|my MS thesis in April]]. The following is the poster on its background.
 > [![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/thesisms-poster.jpg)](https://drive.google.com/file/d/1doddG6TawmzFXSW8okNeC4BSJixTExHi/view?usp=sharing)

@@ -4,7 +4,6 @@ modified: 2026-11-20T18:56:23
 tags:
   - workshop
   - talk
-  - current
   - trip
   - art
 title: NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26
@@ -920,7 +919,96 @@ Bers constant says there exists an upper bound on $l(\mathrm{sys})$.
 
 #### Thurston's deformation retraction
 
+![](https://i.imgur.com/30cehD4.jpeg)
+![](https://i.imgur.com/31mHPp2.jpeg)
+![](https://i.imgur.com/m8wjYWg.jpeg)
+![](https://i.imgur.com/bs9GCjv.jpeg)
+![](https://i.imgur.com/JsJqrkg.jpeg)
+![](https://i.imgur.com/zZHgQtS.jpeg)
 
+#### Sets of minima and duality
+
+Let  $\mathcal{C}=\left\{ c_{1},\dots,c_{n} \right\}$ be a finite set of geodesics. Wolpert showed that a *length function*, that is, $$ L= \sum_{i=1}^{n} a_{i} L(c_{i}) , \ a_{1},\dots,a_{n}\in \R_{>0}$$ is strictly convex with respect to the Weil-Petersson metric.
+
+If $\mathcal{C}$ is a filling set, the collar lemma implies $L\to \infty$ in the thin part of $\mathcal{T}_{g}$ for a filling set $\mathcal{C}$, there exists a point in $\mathcal{T}_{g}$ at which $L$ has its minimum.
+
+If $\mathcal{C}$ does not fill, the proposition (above) implies there is no minimim in $\mathcal{T}_{g}$.
+
+> [!definition]  set of minima
+> The **set of minima** $\mathrm{min}(\mathcal{C})$ is the set of all points in $\mathcal{T}_{g}$ at which there exists an $(a_{1},\dots a_{n})\in \R_{>0}^{n}$ such that $\sum_{i=1}^{n} a_{i} L(c_{i})$ has its minimum.
+
+By Akrout's theorem, equivalently this is the set of all points at which $\mathcal{C}$ is eutactic, that is the differentials look like 
+
+![[Drawing 261216110956|100|center]]
+
+> [!theorem]- **(Schmutz Schaller)** When the dimension of $\mathrm{span}\left\{ \nabla L(c) \middle\vert c\in \mathcal{C} \right\}$ is constant over $\mathrm{min}(\mathcal{C})$, the set of minima $\mathrm{min}(\mathcal{C})$ is a continuously embedded submanifold.
+
+It could have points like 
+
+![[Drawing 261216111228|100]]
+
+> [!theorem]- **(Akrout)** if $\mathrm{sys}(\mathcal{C})\cap \mathrm{min}(\mathcal{C})$ is nonempty, it consists of a single point. Every critical point of $l(\mathrm{sys})$ is of the form $\mathrm{sys}(\mathcal{C})\cap \mathrm{min}(\mathcal{C})$ for some $\mathcal{C}$.
+
+- [I] The first part follows from the definition of $\mathrm{min}(\mathcal{C})$.
+	- Suppose $p_{1}$ and $p_{2}$ are both in $\mathrm{syc}(\mathcal{C})$ and $\mathrm{min}(\mathcal{C})$. Then the lengths of curves in $\mathcal{C}$ are all equal at both points $p_{1}$ and $p_{2}$.
+	- So, suppose the lengths of curves in $\mathcal{C}$ at $p_{2}$ are $\geq$ the lengths at $p_{1}$.
+	- Then either $L_{2}$ takes a smaller value at $p_{1}$ than at $p_{2}$ **(contradiction)** or $L_{1}=L_{2}$ has a minimum at both points **(contradiction)**.
+
+> [!definition] Harvey's curve complex $C_{g}$
+> **Harvey's curve complex $C_{g}$** is a simplicial complex such that
+> - vertices are isotopy classes of simple closed curves on $S_{g}$
+> - a set of vertices spans a simplex $\iff$ the corresponding set of curves have pairwise geometric intersection number $0$
+
+`page 1`
+
+Note that on $\partial \mathcal{T}_{g}^{\mathrm{thick}}$, the systols are pairwise disjoint. $C_{g}$ was originally defined to model a bordification of $\mathcal{T}_{g}$, where the simplices of $C_{g}$ correspond to strata.
+
+Harvey shown showed the following.
+
+> [!theorem]- **(Harvey)** $\partial \mathcal{T}_{g}^{\mathrm{thick}}\isom C_{g}$
+
+`page 2`
+
+Restricting the stratification to $\partial \mathcal{T}_{g}^{\mathrm{thick}}$ gives an embedding of $C_{g}$ in $\partial \mathcal{T}_{g}^{\mathrm{thick}}$.
+
+> [!theorem]- **(Harer)** $C_{g}$ has the homotopy type of an $\infty$ wedge of sphere of dimension $2g-g$.
+> 
+
+Since $\mor{MCG}_{g}$ maps multicurves to multicurves, it has a simplicial action on $C_{g}$.
+
+Since $\mathcal{T}_{g}^{\mathrm{thick}}$ is contractible, each of the spheres bounds a ball in $\mathcal{T}_{g}^{\mathrm{thick}}$.
+
+#### Schaller's critical points
+
+`page3`
+
+The systoles at the critical point intersect in a ring structure, cutting $S_{g}$ into $4$ regular, right-angled $2g+2$-gons.
+
+Hyperbolic trigonometry implies that a right-angled $2g+2$-gon is determined by the lengths of $2g-1$ edges.
+
+Let $C(g)$ be the set of systols at the critical point in genus $g$.
+
+On $\mathrm{min}(C(g))$ we can show that
+
+1. the geodesic $C(g)$ intersect in right angles
+2. the edge lengths of just one $2g+2$-gon ($2g-1$ parameters in $\R_{>0}$) determine the lengths of all geodesics in $C(g)$
+
+The $\mathrm{min}(C(g))$ is an example of a dual to $\mathcal{P}_{g}$.
+
+- $\mathrm{min}(C(g))$ intersects $\mathcal{P}(g)$ in a single point (the critical point $p$)
+- $T_{p}\mathrm{min}(C_{g})\isom \mathrm{span}\left\{ \nabla L(c)(p) \middle\vert c\in C(g) \right\}$  and $T_{p}\mathcal{P}_{g} = \left\{ \nabla L(c) \middle\vert c\in C(g) \right\}^{\perp}$
+
+> [!theorem]- The orbits of $\mathrm{min}(C(g))$ under $\mor{MCG}_{g}$ are the balls bounded by a set of spheres of dimension $\geq 2g-2$ that span the homology of $\partial \mathcal{T}^{\mathrm{thick}}_{g}\isom C_{g}$.
+
+What are these spheres?
+
+$C(2)$ has cardinality $6$. As $(a_{1},\dots,a_{6})\to \underbrace{ (0,\dots,1,\dots,0) }_{ e_{6} }$ we see that $L(c_{i})>0$. Thus $\mathrm{sys}(c_{i})$ is on the sphere.
+
+Similarly, if we have a multicurve $\mathrm{min}(C(2))$, eg $\left\{ c_{1},c_{2},c_{5} \right\}$, as $(a_{1},\dots,a_{6})\to\left( \frac{1}{3},0, \frac{1}{3} ,0, \frac{1}{3},0 \right)$. So any multicurve in $C(g)$ labels a simplex in the sphere.
+
+Suppose $(a_{1},\dots,a_{n})\to (\frac{1}{2}, \frac{1}{2}, 0,0,0,0)$. To make $\frac{1}{2}(L(c_{1})+L(c_{2}))$ as small as possible, the length of the multicurve on the boundary of the subsurface filled by $c_{1},c_{2}\to 0$.
+
+In summary, the sphere representing a generator of $H_{2g-g}(S_{g})$ has simplices labelled by multicurves that are the boundary of subsurfaces of $S_{g}$ filled by subsets of $C(g)$.
 
 ### Professor Ken’ichi Ohshika, Gakushuin University, Tokyo, Japan - Thurston's metric on the Teichmuller space
 
@@ -948,3 +1036,55 @@ There are finitely generated normal subgroups of Gromov hyperbolic groups which 
 
 
 
+## Fieldlogue
+
+
+
+![image](<https://i.imgur.com/6EMe7WQ.jpg>)
+![image](<https://i.imgur.com/qYo7YP8.jpg>)
+
+![image](<https://i.imgur.com/DpaGrgP.jpg>)
+![image](<https://i.imgur.com/SCeEqPi.jpg>)
+![image](<https://i.imgur.com/Y2QWrOY.jpg>)
+![image](<https://i.imgur.com/wsTokRu.jpg>)
+![image](<https://i.imgur.com/4uogYVp.jpg>)
+[video](<https://i.imgur.com/D64jOLk.mp4>)
+![image](<https://i.imgur.com/3bDnRah.jpg>)
+![image](<https://i.imgur.com/6rE9QNk.jpg>)
+![image](<https://i.imgur.com/OGS5azU.jpg>)
+![image](<https://i.imgur.com/DfZBqWG.jpg>)
+![image](<https://i.imgur.com/sH7MOPH.jpg>)
+![image](<https://i.imgur.com/yolQNJG.jpg>)
+
+![image](<https://i.imgur.com/lfB0Afg.jpg>)
+![image](<https://i.imgur.com/m2hq9vM.jpg>)
+![image](<https://i.imgur.com/iWrE9XO.jpg>)
+![image](<https://i.imgur.com/Qna9CCY.jpg>)
+![image](<https://i.imgur.com/GDdYsdA.jpg>)
+![image](<https://i.imgur.com/KIcoT3N.jpg>)
+[video](<https://i.imgur.com/DNdBU8N.mp4>)
+![image](<https://i.imgur.com/dMuwSNS.jpg>)
+[video](<https://i.imgur.com/xqGtCDd.mp4>)
+![image](<https://i.imgur.com/YDkrgqO.jpg>)
+![image](<https://i.imgur.com/8LZFAq6.jpg>)
+![image](<https://i.imgur.com/SLPRLDG.jpg>)
+![image](<https://i.imgur.com/ffs1gea.jpg>)
+![image](<https://i.imgur.com/801knmT.jpg>)
+![image](<https://i.imgur.com/JxMMpMJ.jpg>)
+![image](<https://i.imgur.com/WNA1EwP.jpg>)
+![image](<https://i.imgur.com/utTZ90B.jpg>)
+![image](<https://i.imgur.com/zAXoVnF.jpg>)
+![image](<https://i.imgur.com/nsWTVCf.jpg>)
+![image](<https://i.imgur.com/Cc9Uapw.jpg>)
+![image](<https://i.imgur.com/8Mx97ll.jpg>)
+![image](<https://i.imgur.com/TfMQVKM.jpg>)
+![image](<https://i.imgur.com/6l7NNbN.jpg>)
+![image](<https://i.imgur.com/kyz2NOQ.jpg>)
+![image](<https://i.imgur.com/oe0wzbx.jpg>)
+![image](<https://i.imgur.com/EWfRhbw.jpg>)
+![image](<https://i.imgur.com/FFadLUE.jpg>)
+![image](<https://i.imgur.com/TBsnmT7.jpg>)
+![image](<https://i.imgur.com/mPRehsT.jpg>)
+![image](<https://i.imgur.com/6IrF2lO.jpg>)
+![image](<https://i.imgur.com/YHyFubU.jpg>)
+![image](<https://i.imgur.com/yi8FsW1.jpg>)
