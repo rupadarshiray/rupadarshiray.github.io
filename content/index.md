@@ -10,16 +10,6 @@ My name is Rupadarshi Ray. I am from [[balurghat|Balurghat]], a town in the nort
 
 Almost everything in this website is human created. Please consider any error or typo as evidence to this fact.
 
-
-> [[my-masters-at-iiserm|I graduated from IISER Mohali with a Masters in Mathematics in June '26]] after completing [[my-ms-thesis|my MS thesis in April]]. The following is the poster on its background.
-> [![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/thesisms-poster.jpg)](https://drive.google.com/file/d/1doddG6TawmzFXSW8okNeC4BSJixTExHi/view?usp=sharing)
-
-
-I am interested in mathematics research, specifically in the following topics.
-
-![[my-math-interests]]
-
-
 The recent or current happenings are as follows.
 
 ```base
@@ -28,9 +18,12 @@ views:
     name: Last created
     filters:
       and:
-        - file.tags.contains("current")
-        - not:
-            - file.backlinks.contains(this.file)
+        - or:
+            - file.tags.contains("current")
+            - and:
+                - created >= now() - "1y"
+                - type == "formal"
+            - file.tags.contains("thesis")
     order:
       - title
       - file.tags
@@ -42,10 +35,19 @@ views:
       file.folder: 371
       file.path: 468
     image: note.image
-    cardSize: 350
-    imageAspectRatio: 0.45
+    cardSize: 390
+    imageAspectRatio: 1.15
+    imageFit: contain
 
 ```
+
+I am interested in mathematics research, specifically in the following topics.
+
+![[my-math-interests]]
+
+![[academia/research|My research]]
+
+
 
 More of my [[academia|academic content are here.]] This website also includes the following.
 
@@ -59,6 +61,4 @@ Here is a map of places I have been to.
 My socials include the following.
 
 - [GitHub](https://github.com/rupadarshiray)
-- [Mathstodon](https://mathstodon.xyz/deck/@rupadarshiray)
-- [Bluesky](https://bsky.app/profile/rupadarshiray.bsky.social)
 - [YouTube: Group theoretic Geometer](https://www.youtube.com/@group-geometer)

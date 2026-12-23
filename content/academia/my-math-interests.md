@@ -11,8 +11,10 @@ My primary interests lie in the topics related to the analysis of manifolds and 
 - Complex analysis, Riemann surfaces and complex geometry, holomorphic mappings, quasiconformal mappings on spheres
 - Locally compact groups, geometric and analytic group theory/abstract harmonic analysis, amenable groups, ergodic theory of actions of amenable groups, representation theory of Lie groups and Lie algebras
 - Geometric and analytic theory of finitely generated groups, Gromov hyperbolic groups, boundaries of Gromov hyperbolic groups, Cannon-Thurston maps
+
+<!---
 - Geometric topology of 2 and 3-manifolds
 - Riemannian geometry
 - Symplectic geometry and Hamiltonian flows
-
+-->
 I wish to someday study more about several complex variables, complex manifolds and algebraic tools used in complex geometry.

@@ -9,21 +9,23 @@ title: (My) research
 My preprints are listed below.
 
 ```base
+formulas:
+  list: "[link(file.path, title), link(url)]"
 views:
-  - type: table
+  - type: cards
     name: View
     filters:
       and:
         - file.tags.contains("preprint")
     order:
-      - title
-      - url
+      - formula.list
     sort:
       - property: url
-        direction: ASC
+        direction: DESC
     columnSize:
       note.title: 852
     indentProperties: false
+    image: note.image
 
 ```
 

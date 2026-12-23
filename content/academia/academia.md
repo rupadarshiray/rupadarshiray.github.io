@@ -8,13 +8,8 @@ I am interested in mathematics research, specifically in the following topics.
 
 ![[my-math-interests]]
 
-- [[research|My research]]
-- [[tags/blackboard|My blackboards]]
-- [[my-books|My books]]
-- [[my-masters-at-iiserm|My Masters at IISER Mohali]]
-	- [[my-notes-during-masters|My notes duing masters]]
-	- [[my-ms-thesis|My MS thesis]]
-- [[wiki|My Wiki of notes on mathematics]]
+![[academia/research|My research]]
+
 
 The major events and projects I have been a part of are the following.
 
@@ -26,6 +21,7 @@ views:
       and:
         - type == "formal"
     order:
+      - title
       - file.tags
     sort:
       - property: created
@@ -36,6 +32,14 @@ views:
     cardSize: 400
 
 ```
+
+
+- [[tags/blackboard|My blackboards]]
+- [[my-books|My books]]
+- [[my-masters-at-iiserm|My Masters at IISER Mohali]]
+	- [[my-notes-during-masters|My notes duing masters]]
+	- [[my-ms-thesis|My MS thesis]]
+- [[wiki|My Wiki of notes on mathematics]]
 
 The seminars I've been a part of, or have coorganized are below.
 
@@ -49,11 +53,8 @@ filters:
 formulas:
   coorganized: file.hasTag("coorganized")
 views:
-  - type: cards
+  - type: table
     name: Table
-    groupBy:
-      property: type
-      direction: ASC
     order:
       - title
       - file.tags
@@ -63,6 +64,8 @@ views:
     image: note.image
     imageAspectRatio: 0.5
     cardSize: 200
+    columnSize:
+      note.title: 720
 
 ```
 

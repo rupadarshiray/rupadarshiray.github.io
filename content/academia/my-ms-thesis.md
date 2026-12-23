@@ -7,6 +7,7 @@ tags:
 title: "My MS thesis at IISER Mohali: Measurable and quasiconformal rigidity of discrete groups"
 aliases:
 type: campus
+image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/thesisms-poster.jpg
 ---
 
 <!---

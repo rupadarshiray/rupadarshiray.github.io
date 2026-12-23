@@ -192,6 +192,26 @@ table {
   }
 }
 
+.bases-page .bases-cards {
+  --bases-card-width: 220px;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--bases-card-width), 100%), 1fr));
+  align-items: start;
+
+  &.bases-masonry {
+    grid-auto-rows: 1px;
+    row-gap: 0;
+  }
+}
+
+.bases-card-cover > img.bases-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+  content-visibility: visible;
+}
+
 /*Banners*/
 img[alt*="banner"],
 .image-embed[src*="#banner"],

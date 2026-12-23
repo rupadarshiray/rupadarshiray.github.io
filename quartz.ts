@@ -3,15 +3,89 @@ import {
   loadQuartzLayout,
 } from "./quartz/plugins/loader/config-loader"
 import remarkFootnotesExtra from "remark-footnotes-extra"
+import basesMasonryScript from "./quartz/components/scripts/bases-masonry.inline"
+import { visit } from "unist-util-visit"
+import type { BuildCtx } from "./quartz/util/ctx"
+import type { TreeTransform } from "./quartz/plugins/types"
 
 const config = await loadQuartzConfig()
 
-config.plugins.transformers.push({
-  name: "InlineFootnotes",
-  markdownPlugins() {
-    return [remarkFootnotesExtra]
+const layoutBasesCards: TreeTransform = (root) => {
+  visit(root, "element", (node) => {
+    const { className, style, ariaLabel } = node.properties
+    if (!Array.isArray(className) || typeof style !== "string") return
+
+    if (className.includes("bases-cards")) {
+      // Carry the view's cardSize over from its grid columns to its masonry columns.
+      node.properties.style = style.replace(
+        /grid-template-columns:\s*repeat\(auto-fill,\s*minmax\(min\(([\d.]+px),\s*100%\),\s*1fr\)\)/,
+        "--bases-card-width:$1",
+      )
+      return
+    }
+
+    if (
+      !className.includes("bases-card-cover") ||
+      !/background-size:\s*contain(?:;|$)/.test(style)
+    ) {
+      return
+    }
+
+    // Bases emits a fixed-ratio background. A real image supplies its own height.
+    const url = /background-image:\s*url\("((?:\\.|[^"\\])*)"\)/.exec(style)?.[1]
+    if (!url) return
+
+    const src = url.replace(/\\(?:a |(["\\]))/g, (_, escaped) => escaped ?? "\n")
+    node.properties = { className }
+    node.children = [
+      {
+        type: "element",
+        tagName: "img",
+        properties: {
+          className: ["bases-card-image"],
+          src,
+          alt: typeof ariaLabel === "string" ? ariaLabel : "",
+        },
+        children: [],
+      },
+    ]
+  })
+}
+
+const basesPage = config.plugins.pageTypes?.find((plugin) => plugin.name === "BasesPage")
+const basesTransforms = basesPage?.treeTransforms as
+  | ((ctx: BuildCtx) => TreeTransform[])
+  | undefined
+if (basesPage && basesTransforms) {
+  basesPage.treeTransforms = (ctx: BuildCtx) => [
+    ...basesTransforms.call(basesPage, ctx),
+    layoutBasesCards,
+  ]
+}
+
+config.plugins.transformers.push(
+  {
+    name: "BasesMasonry",
+    externalResources() {
+      return {
+        js: [
+          {
+            loadTime: "afterDOMReady",
+            contentType: "inline",
+            script: basesMasonryScript,
+            spaPreserve: true,
+          },
+        ],
+      }
+    },
   },
-})
+  {
+    name: "InlineFootnotes",
+    markdownPlugins() {
+      return [remarkFootnotesExtra]
+    },
+  },
+)
 
 config.plugins.transformers.unshift({
   name: "FixBlockLatex",
