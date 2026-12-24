@@ -14,7 +14,7 @@ There are two broad use-cases:
 and we have these pieces of tools/applications to choose from:
 
 - *code editors* like VS code (or something better)
-- *text based note taking app* like [obsidian.md](https:\\obsidian.md) or more fancy ones based on *Vim* which I don't know about/use at all
+- *text based note taking app* like [obsidian.md](https://obsidian.md) or more fancy ones based on *Vim* which I don't know about/use at all
 - *typesetting systems* like LaTeX, Typst (which I don't use but still will talk about)
 - *vector drawing apps* like Inkscape, Adobe Illustrator
 - *hand-writing/drawing apps* like...well I used Adobe Illustrator for hand-writing/drawing for a long time XD...

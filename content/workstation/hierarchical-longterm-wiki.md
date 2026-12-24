@@ -93,7 +93,7 @@ One should make notes and build the wiki in such a manner that choice easily bec
 I prefer the simple `parent.child.grandchild.great-gandchild` style of "."-separated namespace hierarchies.
 
 # Further developments
-- Building the hierarchies for various disciplines and fields of study: [Hierarchical bases](academic-curation.workstation.wiki.hierarchical-bases)
+- Building the hierarchies for various disciplines and fields of study: [[constructing-hierarchical-wiki|Hierarchical bases]]
 
 
 # Resources
