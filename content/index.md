@@ -13,6 +13,11 @@ Almost everything in this website is human created. Please consider any error or
 The recent or current happenings are as follows.
 
 ```base
+properties:
+  note.title:
+    displayName: ​
+  file.tags:
+    displayName: ​
 views:
   - type: cards
     name: Last created

@@ -15,7 +15,7 @@ Simply put, just "iterations of a map" produces the dynamics.
 
 Using this simple, extremely general definition, we reinterpret a lot of math in terms of "dynamics":
 
-- [[inculcation-linear-algebra|Linear algebra]] is study of iterations of one linear map on a vector space. The canonical forms essentially decomposes the dynamics into *indecomposable* pieces.
+- [[inculcation#vector spaces|Linear algebra]] is study of iterations of one linear map on a vector space. The canonical forms essentially decomposes the dynamics into *indecomposable* pieces.
 - **Finite group theory** studies group action on a (finte) set are by definition "dynamics"
 - A **module** of a ring is just a special group action by the additive group of the ring which also plays well with the multiplicative structure. **Representation theory** in most cases studies such modules.
 - There are various applications of theorems that are "dynamical"

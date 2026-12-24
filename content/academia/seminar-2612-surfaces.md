@@ -6,13 +6,15 @@ tags:
   - talk
   - trip
   - art
+  - fieldogue
+  - photograph
 title: NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26
 image: https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png
 type: formal
 start: 2026-11-05
 end: 2026-11-19
 ---
-I am attending the [NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26](https://www.atmschools.org/school/2026/NCMW/gssmsd).
+I attended the [NCMW ATM School on Geometric Structures on Surfaces, Moduli Spaces and Dynamics at CIMS BHU, Varanasi, December 7-17 '26](https://www.atmschools.org/school/2026/NCMW/gssmsd).
 
 ![](https://raw.githubusercontent.com/rupadarshiray/images/refs/heads/main/head-2612-01.png)
 
@@ -91,28 +93,28 @@ The last session of last two days of the workshop will consist of interactive se
 - [x] 14:00 - 15:00 ⏳ 2026-12-14 Prof Hideki Miyachi Lecture 4
 - [x] 15:30 - 17:00 ⏳ 2026-12-14 Training Session 6
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-15 Prof Athanase Papadopoulos Lecture 4
-- [ ] 11:00 - 12:00 ⏳ 2026-12-15 Prof Ingrid Irmer Lecture 3
-- [ ] 12:00 - 13:00 ⏳ 2026-12-15 Prof Kenichi Ohshika Lecture 2
-- [ ] 13:00 - 14:00 ⏳ 2026-12-15 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-15 Prof Hideki Miyachi Lecture 5
-- [ ] 15:30 - 17:00 ⏳ 2026-12-15 Training Session 7
+- [x] 09:30 - 10:30 ⏳ 2026-12-15 Prof Athanase Papadopoulos Lecture 4
+- [x] 11:00 - 12:00 ⏳ 2026-12-15 Prof Ingrid Irmer Lecture 3
+- [x] 12:00 - 13:00 ⏳ 2026-12-15 Prof Kenichi Ohshika Lecture 2
+- [x] 13:00 - 14:00 ⏳ 2026-12-15 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-15 Prof Hideki Miyachi Lecture 5
+- [x] 15:30 - 17:00 ⏳ 2026-12-15 Training Session 7
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-16 Prof Athanase Papadopoulos Lecture 5
-- [ ] 11:00 - 12:00 ⏳ 2026-12-16 Prof Ingrid Irmer Lecture 4
-- [ ] 12:00 - 13:00 ⏳ 2026-12-16 Prof Kenichi Ohshika Lecture 3
-- [ ] 13:00 - 14:00 ⏳ 2026-12-16 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-16 Prof Bankteshwar Tiwari Lecture 2
-- [ ] 15:30 - 17:00 ⏳ 2026-12-16 IS1
+- [x] 09:30 - 10:30 ⏳ 2026-12-16 Prof Athanase Papadopoulos Lecture 5
+- [x] 11:00 - 12:00 ⏳ 2026-12-16 Prof Ingrid Irmer Lecture 4
+- [x] 12:00 - 13:00 ⏳ 2026-12-16 Prof Kenichi Ohshika Lecture 3
+- [x] 13:00 - 14:00 ⏳ 2026-12-16 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-16 Prof Bankteshwar Tiwari Lecture 2
+- [x] 15:30 - 17:00 ⏳ 2026-12-16 IS1
 
-- [ ] 09:30 - 10:30 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 4
-- [ ] 11:00 - 12:00 ⏳ 2026-12-17 Prof Ingrid Irmer Lecture 5
-- [ ] 12:00 - 13:00 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 5
-- [ ] 13:00 - 14:00 ⏳ 2026-12-17 Lunch Break
-- [ ] 14:00 - 15:00 ⏳ 2026-12-17 IS2
-- [ ] 15:30 - 17:00 ⏳ 2026-12-17 Valedictory
+- [x] 09:30 - 10:30 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 4
+- [x] 11:00 - 12:00 ⏳ 2026-12-17 Prof Ingrid Irmer Lecture 5
+- [x] 12:00 - 13:00 ⏳ 2026-12-17 Prof Kenichi Ohshika Lecture 5
+- [x] 13:00 - 14:00 ⏳ 2026-12-17 Lunch Break
+- [x] 14:00 - 15:00 ⏳ 2026-12-17 IS2
+- [x] 15:30 - 17:00 ⏳ 2026-12-17 Valedictory
 
-- [ ] 17:00 - 12:55⏳ 2026-12-18 From Varanasi JN to Balurghat STN
+- [x] 17:00 - 12:55⏳ 2026-12-18 From Varanasi JN to Balurghat STN
 
 
 ## Chronology

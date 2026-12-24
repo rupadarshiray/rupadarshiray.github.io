@@ -23,7 +23,7 @@ In semester 4, I "audited" the course on [[course-23-AT|Algebraic topology]].
 
 ## Monsoon '23
 
-In semester 5, I starting [[what-is-obsidian|taking notes in Obsidian]] in class.
+In semester 5, I starting [[obsidian-and-latex|taking notes in Obsidian]] in class.
 
 - *Set theory and logic*
 

@@ -10,7 +10,8 @@ My preprints are listed below.
 
 ```base
 formulas:
-  list: "[link(file.path, title), link(url)]"
+  title: link(file.path, title)
+  arXiv: link(url, url.replace("https://arxiv.org/abs/", ""))
 views:
   - type: cards
     name: View
@@ -18,7 +19,8 @@ views:
       and:
         - file.tags.contains("preprint")
     order:
-      - formula.list
+      - formula.title
+      - formula.arXiv
     sort:
       - property: url
         direction: DESC

@@ -390,7 +390,7 @@ We may also look at some Kahler geometry.
 
 - `book` Folland - Abstract harmonic analysis
 
-![[inculcation-lie-groups#Banach algebras C -algebras]]
+![[inculcation-lie-groups#Banach algebras, C*-algebras]]
 
 ### analytic group theory
 

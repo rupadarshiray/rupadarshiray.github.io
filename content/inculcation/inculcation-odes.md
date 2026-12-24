@@ -100,7 +100,7 @@ And as I said above, this book has a pre-requisite of some analysis, but still o
 
 ### generalizing ODEs to manifolds: flow of vector fields on smooth manifolds
 
-> For more on smooth manifolds: [[inculcation-smooth-manifolds]].
+> For more on smooth manifolds: [[inculcation#smooth manifolds|smooth manifolds]].
 
 Should be motivated from Perko, classical mechanics, etc. We, very naturally, want to write ODEs on surfaces, tori or other "surfaces" of even higher dimensions AKA what we call *smooth manifolds*.
 
