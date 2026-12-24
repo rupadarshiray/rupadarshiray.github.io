@@ -20,5 +20,8 @@ export function filterContent(ctx: BuildCtx, content: ProcessedContent[]): Proce
   }
 
   console.log(`Filtered out ${initialLength - content.length} files in ${perf.timeSince()}`)
+  for (const plugin of cfg.plugins.transformers) {
+    if (plugin.publishedContent) content = plugin.publishedContent(ctx, content)
+  }
   return content
 }

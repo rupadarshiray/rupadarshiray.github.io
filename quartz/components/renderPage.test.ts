@@ -48,6 +48,42 @@ function makeComponentData(
 }
 
 describe("renderTranscludes", () => {
+  test("keeps a unique heading bookmark and retargets the second copy", () => {
+    const heading: Element = {
+      type: "element",
+      tagName: "h2",
+      properties: { id: "intro" },
+      children: [
+        {
+          type: "element",
+          tagName: "a",
+          properties: { href: "#intro" },
+          children: [],
+        },
+      ],
+    }
+    const embeds = [makeTranscludeBlockquote("other"), makeTranscludeBlockquote("other")]
+    const page = makePageData("other", { type: "root", children: [heading] })
+    renderTranscludes(
+      { type: "root", children: embeds },
+      cfg,
+      "current" as FullSlug,
+      makeComponentData([page]) as QuartzComponentProps,
+      new Set(["current"]),
+    )
+    const copies = embeds.map(
+      (embed) =>
+        embed.children.find(
+          (node): node is Element => node.type === "element" && node.tagName === "h2",
+        )!,
+    )
+    assert.equal(copies[0].properties.id, "intro")
+    assert.notEqual(copies[1].properties.id, "intro")
+    for (const copy of copies) {
+      assert.equal((copy.children[0] as Element).properties.href, `#${copy.properties.id}`)
+    }
+  })
+
   test("resolves a single page transclusion", () => {
     const root: Root = {
       type: "root",

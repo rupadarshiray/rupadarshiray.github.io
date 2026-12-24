@@ -7,8 +7,11 @@ import basesMasonryScript from "./quartz/components/scripts/bases-masonry.inline
 import { visit } from "unist-util-visit"
 import type { BuildCtx } from "./quartz/util/ctx"
 import type { TreeTransform } from "./quartz/plugins/types"
+import { installSidebarLists } from "./quartz/components/SidebarLists"
+import { wikiLinks } from "./quartz/plugins/wikiLinks"
 
-const config = await loadQuartzConfig()
+const config = await loadQuartzConfig(undefined, installSidebarLists)
+config.plugins.transformers.push(wikiLinks("wiki/index"))
 
 const layoutBasesCards: TreeTransform = (root) => {
   visit(root, "element", (node) => {

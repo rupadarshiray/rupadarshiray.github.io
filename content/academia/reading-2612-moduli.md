@@ -5,6 +5,7 @@ tags:
   - reading
 title: Integrating over moduli
 type: commons
+unlisted: true
 ---
 
 In the winter of '26, me and [[Naman-Narang|Naman]] plan to do a generative machine-assisted reading on some topics related to moduli space of Riemann/hyperbolic surfaces and the moduli space of flat connections.

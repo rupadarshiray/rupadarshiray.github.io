@@ -173,7 +173,7 @@ I started by looking at globally symmetric spaces and the necessary properties o
 
 The slides for my PRJ501 presentation is below.
 
-<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/slides/PRJ501.pdf" style="width:700px; height:900px;" frameborder="0"></iframe>
+<iframe src="https://mozilla.github.io/pdf.js/web/viewer.html?file=https://rupadarshiray.github.io/slides/PRJ501.pdf" style="width:700px; height:700px;" frameborder="0"></iframe>
 
 I recorded the following trial run ( #yt ).
 
@@ -201,7 +201,7 @@ However, this book does not prove the rigidity theorem. For that, and the origin
 
 The slides for my PRJ501 presentation is below.
 
-<iframe src="https://drive.google.com/file/d/1NEI1WXv1m30zS1FQimbWWxW0i7mtDnxH/preview" style="width:100%; border:none;height:900px;"></iframe>
+<iframe src="https://drive.google.com/file/d/1NEI1WXv1m30zS1FQimbWWxW0i7mtDnxH/preview" style="width:100%; border:none;height:700px;"></iframe>
 
 I styled it as a literature survey, motivating the use of Patterson-Sulivan densities in the proof of Mostow rigidity as generalization of similar result with respect to Lebesgue measure for cocompact discrete subgroups.
 

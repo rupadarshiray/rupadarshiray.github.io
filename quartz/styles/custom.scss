@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "./variables.scss" as *;
 
 
@@ -377,8 +378,8 @@ $math-icons: (
     }
 
     // Mathematical icons
-    @if map-has-key($math-icons, $type) {
-      --callout-icon: #{map-get($math-icons, $type)};
+    @if map.has-key($math-icons, $type) {
+      --callout-icon: #{map.get($math-icons, $type)};
     }
 
     // Dark mode
@@ -839,4 +840,13 @@ li[data-task="I"] input[type="checkbox"],
 input[type="checkbox"][data-task="I"] {
   opacity: 1 !important;
   filter: none !important;
+}
+
+.bases-card-value .bases-list {
+  display: inline;
+}
+
+.popover-inner .breadcrumb-container,
+.popover-inner .note-properties {
+  display: none;
 }

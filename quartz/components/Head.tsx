@@ -4,14 +4,8 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
-import { CustomOgImagesEmitterName } from "../../quartz/plugins"
 export default (() => {
-  const Head: QuartzComponent = ({
-    cfg,
-    fileData,
-    externalResources,
-    ctx,
-  }: QuartzComponentProps) => {
+  const Head: QuartzComponent = ({ cfg, fileData, externalResources }: QuartzComponentProps) => {
     const titleSuffix = cfg.pageTitleSuffix ?? ""
     const title =
       (fileData.frontmatter?.title ?? i18n(cfg.locale).propertyDefaults.title) + titleSuffix
@@ -31,15 +25,11 @@ export default (() => {
     const socialUrl =
       fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
 
-    // const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
-    //   (e) => e.name === CustomOgImagesEmitterName,
-    // )
-    //const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
-
-    const frontmatterImage =
-      fileData.frontmatter?.socialImage ??
-      fileData.frontmatter?.image ??
-      fileData.frontmatter?.cover
+    const frontmatterImage = [
+      fileData.frontmatter?.socialImage,
+      fileData.frontmatter?.image,
+      fileData.frontmatter?.cover,
+    ].find((value): value is string => typeof value === "string" && value.length > 0)
 
     const ogImagePath = frontmatterImage
       ? /^https?:\/\//.test(frontmatterImage)
@@ -84,19 +74,10 @@ export default (() => {
         <meta property="og:description" content={description} />
         <meta property="og:image:alt" content={description} />
 
-        {
-        //!usesCustomOgImage &&
-        (
-          <>
-            <meta property="og:image" content={ogImagePath} />
-            <meta property="og:image:url" content={ogImagePath} />
-            <meta name="twitter:image" content={ogImagePath} />
-            <meta
-              property="og:image:type"
-              content={`image/${getFileExtension(ogImagePath) ?? "png"}`}
-            />
-          </>
-        )}
+        <meta property="og:image" content={ogImagePath} />
+        <meta property="og:image:url" content={ogImagePath} />
+        <meta name="twitter:image" content={ogImagePath} />
+        <meta property="og:image:type" content={ogImageMimeType} />
 
         {cfg.baseUrl && (
           <>

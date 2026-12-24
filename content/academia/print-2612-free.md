@@ -5,6 +5,7 @@ tags: [preprint]
 title: A real hyperbolic convex cocompact group with a free subgroup without Cannon-Thurston map and another free subgroup with proper conjugation
 url: https://arxiv.org/abs/2612.12693
 project: [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]]
+image: https://i.imgur.com/Poty0Mo.png
 ---
 
 <div style="background:#ffffff;color:#1c1a17;border:1px solid #dad8d6;border-radius:3px;overflow:hidden;margin:1.5rem 0;font-family:'IBM Plex Sans',Arial,sans-serif;font-size:14px;line-height:1.6;">
@@ -30,6 +31,7 @@ project: [[research-2606-Kleinian-higher|Kleinian groups in higher dimensions]]
         View PDF
       </a>
     </div>
+    <img src="https://i.imgur.com/Poty0Mo.png">
 	<div style="font-size:15px;line-height:1.7;color:#1c1a17;margin:20px 0;text-align:left;">
 	  <strong style="color:#1c1a17;">Abstract:</strong>
 	  We start with a modified variant of the group constructed by Baker and Riley (2013) and show it is isomorphic to the fundamental group of an octagonal complex. By results of Desgroseilliers and Haglund (2013), this octagonal complex group admits a convex cocompact embedding into isometry group of the reall hyperbolic space of some dimension d. We then construct a discrete, finitely generated and free subgroup of the convex cocompact group whose orbit map does not admit a Cannon-Thurston map. 	  Further, we construct another nonelementary finitely generated free subgroup <i>C</i> of the convex cocompact group and an element <i>b</i> such that <i>bCb</i><sup>−1</sup> is a proper subgroup of <i>C</i>.

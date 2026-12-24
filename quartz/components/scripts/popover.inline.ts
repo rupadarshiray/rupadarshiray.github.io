@@ -1,6 +1,7 @@
+import { scopePopoverIds } from "./popoverIds"
 import { computePosition, flip, inline, shift } from "@floating-ui/dom"
 import { normalizeRelativeURLs } from "../../util/path"
-import { fetchCanonical } from "./util"
+import { fetchCanonical, fragmentTarget } from "./util"
 
 const p = new DOMParser()
 let activeAnchor: HTMLAnchorElement | null = null
@@ -32,8 +33,7 @@ async function mouseEnterHandler(
     if (hash !== "") {
       const inner = popoverElement.querySelector(".popover-inner") as HTMLElement | null
       if (inner) {
-        const targetAnchor = `#popover-internal-${hash.slice(1)}`
-        const heading = inner.querySelector(targetAnchor) as HTMLElement | null
+        const heading = fragmentTarget(hash, inner, "popover-internal-")
         if (heading) {
           // leave ~12px of buffer when scrolling to a heading
           inner.scroll({ top: heading.offsetTop - 12, behavior: "instant" })
@@ -43,7 +43,7 @@ async function mouseEnterHandler(
   }
 
   const targetUrl = new URL(link.href)
-  const hash = decodeURIComponent(targetUrl.hash)
+  const hash = targetUrl.hash
   targetUrl.hash = ""
   targetUrl.search = ""
   const popoverId = `popover-${link.pathname}`
@@ -96,11 +96,7 @@ async function mouseEnterHandler(
       const contents = await response.text()
       const html = p.parseFromString(contents, "text/html")
       normalizeRelativeURLs(html, targetUrl)
-      // prepend all IDs inside popovers to prevent duplicates
-      html.querySelectorAll("[id]").forEach((el) => {
-        const targetID = `popover-internal-${el.id}`
-        el.id = targetID
-      })
+      scopePopoverIds(html)
       const elts = [...html.getElementsByClassName("popover-hint")]
       if (elts.length === 0) return
 

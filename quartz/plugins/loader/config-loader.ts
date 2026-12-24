@@ -237,6 +237,7 @@ async function getManifest(source: PluginSource): Promise<PluginManifest | null>
 
 export async function loadQuartzConfig(
   configOverrides?: Partial<GlobalConfiguration>,
+  beforeLayout?: () => void,
 ): Promise<QuartzConfig> {
   const json = readPluginsJson()
 
@@ -490,6 +491,7 @@ export async function loadQuartzConfig(
 
   // Load layout and add PageTypeDispatcher to emitters.
   // This must happen after plugin instantiation so the component registry is populated.
+  beforeLayout?.()
   const layout = await loadQuartzLayout()
   plugins.emitters.push(
     builtinPlugins.PageTypes.PageTypeDispatcher({

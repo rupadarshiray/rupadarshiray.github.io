@@ -44,3 +44,18 @@ export async function fetchCanonical(url: URL): Promise<Response> {
   const [_, redirect] = text.match(canonicalRegex) ?? []
   return redirect ? fetch(`${new URL(redirect, url)}`) : res
 }
+
+// Markdown footnotes can have literal percent escapes in their IDs.
+// Prefer the exact fragment, then try the decoded form for Unicode headings.
+export function fragmentTarget(hash: string, root: Document | Element = document, prefix = "") {
+  const find = (id: string) => root.querySelector<HTMLElement>(`#${CSS.escape(prefix + id)}`)
+  const raw = hash.slice(1)
+  if (!raw) return null
+  const exact = find(raw)
+  if (exact || !raw.includes("%")) return exact
+  try {
+    return find(decodeURIComponent(raw))
+  } catch {
+    return null
+  }
+}

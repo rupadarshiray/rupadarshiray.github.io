@@ -131,6 +131,12 @@ export function renderTranscludes(
       const id = properties.id
       if (typeof id !== "string") return
 
+      // Preserve existing deep links to the first occurrence of a heading.
+      if (!usedIds.has(id)) {
+        usedIds.add(id)
+        return
+      }
+
       let newId: string
       do {
         newId = `transclude-${++nextId}-${id}`
@@ -269,7 +275,10 @@ export function renderTranscludes(
                 class: ["internal", "internal-link", "transclude-src"],
               },
               children: [
-                { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
+                {
+                  type: "text",
+                  value: i18n(cfg.locale).components.transcludes.linkToOriginal,
+                },
               ],
             },
           ]
@@ -312,7 +321,10 @@ export function renderTranscludes(
               class: ["internal", "internal-link", "transclude-src"],
             },
             children: [
-              { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
+              {
+                type: "text",
+                value: i18n(cfg.locale).components.transcludes.linkToOriginal,
+              },
             ],
           },
         ]
@@ -345,7 +357,10 @@ export function renderTranscludes(
               class: ["internal", "internal-link", "transclude-src"],
             },
             children: [
-              { type: "text", value: i18n(cfg.locale).components.transcludes.linkToOriginal },
+              {
+                type: "text",
+                value: i18n(cfg.locale).components.transcludes.linkToOriginal,
+              },
             ],
           },
         ]

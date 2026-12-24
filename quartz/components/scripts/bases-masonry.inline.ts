@@ -1,3 +1,6 @@
+// Quartz bundles inline scripts as text for the server-side import.
+export default ""
+
 function layoutCards(grid: HTMLElement, cards: HTMLElement[]) {
   const width = grid.clientWidth
   if (width === 0) return

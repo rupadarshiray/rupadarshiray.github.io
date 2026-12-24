@@ -28,6 +28,9 @@ views:
       note.title: 852
     indentProperties: false
     image: note.image
+    cardSize: 550
+    imageAspectRatio: 0.65
+    imageFit: contain
 
 ```
 

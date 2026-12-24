@@ -290,6 +290,17 @@ async function rebuild(changes: ChangeEvent[], clientRefresh: () => void, buildD
       .map((file) => file.content)
     reportSlugCollisions(markdownContent)
     let processedFiles = filterContent(ctx, markdownContent)
+    // A collection transform may refresh an outline when another file changes.
+    const sourceFiles = new Set(markdownContent.map(([, file]) => file))
+    for (const [, file] of processedFiles) {
+      if (
+        !sourceFiles.has(file) &&
+        file.data.relativePath &&
+        !changesSinceLastBuild[file.data.relativePath]
+      ) {
+        changeEvents.push({ type: "change", path: file.data.relativePath, file })
+      }
+    }
 
     let emittedFiles = 0
 
