@@ -255,8 +255,8 @@
     "stacked-pages": {
       "source": "github:quartz-community/stacked-pages",
       "resolved": "https://github.com/quartz-community/stacked-pages.git",
-      "commit": "e88fe063c68f74e6ba2dc7c54ddb353bb10c7982",
-      "installedAt": "2026-06-19T01:36:25.607Z"
+      "commit": "9c17603b3672796ebbbae79b407b8f8e08e5e6a2",
+      "installedAt": "2026-12-25T04:55:05.083Z"
     },
     "syntax-highlighting": {
       "source": "github:quartz-community/syntax-highlighting",
