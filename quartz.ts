@@ -7,10 +7,27 @@ import basesMasonryScript from "./quartz/components/scripts/bases-masonry.inline
 import { visit } from "unist-util-visit"
 import type { BuildCtx } from "./quartz/util/ctx"
 import type { TreeTransform } from "./quartz/plugins/types"
-import { installSidebarLists } from "./quartz/components/SidebarLists"
 import { wikiLinks } from "./quartz/plugins/wikiLinks"
+import { write } from "./quartz/plugins/emitters/helpers"
+import type { FullSlug } from "./quartz/util/path"
 
-const config = await loadQuartzConfig(undefined, installSidebarLists)
+const config = await loadQuartzConfig()
+// Quartz 5.6 emits parent tag pages at tags/name/index.html.
+// Keep the old tags/name.html bookmarks alive without changing the new canonical URL.
+config.plugins.emitters.push({
+  name: "LegacyTagRedirects",
+  async *emit(ctx, content) {
+    const live = new Set(content.map(([, file]) => file.data.slug))
+    for (const slug of live) {
+      if (!slug?.startsWith("tags/") || slug === "tags/index" || !slug.endsWith("/index")) continue
+      const old = slug.slice(0, -"/index".length) as FullSlug
+      if (live.has(old)) continue
+      const target = "./" + encodeURIComponent(old.split("/").at(-1)!) + "/"
+      const html = `<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${target}"><meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)} + location.search + location.hash)</script></head><body><a href="${target}">Moved</a></body></html>`
+      yield write({ ctx, slug: old, ext: ".html", content: html })
+    }
+  },
+})
 config.plugins.transformers.push(wikiLinks("wiki/index"))
 
 const layoutBasesCards: TreeTransform = (root) => {
@@ -67,6 +84,15 @@ if (basesPage && basesTransforms) {
 }
 
 config.plugins.transformers.push(
+  {
+    // Latin Modern is supplied by custom.scss. Only the code font is on Google Fonts.
+    name: "CodeFont",
+    externalResources() {
+      return {
+        css: [{ content: "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap" }],
+      }
+    },
+  },
   {
     name: "BasesMasonry",
     externalResources() {

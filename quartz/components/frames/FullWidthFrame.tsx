@@ -13,17 +13,18 @@ const Header = HeaderConstructor()
  */
 export const FullWidthFrame: PageFrame = {
   name: "full-width",
+  slots: ["header", "beforeBody", "afterBody", "footer"],
   render({
     componentData,
     header,
     beforeBody,
     pageBody: Content,
     afterBody,
-    footer: Footer,
+    footer,
   }: PageFrameProps) {
     return (
       <>
-        <div class="center full-width">
+        <main class="center full-width">
           <div class="page-header">
             <Header {...componentData}>
               {header.map((HeaderComponent) => (
@@ -43,8 +44,10 @@ export const FullWidthFrame: PageFrame = {
               <BodyComponent {...componentData} />
             ))}
           </div>
-        </div>
-        <Footer {...componentData} />
+        </main>
+        {footer.map((FooterComponent) => (
+          <FooterComponent {...componentData} />
+        ))}
       </>
     )
   },

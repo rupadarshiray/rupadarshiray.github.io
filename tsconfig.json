@@ -5,7 +5,6 @@
     "module": "esnext",
     "target": "esnext",
     "moduleResolution": "bundler",
-    "paths": { "micromorph": ["./node_modules/micromorph/index.d.ts"] },
     "strict": true,
     "incremental": true,
     "resolveJsonModule": true,

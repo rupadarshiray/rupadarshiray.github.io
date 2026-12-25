@@ -36,7 +36,7 @@ test("unpublished wiki links stay readable and are excluded from the graph until
 test("published pages, aliases, assets, fragments and external links survive filtering", () => {
   const outline = page("wiki/index")
   const published = page("guides/index")
-  published[1].data.aliases = ["guides/old"]
+  published[1].data.aliases = ["guides/old" as FullSlug]
   outline[0] = fromHtml(
     `<a href="../guides/" data-slug="guides/index">guides</a>
     <a href="../guides/old" data-slug="guides/old">alias</a>

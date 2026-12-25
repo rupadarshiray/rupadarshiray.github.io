@@ -608,43 +608,58 @@ html:root[saved-theme] {
   --titleFont: "Latin Modern Sans", "Hind Siliguri", sans-serif;
 }
 
-/* Cute little tag pills */
+ul.tags,
+.note-properties [data-property-type="tags"] .multi-select-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+ul.tags > li {
+  margin: 0;
+  padding: 0;
+}
+
+// The properties plugin wraps each link in a second, rectangular pill.
+.note-properties [data-property-type="tags"] .multi-select-pill:has(a.note-properties-tag) {
+  padding: 0;
+  background: transparent;
+  font-size: inherit;
+
+  &:hover .note-properties-tag {
+    color: var(--dark);
+  }
+}
 
 a.tag-link,
 a.internal.tag-link {
   display: inline-flex;
   align-items: center;
-
-  padding: 2px 12px;
-  margin: 2px;
-
-  background: #edf6ff;
-  color: #115ba4;
-  border: 1px solid #c4def5;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 2px 0.65rem;
+  margin: 2px 0;
+  background: color-mix(in srgb, var(--secondary) 12%, var(--light));
+  color: color-mix(in srgb, var(--secondary) 70%, var(--dark));
+  border: 1px solid color-mix(in srgb, var(--secondary) 32%, var(--light));
   border-radius: 999px;
-
   font-size: 0.82em;
   font-weight: 500;
-  line-height: 1.7;
+  line-height: 1.5;
   text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
 
-  box-shadow: 0 2px 0 #c4def5;
-
-  transition: all 180ms ease;
-
-  &:hover {
-    background: #dceeff;
-    border-color: #89b9e5;
-    color: #084d91;
-
-    transform: translateY(-2px) rotate(-2deg);
-    box-shadow: 0 4px 0 #b6d7f5;
+  &:hover,
+  &:focus-visible {
+    background: color-mix(in srgb, var(--secondary) 22%, var(--light));
+    border-color: var(--secondary);
+    color: var(--dark);
     text-decoration: none;
-  }
-
-  &:active {
-    transform: translateY(1px);
-    box-shadow: none;
   }
 }
 
@@ -848,5 +863,9 @@ input[type="checkbox"][data-task="I"] {
 
 .popover-inner .breadcrumb-container,
 .popover-inner .note-properties {
+  display: none;
+}
+
+.explorer .folder-outer li:not(:has(> .folder-container)) {
   display: none;
 }
