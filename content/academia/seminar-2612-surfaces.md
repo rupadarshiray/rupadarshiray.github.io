@@ -941,13 +941,13 @@ If $\mathcal{C}$ does not fill, the proposition (above) implies there is no mini
 
 By Akrout's theorem, equivalently this is the set of all points at which $\mathcal{C}$ is eutactic, that is the differentials look like 
 
-![[Drawing 261216110956|100|center]]
+![[Drawing 261216110956.excalidraw|100|center]]
 
 > [!theorem]- **(Schmutz Schaller)** When the dimension of $\mathrm{span}\left\{ \nabla L(c) \middle\vert c\in \mathcal{C} \right\}$ is constant over $\mathrm{min}(\mathcal{C})$, the set of minima $\mathrm{min}(\mathcal{C})$ is a continuously embedded submanifold.
 
 It could have points like 
 
-![[Drawing 261216111228|100]]
+![[Drawing 261216111228.excalidraw|100]]
 
 > [!theorem]- **(Akrout)** if $\mathrm{sys}(\mathcal{C})\cap \mathrm{min}(\mathcal{C})$ is nonempty, it consists of a single point. Every critical point of $l(\mathrm{sys})$ is of the form $\mathrm{sys}(\mathcal{C})\cap \mathrm{min}(\mathcal{C})$ for some $\mathcal{C}$.
 
