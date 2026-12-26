@@ -288,8 +288,8 @@ plugins:
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
-      position: right
-      priority: 50
+      position: afterBody
+      priority: 100
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -301,10 +301,10 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
-      priority: 30
+      priority: 12
   - source: "@quartz-community/page-title"
     enabled: true
     layout:
@@ -329,7 +329,7 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: true
+    enabled: false
     options:
       provider: giscus
       options:
@@ -348,8 +348,8 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        My Github: https://github.com/rupadarshiray
+        "My Youtube: Group theoretic Geometer": https://www.youtube.com/@group-geometer
   - source: "@quartz-community/recent-notes"
     enabled: true
     layout:
@@ -373,7 +373,6 @@ plugins:
       includeAll: false
       includedProperties:
         - description
-        - tags
         - wikipedia
         - site
       excludedProperties: []

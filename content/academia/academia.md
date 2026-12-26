@@ -51,12 +51,13 @@ filters:
         - file.tags.contains("seminar")
         - file.tags.contains("reading")
 formulas:
+  title: link(file.path, title)
   coorganized: file.hasTag("coorganized")
 views:
-  - type: table
+  - type: list
     name: Table
     order:
-      - title
+      - formula.title
       - file.tags
     sort:
       - property: created
@@ -69,27 +70,31 @@ views:
 
 ```
 
+<!---
 Some of the problems I have disscussed/solved/etc are as follows.
 
 ```base
 filters:
   and:
     - file.tags.contains("problem")
+formulas:
+  title: link(file.path, title)
 properties:
   note.title:
     displayName: Problem title
   note.solved:
     displayName: Solved?
 views:
-  - type: table
+  - type: list
     name: Table
     groupBy:
       property: solved
       direction: ASC
     order:
-      - title
-      - solved
+      - formula.title
     sort:
+      - property: solved
+        direction: ASC
       - property: created
         direction: DESC
     imageFit: contain
@@ -112,14 +117,16 @@ filters:
         - file.hasTag("talk")
         - file.hasTag("book")
     - type != "formal"
+formulas:
+  title: link(file.path, title)
 views:
-  - type: table
+  - type: list
     name: Table
     groupBy:
       property: type
       direction: ASC
     order:
-      - title
+      - formula.title
       - file.tags
     sort:
       - property: created
@@ -127,7 +134,7 @@ views:
 
 ```
 
-
+<!--
 Everything else.
 
 ```base
@@ -152,6 +159,8 @@ views:
             - file.hasTag("book")
         - not:
             - file.hasTag("course")
+        - not:
+            - file.hasTag("preprint")
         - not:
             - file.backlinks.contains(this.file)
         - not:

@@ -1,3 +1,4 @@
+import { filterFolderDrawings, installNoteLists } from "./quartz/components/NoteLists"
 import {
   loadQuartzConfig,
   loadQuartzLayout,
@@ -242,7 +243,9 @@ config.plugins.transformers.unshift({
 
 export default config
 
-export const layout = await loadQuartzLayout()
+filterFolderDrawings(config.plugins.pageTypes)
+installNoteLists()
+export const layout = await loadQuartzLayout({})
 
 // export const layout = await loadQuartzLayout({
 //   defaults: {

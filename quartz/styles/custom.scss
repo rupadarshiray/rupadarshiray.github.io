@@ -619,6 +619,20 @@ ul.tags,
   list-style: none;
 }
 
+ul.section-ul > li.section-li > .section {
+  grid-template-columns: fit-content(8em) minmax(0, 1fr);
+
+  > ul.tags {
+    grid-column: 2;
+    display: flex;
+    justify-content: flex-start;
+
+    &:not(:empty) {
+      margin-top: 0.3rem;
+    }
+  }
+}
+
 ul.tags > li {
   margin: 0;
   padding: 0;
